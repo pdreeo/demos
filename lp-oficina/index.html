@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>L.P. Oficina Mecânica — mecânica e socorro em Ribeirão Preto</title>
-<meta name="description" content="Mecânica e socorro em Ribeirão Preto. Atendimento rápido, até em feriado.">
-<meta name="theme-color" content="#e4e1dc">
+<title>L.P. Oficina Mecânica — auto socorro em Ribeirão Preto, das 6h às 23h30</title>
+<meta name="description" content="Socorro mecânico e atendimento em domicílio em Ribeirão Preto, todo dia das 6h às 23h30. Lázaro P. Azevedo.">
+<meta name="theme-color" content="#0d1726">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="L.P. Oficina Mecânica — rascunho do site">
-<meta property="og:description" content="Mecânica e socorro em Ribeirão Preto. Atendimento rápido, até em feriado. Rascunho de site feito por flosther.">
+<meta property="og:title" content="L.P. Oficina Mecânica — auto socorro em Ribeirão Preto, das 6h às 23h30 · rascunho">
+<meta property="og:description" content="Socorro mecânico e atendimento em domicílio em Ribeirão Preto, todo dia das 6h às 23h30. Lázaro P. Azevedo.">
 <meta property="og:url" content="https://pdreeo.github.io/demos/lp-oficina/">
 <meta property="og:image" content="https://pdreeo.github.io/demos/lp-oficina/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -18,57 +18,231 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/real/lazaro-posto.jpg">
 <style>
-/* lp-oficina — rascunho de primeira dobra (flosther.) */
-:root{--bg:#e4e1dc;--ink:#1d1b19;--accent:#a63d2a;--accent-d:#8a3122;--muted:#5e5a55;--line:rgba(29,27,25,.22);--display:'Anton',Arial,sans-serif;--body:'Work Sans',Arial,sans-serif;--gut:clamp(20px,5vw,56px);--ease:cubic-bezier(.2,.7,.2,1)}
-*,*::before,*::after{box-sizing:border-box}html,body{margin:0}
-body{font-family:var(--body);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
-a{color:inherit}img{display:block;max-width:100%}
-.draft{display:flex;justify-content:center;gap:10px;padding:7px 16px;background:#1d1b19;color:#bdb8b0;font-size:12px;letter-spacing:.04em}.draft b{color:#fff}
-.hero{min-height:calc(100svh - 30px);display:grid;grid-template-rows:auto 1fr}
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px var(--gut);border-bottom:1.5px solid var(--line);position:relative;z-index:2}
-.logo{text-decoration:none;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:.04em;text-transform:uppercase;line-height:1}
-.logo b{color:var(--accent);font-weight:inherit}
-.place{font-size:12.5px;color:var(--muted);text-align:right}
-.kicker{margin:0;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-h1{margin:0;font-family:var(--display);font-weight:800;line-height:.96;letter-spacing:0;text-transform:uppercase;}
+:root{--bg:#0d1726;--surface:#13203a;--ink:#ffffff;--muted:#a9b4c6;--line:rgba(255,255,255,.14);--accent:#ffd23f;--accent-ink:#0d1726;--dark:#08101c;--dark-ink:#ffffff;--display:'Anton',system-ui,sans-serif;--body:'Work Sans',system-ui,sans-serif;--r:2px;--gut:clamp(20px,5vw,64px);--max:1240px;--ease:cubic-bezier(.2,.7,.2,1)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;font-size:16.5px;line-height:1.5;padding-bottom:72px}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+figure{margin:0}
+h1,h2{font-family:var(--display);text-transform:uppercase;font-style:normal;line-height:.98;letter-spacing:.005em;margin:0;font-weight:800}
+h2{font-size:clamp(30px,6vw,52px)}
+.draft{display:flex;justify-content:center;gap:8px;padding:7px 16px;background:#111;color:#9a9a9a;font:12px/1.3 system-ui,sans-serif;letter-spacing:.03em}
+.draft b{color:#fff}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(var(--gut),calc((100% - var(--max))/2));background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.top-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:var(--r);background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:15px;text-decoration:none}
+section{padding:clamp(48px,9vw,104px) max(var(--gut),calc((100% - var(--max))/2))}
+
+.kicker{margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+/* hero */
+.hero{display:grid;gap:28px;padding-top:28px}
+.hero-copy{display:flex;flex-direction:column;gap:18px}
+.hero-copy .kicker{margin:0}
+h1{font-size:clamp(40px,10.5vw,84px)}
 h1 span{color:var(--accent)}
-.sub{margin:0;font-size:16.5px;line-height:1.5;max-width:38ch;opacity:.86}
-.rows{margin:0;padding:0;list-style:none;border-top:1.5px solid var(--ink)}
-.rows li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:500}
-.rows li span:last-child{color:var(--muted);font-size:13.5px;font-weight:400}
-.chips{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-.chips li{border:1.5px solid var(--line);padding:7px 11px 6px;font-size:13.5px;font-weight:600;border-radius:2px}
-.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:2px;background:var(--accent);color:#fff;font-weight:700;font-size:16.5px;text-decoration:none;border:1.5px solid var(--accent);transition:transform .15s var(--ease),background-color .15s;-webkit-tap-highlight-color:transparent}
-.btn:hover{transform:translateY(-2px);background:var(--accent-d)}.btn:active{transform:translateY(0) scale(.98);transition-duration:.06s}
-.btn .arr{transition:transform .15s var(--ease)}.btn:hover .arr{transform:translateX(3px)}
-.btn-2{background:transparent;color:var(--ink);border-color:var(--line)}.btn-2:hover{background:transparent;border-color:var(--ink)}
-.proof{font-size:13.5px;color:var(--muted)}.proof strong{color:var(--ink);font-size:16px}
-.credit{padding:14px var(--gut) 18px;font-size:12px;line-height:1.5;opacity:.7}.credit a{text-underline-offset:2px}
-@media (max-width:899px){.btn{width:100%}.actions{flex-direction:column;align-items:stretch;text-align:center}}
-[data-enter]>*{opacity:0;transform:translateY(12px);animation:in .7s var(--ease) forwards}
-[data-enter]>*:nth-child(2){animation-delay:.07s}[data-enter]>*:nth-child(3){animation-delay:.14s}[data-enter]>*:nth-child(4){animation-delay:.21s}[data-enter]>*:nth-child(5){animation-delay:.28s}[data-enter]>*:nth-child(6){animation-delay:.35s}
+.sub{margin:0;font-size:clamp(17px,2.2vw,19px);color:var(--muted);max-width:44ch}
+.actions{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border-radius:var(--r);background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:17px;text-decoration:none;text-align:center;transition:transform .15s var(--ease),filter .15s;-webkit-tap-highlight-color:transparent}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn:active{transform:scale(.98);transition-duration:.06s}
+.btn-2{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 22px;border-radius:var(--r);border:1.5px solid currentColor;font-weight:600;font-size:16px;text-decoration:none;text-align:center}
+.btn-2:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.proof{margin:0;color:var(--muted);font-size:15px}
+.proof strong{color:var(--ink);font-size:18px}
+.stars{color:#f5b301;letter-spacing:1px}
+.hero-photo{position:relative;overflow:hidden;border-radius:var(--r);background:var(--surface)}
+.hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-photo figcaption,.gal-grid figcaption{position:absolute;left:10px;bottom:10px;padding:5px 9px;border-radius:var(--r);background:rgba(0,0,0,.72);color:#fff;font-size:12.5px;font-weight:600}
+/* facts */
+.facts{padding-top:0;padding-bottom:0}
+.facts ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts li{display:flex;align-items:baseline;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.facts li:last-child{border-bottom:0}
+.facts b{font-family:var(--display);font-style:normal;font-size:clamp(30px,6vw,44px);line-height:1;min-width:4.2ch;color:var(--accent);font-weight:800}
+.facts span{color:var(--muted);font-size:15.5px}
+/* serviços */
+.svc-head{display:flex;flex-direction:column;gap:10px;margin-bottom:24px}
+.svc-head p{margin:0;color:var(--muted)}
+.svc-list{list-style:none;margin:0 auto;padding:0;border-top:2px solid var(--ink)}
+.svc-list a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;font-size:clamp(18px,2.4vw,22px);transition:padding .2s var(--ease),color .2s}
+.svc-list em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);background:var(--accent);padding:3px 7px;border-radius:var(--r);vertical-align:3px;margin-left:6px;white-space:nowrap}
+.svc-list .arr{color:var(--accent);font-size:22px;transition:transform .2s var(--ease)}
+.svc-list a:hover{padding-left:8px;color:var(--accent)}
+.svc-list a:hover .arr{transform:translateX(4px)}
+/* destaque */
+.feature{display:grid;gap:28px;background:var(--dark);color:var(--dark-ink)}
+.feature>*{margin:0}
+.feature-photo{overflow:hidden;border-radius:var(--r)}
+.feature-photo img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.feature-copy{display:flex;flex-direction:column;justify-content:center;gap:16px}
+.feature-copy .kicker{margin:0}
+.feature h2{font-size:clamp(34px,7vw,60px)}
+blockquote{margin:0}
+.feature blockquote p{margin:0;font-size:clamp(19px,2.6vw,24px);line-height:1.45}
+.feature cite,.reviews cite{display:block;margin-top:12px;font-style:normal;font-size:14px;opacity:.72}
+.feature-text{margin:0;font-size:clamp(18px,2.4vw,21px);opacity:.85;max-width:38ch}
+/* galeria */
+.gallery h2{margin-bottom:24px}
+.gal-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;grid-auto-flow:dense}
+.gal-grid figure{position:relative;overflow:hidden;border-radius:var(--r);background:var(--surface)}
+.gal-grid img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .5s var(--ease)}
+.gal-grid figure.wide{grid-column:1/-1}
+.gal-grid figure.wide img{aspect-ratio:16/10}
+.gal-grid figure:hover img{transform:scale(1.03)}
+/* avaliações */
+.reviews{background:var(--surface)}
+.reviews h2{margin-bottom:24px}
+.rev-grid{display:grid;gap:14px}
+.rev-grid blockquote{padding:22px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
+.rev-grid p{margin:8px 0 0;font-size:17.5px;line-height:1.5}
+/* visita */
+.visit-copy{display:flex;flex-direction:column;gap:12px}
+.visit .addr{margin:6px 0 0;font-size:clamp(20px,3vw,26px);font-weight:600;line-height:1.3}
+.visit .hours{margin:0 0 10px;color:var(--muted)}
+.foot{padding:28px max(var(--gut),calc((100% - var(--max))/2)) 36px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.5}
+.foot p{max-width:var(--max);margin:0 auto 6px}
+.foot .rt{color:var(--ink);font-size:14px;font-weight:600}
+.sticky{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:var(--r);background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:17px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.28);transform:translateY(calc(100% + 24px));transition:transform .35s var(--ease)}
+.sticky.on{transform:none}
+/* entrada */
+[data-enter]>*{opacity:0;transform:translateY(14px);animation:in .7s var(--ease) forwards}
+[data-enter]>*:nth-child(2){animation-delay:.06s}
+[data-enter]>*:nth-child(3){animation-delay:.12s}
+[data-enter]>*:nth-child(4){animation-delay:.18s}
+[data-enter]>*:nth-child(5){animation-delay:.24s}
 @keyframes in{to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){[data-enter]>*{animation:none;opacity:1;transform:none}*{transition:none!important}}
-.body{display:grid;grid-template-columns:1fr}
-.photo{aspect-ratio:2/1;overflow:hidden;border-bottom:1.5px solid var(--ink)}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:55% 50%;transition:transform .5s var(--ease)}
-.photo:hover img{transform:scale(1.025)}
-.copy{display:flex;flex-direction:column;gap:16px;padding:22px var(--gut) 24px}
-h1{font-size:clamp(46px,12.4vw,120px);font-weight:400}
-@media (min-width:900px){
- .body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
- .copy{grid-column:1;grid-row:1;justify-content:center;padding:40px var(--gut);gap:22px}
- .photo{grid-column:2;grid-row:1;aspect-ratio:auto;border-bottom:0;border-left:1.5px solid var(--ink)}
- h1{font-size:clamp(64px,6.4vw,100px)}
+@media (max-width:719px){.hero-copy .actions .btn,.hero-copy .actions .btn-2,.visit .btn,.visit .btn-2{width:100%}}
+@media (min-width:720px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .facts ul{grid-template-columns:repeat(3,1fr)}
+  .facts li{flex-direction:column;gap:8px;padding:26px 24px 26px 0;border-bottom:0;border-right:1px solid var(--line);margin-right:24px}
+  .facts li:last-child{border-right:0;margin-right:0}
+  .svc-head{flex-direction:row;justify-content:space-between;align-items:end}
+  .svc-list{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+  .gal-grid{grid-template-columns:repeat(3,1fr);grid-auto-flow:dense}
+  .gal-grid figure.wide{grid-column:span 2}
+  .gal-grid figure.wide img{aspect-ratio:auto;height:100%}
+  .rev-grid{grid-template-columns:repeat(3,1fr)}
 }
+@media (min-width:960px){
+  .hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:56px;padding-top:56px}
+  .hero-photo img{aspect-ratio:5/4}
+  .feature{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:center}
+  .visit-copy{flex-direction:column}
+}
+
+.logo-lp{font-family:'Anton',sans-serif;font-size:22px;text-transform:uppercase;letter-spacing:.01em;color:#fff}
+.logo-lp b{color:#e3302a;-webkit-text-stroke:1.2px var(--accent);font-weight:400;margin-right:4px}
+.top{background:rgba(13,23,38,.95);backdrop-filter:blur(8px)}
+h1{font-weight:400;font-size:clamp(50px,13vw,108px);line-height:1.06}
+h1 span{display:block}
+.kicker{color:var(--accent)}
+.btn{font-weight:800}
+.hero-photo img{aspect-ratio:4/5;object-position:50% 55%}
+.facts b{font-family:'Anton',sans-serif;font-weight:400}
+.svc-list{border-top-color:var(--accent)}
+.svc-list a{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;font-size:clamp(22px,3.2vw,30px)}
+.feature{background:var(--accent);color:var(--accent-ink)}
+.feature .kicker{color:#b3241f}
+.feature h2{font-weight:400}
+.feature-photo img{aspect-ratio:4/5}
+.reviews{background:var(--surface)}
+.reviews .rev-grid blockquote{background:var(--bg)}
+.sticky{background:#e3302a;color:#fff}
+@media (min-width:960px){.hero-photo img{aspect-ratio:4/5;max-height:80vh}.hero{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}.feature{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}}
+
 </style>
 </head>
-<body>
+<body class="t-lp">
 <div class="draft"><b>rascunho</b> feito por flosther. · sem compromisso</div>
-<header class="hero"><div><div class="top"><a class="logo" href="#">L.P. Oficina</a><span class="place">Ribeirão Preto</span></div></div><div class="body"><div class="photo"><img src="assets/img/photo-f198466028-960.jpg" srcset="assets/img/photo-f198466028-500.jpg 500w, assets/img/photo-f198466028-960.jpg 960w, assets/img/photo-f198466028-1280.jpg 1280w" sizes="(min-width:900px) 50vw, 100vw" width="1280" height="853" alt="Mecânico com chave na mão ao lado do motor aberto de um carro antigo"></div><div class="copy" data-enter><p class="kicker">Mecânica e socorro · Ribeirão Preto</p><h1>Carro parou? <span>O Lázaro vai até você.</span></h1><p class="sub">Bateria, pane e defeito no meio do caminho. Tem cliente contando que ele chegou em menos de 30 minutos, até em feriado.</p><ul class="rows"><li><span>Socorro no local</span><span>chama e ele vai</span></li><li><span>Mecânica geral</span><span>na oficina</span></li><li><span>Preço justo</span><span>combinado antes</span></li></ul><div class="actions"><a class="btn" href="https://wa.me/5516992079901?text=Oi%2C%20meu%20carro%20parou.%20Pode%20vir%3F">Chamar no WhatsApp <span class="arr" aria-hidden="true">→</span></a><span class="proof"><strong>4,9</strong> no Google · 366 avaliações</span></div></div></div></header>
-<footer class="credit">Rascunho de apresentação feito por flosther. Foto provisória: <a href="https://commons.wikimedia.org/wiki/File:Man_repairing_engine_with_wrench_under_the_hood_of_an_old_car_in_a_garage_during_the_day.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons.</footer>
+
+<header class="top">
+  <a class="logo" href="#" aria-label="Início"><span class="logo-lp"><b>L.P</b> Oficina Mecânica</span></a>
+  <a class="top-cta" href="tel:+5516992079901">Ligar</a>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy" data-enter>
+    <p class="kicker">Auto socorro · Ribeirão Preto · todo dia, 6h às 23h30</p>
+    <h1>Carro parou? <span>O Lázaro vai até você.</span></h1>
+    <p class="sub">Socorro mecânico e atendimento em domicílio em Ribeirão Preto. Bateria, bobina, pane no meio da rua: ele vai até onde o carro parou, inclusive domingo e feriado.</p>
+    <div class="actions">
+      <a class="btn" href="tel:+5516992079901">Ligar agora · (16) 99207-9901</a>
+      <a class="btn-2" href="https://wa.me/5516992079901?text=Oi%20L%C3%A1zaro!%20Meu%20carro%20parou%2C%20t%C3%B4%20em%3A%20">Mandar localização no WhatsApp</a>
+    </div>
+    <p class="proof"><strong>4,9</strong> <span class="stars" aria-hidden="true">★★★★★</span> 366 avaliações no Google</p>
+  </div>
+  <figure class="hero-photo">
+    <img src="assets/real/lazaro-posto.jpg" width="787" height="1400" alt="Lázaro agachado consertando um carro branco de capô aberto num posto de gasolina" style="object-position:50% 55%" fetchpriority="high" decoding="async">
+    <figcaption>O Lázaro num socorro, no posto</figcaption>
+  </figure>
+</section>
+
+<section class="facts">
+  <ul><li><b>6h–23h30</b><span>todo dia, domingo e feriado também</span></li><li><b><30 min</b><span>pra chegar, segundo um cliente</span></li><li><b>4,9</b><span>no Google, 366 avaliações</span></li></ul>
+</section>
+
+<section class="svc" id="servicos">
+  <div class="svc-head"><h2>Quando chamar</h2><p>Toque no serviço e a conversa já abre com o assunto.</p></div>
+  <ul class="svc-list"><li><a href="tel:+5516992079901"><span>Carro não liga / bateria arriou</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="tel:+5516992079901"><span>Pane no meio da rua</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="tel:+5516992079901"><span>Falha no motor (bobina, injeção)</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="tel:+5516992079901"><span>Mecânica em geral na oficina</span><span class="arr" aria-hidden="true">→</span></a></li></ul>
+</section>
+
+<section class="feature">
+  <figure class="feature-photo"><img src="assets/real/socorro-noite.jpg" width="787" height="1400" alt="Socorro à noite: carro de capô aberto numa rua e pessoas em volta" style="object-position:50% 50%" loading="lazy" decoding="async"></figure>
+  <div class="feature-copy">
+    <p class="kicker">Domingo, feriado, à noite</p>
+    <h2>Ele atende quando ninguém mais atende.</h2>
+    <blockquote><p>“Sr. Lázaro salvou a gente em pleno feriado. Nosso carro acabou a bateria e estávamos em Ribeirão Preto, mas moramos em outra cidade. Conseguimos voltar em segurança.”</p><cite>Natália P., no Google</cite></blockquote>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2>Socorros de verdade</h2>
+  <div class="gal-grid">
+    <figure class=""><img src="assets/real/lazaro-motor.jpg" width="787" height="1400" alt="Lázaro mexendo no motor de um carro prata" loading="lazy" decoding="async"><figcaption>Diagnóstico na hora</figcaption></figure>
+    <figure class="wide"><img src="assets/real/socorro-loja.jpg" width="1400" height="1050" alt="Dois carros de capô aberto em frente a uma loja à noite, com cabos de bateria ligados" loading="lazy" decoding="async"><figcaption>Chupeta à noite</figcaption></figure>
+    <figure class=""><img src="assets/real/rua.jpg" width="1050" height="1400" alt="Carro parado na rua com a porta aberta durante um atendimento" loading="lazy" decoding="async"><figcaption>Atendimento na rua</figcaption></figure>
+    <figure class=""><img src="assets/real/rua-alto.jpg" width="1050" height="1400" alt="Carro parado na rua visto de cima, com o Lázaro trabalhando do lado" loading="lazy" decoding="async"><figcaption>Onde o carro parou</figcaption></figure>
+    <figure class=""><img src="assets/real/kangoo.jpg" width="787" height="1400" alt="Furgão branco com a roda desmontada embaixo de uma tenda" loading="lazy" decoding="async"><figcaption>Roda e freio no local</figcaption></figure>
+  </div>
+</section>
+
+<section class="reviews">
+  <h2>Quem já foi socorrido</h2>
+  <div class="rev-grid">
+    <blockquote><span class="stars" aria-label="5 estrelas">★★★★★</span><p>“Liguei e em menos de 30 minutos chegou e foi direto no defeito do meu carro! Bobina de injeção foi o problema.”</p><cite>Abner S. · Google</cite></blockquote>
+    <blockquote><span class="stars" aria-label="5 estrelas">★★★★★</span><p>“Me socorreu em pleno domingo. Sou de Uberaba, meu carro quebrou a 800 metros da faculdade e a volta são quase 200 km.”</p><cite>Maryn M. · Google</cite></blockquote>
+    <blockquote><span class="stars" aria-label="5 estrelas">★★★★★</span><p>“Nos atendeu com agilidade! Resolveu meu problema com o carro e cobrou um preço justo por ser emergência.”</p><cite>Diego P. · Google</cite></blockquote>
+  </div>
+</section>
+
+<section class="visit" id="chegar">
+  <div class="visit-copy">
+    <h2>Como chegar</h2>
+    <p class="addr">R. Alfredo Condeixa, 1090 · Parque Ribeirão Preto, Ribeirão Preto-SP</p>
+    <p class="hours">Todo dia, das 6h às 23h30 · (16) 99207-9901 · (16) 99766-0818</p>
+    <div class="actions">
+      <a class="btn" href="tel:+5516992079901">Ligar agora · (16) 99207-9901</a>
+      <a class="btn-2" href="https://www.google.com/maps/search/?api=1&query=L.P.%20Oficina%20Mec%C3%A2nica%2C%20R.%20Alfredo%20Condeixa%2C%201090%2C%20Ribeir%C3%A3o%20Preto">Abrir no Google Maps</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  
+  <p>Rascunho de apresentação feito por flosther. Fotos enviadas por clientes no perfil da L.P. no Google, usadas só nesta prévia. Textos das avaliações: trechos de avaliações públicas no Google.</p>
+</footer>
+
+<a class="sticky" href="tel:+5516992079901">Ligar pro Lázaro</a>
+<script>(()=>{const s=document.querySelector('.sticky'),a=document.querySelector('.hero .actions'),v=document.querySelector('.visit');if(!s||!a||!('IntersectionObserver' in window))return s&&s.classList.add('on');let pastHero=false,atVisit=false;const u=()=>s.classList.toggle('on',pastHero&&!atVisit);new IntersectionObserver(([e])=>{pastHero=!e.isIntersecting&&e.boundingClientRect.top<0;u()}).observe(a);new IntersectionObserver(([e])=>{atVisit=e.isIntersecting;u()}).observe(v)})()</script>
 </body>
 </html>
