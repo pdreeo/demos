@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agil Contabilidade — contador para restaurantes em Taguatinga</title>
+<meta name="description" content="Contabilidade para restaurantes e empresas do DF. Folha, impostos e fechamento do mês. Taguatinga Sul.">
+<meta name="theme-color" content="#f3eedf">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Agil Contabilidade — rascunho de primeira dobra (flosther.)
+   papel creme, verde-musgo, grafite; números em mono como num balancete */
+:root{
+  --paper:#f3eedf;
+  --paper-2:#e8e1cd;
+  --moss:#3f5a3a;
+  --moss-d:#30462c;
+  --ink:#1f211d;
+  --muted:#5f6258;
+  --line:rgba(31,33,29,.2);
+  --sans:'IBM Plex Sans',Arial,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --gut:clamp(20px,5vw,56px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+
+.draft{display:flex;justify-content:center;gap:10px;padding:7px 16px;background:var(--ink);color:#b9b6aa;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em}
+.draft b{color:var(--paper)}
+
+.hero{min-height:calc(100svh - 30px);display:grid;grid-template-rows:auto 1fr}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px var(--gut);border-bottom:1.5px solid var(--ink)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:30px;height:30px;background:var(--moss);color:var(--paper);display:grid;place-items:center;font-weight:700;font-size:17px;border-radius:2px}
+.logo b{font-weight:700;font-size:19px;letter-spacing:-.01em}
+.where{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+
+.body{display:grid;grid-template-columns:1fr}
+.photo{position:relative;aspect-ratio:2/1;overflow:hidden;border-bottom:1.5px solid var(--ink)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:60% 55%;transition:transform .5s var(--ease)}
+.photo:hover img{transform:scale(1.025)}
+
+.copy{display:flex;flex-direction:column;gap:16px;padding:22px var(--gut) 24px}
+.kicker{margin:0;font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--moss)}
+h1{margin:0;font-weight:700;font-size:clamp(40px,11vw,76px);line-height:.98;letter-spacing:-.035em}
+.sub{margin:0;font-size:17px;line-height:1.5;color:#3a3c36;max-width:38ch}
+
+.ledger{margin:0;padding:0;list-style:none;border-top:1.5px solid var(--ink)}
+.ledger li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.ledger li span:last-child{font-family:var(--mono);font-size:13px;color:var(--muted)}
+
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:2px;background:var(--moss);color:var(--paper);font-weight:600;font-size:16.5px;text-decoration:none;border:1.5px solid var(--moss);transition:transform .15s var(--ease),background-color .15s;-webkit-tap-highlight-color:transparent}
+.btn:hover{transform:translateY(-2px);background:var(--moss-d)}
+.btn:active{transform:translateY(0) scale(.98);transition-duration:.06s}
+.btn .arr{transition:transform .15s var(--ease)}
+.btn:hover .arr{transform:translateX(3px)}
+.proof{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.proof strong{color:var(--ink);font-size:15px}
+
+[data-enter]>*{opacity:0;transform:translateY(12px);animation:in .7s var(--ease) forwards}
+[data-enter]>*:nth-child(2){animation-delay:.07s}
+[data-enter]>*:nth-child(3){animation-delay:.14s}
+[data-enter]>*:nth-child(4){animation-delay:.21s}
+[data-enter]>*:nth-child(5){animation-delay:.28s}
+@keyframes in{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){[data-enter]>*{animation:none;opacity:1;transform:none}.btn,.photo img{transition:none}}
+
+@media (max-width:899px){ .btn{width:100%} .actions{flex-direction:column;align-items:stretch;text-align:center} }
+@media (min-width:900px){
+  .body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .copy{grid-column:1;grid-row:1;justify-content:center;padding:48px var(--gut);gap:24px}
+  .photo{grid-column:2;grid-row:1;aspect-ratio:auto;border-bottom:0;border-left:1.5px solid var(--ink)}
+}
+.credit{padding:14px clamp(20px,5vw,56px) 18px;font-size:12px;line-height:1.5;opacity:.7}
+.credit a{text-underline-offset:2px}
+</style>
+</head>
+<body>
+<div class="draft"><b>rascunho</b> feito por flosther. · sem compromisso</div>
+
+<header class="hero">
+  <div class="top">
+    <a class="logo" href="#"><span class="mark" aria-hidden="true">A</span><b>Agil Contabilidade</b></a>
+    <span class="where">Taguatinga Sul</span>
+  </div>
+
+  <div class="body">
+    <div class="photo">
+      <img src="assets/img/photo-f147843196-960.jpg" srcset="assets/img/photo-f147843196-500.jpg 500w, assets/img/photo-f147843196-960.jpg 960w, assets/img/photo-f147843196-1280.jpg 1280w" sizes="(min-width:900px) 50vw, 100vw" width="1280" height="863" alt="Cozinha de restaurante em pleno serviço, com chama alta numa frigideira">
+    </div>
+
+    <div class="copy" data-enter>
+      <p class="kicker">Contabilidade para restaurantes · DF</p>
+      <h1>Contador que entende de restaurante.</h1>
+      <p class="sub">A cozinha não para, e a gente cuida do resto: folha da equipe, impostos e o fechamento do mês, sem você correr atrás de papel.</p>
+      <ul class="ledger">
+        <li><span>Folha e encargos da equipe</span><span>todo mês</span></li>
+        <li><span>Impostos e notas</span><span>em dia</span></li>
+        <li><span>Fechamento com resumo claro</span><span>no WhatsApp</span></li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/5561984074500?text=Oi%2C%20tenho%20um%20restaurante%20e%20quero%20falar%20com%20um%20contador.">Falar com um contador <span class="arr" aria-hidden="true">→</span></a>
+        <span class="proof"><strong>5,0</strong> no Google · 52 avaliações</span>
+      </div>
+    </div>
+  </div>
+</header>
+<footer class="credit">Rascunho de apresentação feito por flosther. Foto provisória: <a href="https://commons.wikimedia.org/wiki/File:Flamb%C3%A9ing_pork_in_the_kitchen_of_a_restaurant_in_Canada.jpg">Marc-Lautenbacher</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</footer>
+</body>
+</html>
