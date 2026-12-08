@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Prévia de site para Lisboa 48">
+<meta property="og:description" content="Prévia não oficial feita por Pedro.">
+<meta property="og:image" content="https://pdreeo.github.io/demos/lisboa-48/preview.jpg">
+<meta property="og:url" content="https://pdreeo.github.io/demos/lisboa-48/">
+<title>Lisboa 48, Santo Antônio de Lisboa (prévia)</title>
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--madeira:#2a1b12;--creme:#f4e9d3;--amarelo:#f2b418;--vermelho:#be3a24;--mar:#17506f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{font:400 17px/1.55 'Work Sans',system-ui,sans-serif;background:var(--creme);color:var(--madeira)}
+h1,h2,h3{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:900;line-height:.92;text-wrap:balance}
+h2{font-size:clamp(2.4rem,8vw,4.8rem);margin-bottom:24px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
+.w{width:min(1080px,100% - 36px);margin-inline:auto}
+.aviso{background:#fff;color:#333;font-size:13px;text-align:center;padding:7px 12px}
+.topo{background:var(--madeira);color:var(--creme);padding:14px 0}
+.topo .w{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.marca{font:900 34px/1 'Big Shoulders Display',Impact,sans-serif;border:3px solid;padding:2px 9px 4px}
+.status{font-size:14px;font-weight:600;text-align:right}
+.status b{display:inline-block;width:10px;height:10px;border-radius:50%;background:#6fd08c;margin-right:7px}
+.status.fechado b{background:#e8735e}
+.abre{background:var(--mar);color:var(--creme);padding-top:56px;overflow:hidden}
+.abre h1{font-size:clamp(4.6rem,21vw,15rem)}
+.abre p{font-size:clamp(1.1rem,2.6vw,1.45rem);max-width:30ch;margin:18px 0 28px}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+.bt{display:inline-block;font:700 1.35rem/1 'Big Shoulders Display',Impact,sans-serif;padding:15px 24px;background:var(--amarelo);color:var(--madeira);text-decoration:none;border:0;cursor:pointer}
+.bt.v{background:transparent;color:inherit;box-shadow:inset 0 0 0 3px currentColor}
+.onda{display:block;width:100%;height:64px;margin-top:48px}
+.balcao{display:grid;grid-template-columns:2fr 1fr 1fr;height:26px}
+.balcao i:nth-child(1){background:var(--amarelo)}.balcao i:nth-child(2){background:var(--vermelho)}.balcao i:nth-child(3){background:var(--madeira)}
+section{padding:76px 0}
+.lembram{list-style:none;border-top:4px solid var(--madeira)}
+.lembram li{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:16px;border-bottom:2px solid var(--madeira);padding:14px 0}
+.lembram strong{font:900 clamp(2rem,6.5vw,3.6rem)/1 'Big Shoulders Display',Impact,sans-serif}
+.lembram span{font-size:14px;text-align:right}
+.nota{font-size:14px;margin-top:16px;max-width:60ch}
+.fotos{display:grid;grid-template-columns:1.6fr 1fr;gap:6px;padding:0 6px 6px;background:var(--madeira);padding-top:6px}
+.ph{min-height:260px;display:flex;align-items:flex-end;padding:16px;font-size:14px;color:var(--creme);background:linear-gradient(#17506f 0 58%,#0f3a52 58% 60%,#c9a46d 60%)}
+.ph.b{background:repeating-linear-gradient(90deg,#4a2f1d 0 38px,#3d2617 38px 40px)}
+.ph span{background:var(--madeira);padding:6px 10px}
+.reserva{background:var(--vermelho);color:var(--creme)}
+.reserva form{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select{font:inherit;padding:13px;border:0;border-radius:0;background:var(--creme);color:var(--madeira);width:100%;min-width:0;min-height:52px}
+form .bt{grid-column:1/-1}
+.erro{grid-column:1/-1;font-weight:600;min-height:1.5em}
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 0;border-bottom:1px solid rgba(42,27,18,.3)}
+td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+tr.hoje td{font-weight:600;background:var(--amarelo);padding-inline:8px}
+address{font-style:normal;margin-bottom:20px}
+h3{font-size:2rem;margin:34px 0 8px}
+footer{background:var(--madeira);color:var(--creme);padding:34px 0 96px;font-size:14px}
+.fixo{display:none}
+@media(max-width:760px){
+ .reserva form{grid-template-columns:1fr 1fr}
+ .onde{grid-template-columns:1fr}
+ .fotos{grid-template-columns:1fr}.ph{min-height:190px}
+ .fixo{display:block;position:fixed;left:12px;right:12px;bottom:12px;text-align:center;z-index:5;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="aviso">Este não é o site oficial. Prévia feita por Pedro. Dados a conferir com a casa; as fotos entram as de vocês.</div>
+<header class="topo"><div class="w"><span class="marca">L48</span><span class="status" id="status">Santo Antônio de Lisboa</span></div></header>
+<main>
+<div class="abre">
+ <div class="w">
+  <h1>LISBOA 48</h1>
+  <p>Ostra, pôr do sol e música de frente pro mar, em Santo Antônio de Lisboa.</p>
+  <div class="botoes"><a class="bt" href="#reserva">Reservar mesa</a><a class="bt v" href="#onde">Como chegar</a></div>
+ </div>
+ <svg class="onda" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#f4e9d3" d="M0 40q75-34 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0v24H0z"/></svg>
+</div>
+<section>
+ <div class="w">
+  <h2>O que o povo lembra daqui</h2>
+  <ul class="lembram">
+   <li><strong>Ostras</strong><span>citadas em 260 avaliações</span></li>
+   <li><strong>Pôr do sol</strong><span>67 avaliações</span></li>
+   <li><strong>Moqueca</strong><span>63 avaliações</span></li>
+   <li><strong>Pastel</strong><span>52 avaliações</span></li>
+   <li><strong>Ostras gratinadas</strong><span>32 avaliações</span></li>
+   <li><strong>Tainha</strong><span>25 avaliações</span></li>
+  </ul>
+  <p class="nota">Termos mais citados no Google em 08/12/2026. Cardápio completo, preços e carta de vinhos entram aqui depois que a casa enviar.</p>
+ </div>
+</section>
+<div class="fotos">
+ <div class="ph"><span>Foto de vocês: a vista no fim de tarde</span></div>
+ <div class="ph b"><span>Foto de vocês: o balcão</span></div>
+</div>
+<section class="reserva" id="reserva">
+ <div class="w">
+  <h2>Reserva em Santo Antônio</h2>
+  <form id="f" novalidate>
+   <label>Seu nome<input id="nome" autocomplete="name" maxlength="60"></label>
+   <label>Dia<input id="dia" type="date"></label>
+   <label>Hora<input id="hora" type="time" min="11:00" value="17:00"></label>
+   <label>Pessoas<input id="qtd" type="number" min="1" max="60" value="2" inputmode="numeric"></label>
+   <p class="erro" id="erro" role="alert"></p>
+   <button class="bt" type="submit">Pedir reserva no WhatsApp</button>
+  </form>
+  <p class="nota">Abre o WhatsApp com a mensagem pronta. A mesa só vale depois que a casa responder.</p>
+ </div>
+</section>
+<section id="onde">
+ <div class="w onde">
+  <div>
+   <h2>Quando vir</h2>
+   <table id="horas">
+    <tr data-d="1"><td>Segunda</td><td>11h às 23h30</td></tr>
+    <tr data-d="2"><td>Terça</td><td>11h às 23h30</td></tr>
+    <tr data-d="3"><td>Quarta</td><td>11h às 23h30</td></tr>
+    <tr data-d="4"><td>Quinta</td><td>11h às 23h30</td></tr>
+    <tr data-d="5"><td>Sexta</td><td>11h às 00h</td></tr>
+    <tr data-d="6"><td>Sábado</td><td>11h às 00h</td></tr>
+    <tr data-d="0"><td>Domingo</td><td>11h às 22h</td></tr>
+   </table>
+  </div>
+  <div>
+   <h2>Onde é</h2>
+   <address>R. Quinze de Novembro, 171<br>Santo Antônio de Lisboa, Florianópolis</address>
+   <div class="botoes">
+    <a class="bt" href="https://www.google.com/maps/search/?api=1&amp;query=Lisboa%2048%2C%20Rua%20Quinze%20de%20Novembro%20171%2C%20Florian%C3%B3polis" target="_blank" rel="noopener">Abrir no mapa</a>
+    <a class="bt v" href="tel:+554830374378">(48) 3037-4378</a>
+   </div>
+   <h3>Coqueiros</h3>
+   <p>A casa também está em Coqueiros. Contato e horário dessa unidade a confirmar.</p>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="w">Lisboa 48 Bar e Restaurante. <a href="https://www.instagram.com/lisboa.48/" target="_blank" rel="noopener">@lisboa.48 no Instagram</a></div></footer>
+<a class="bt fixo" href="#reserva" id="fixo">Reservar mesa</a>
+<script>
+const HORAS={0:[11,22],1:[11,23.5],2:[11,23.5],3:[11,23.5],4:[11,23.5],5:[11,24],6:[11,24]};
+const agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const d=agora.getDay(), h=agora.getHours()+agora.getMinutes()/60, [ab,fe]=HORAS[d];
+const st=document.getElementById('status'), aberto=h>=ab&&h<fe;
+st.classList.toggle('fechado',!aberto);
+st.innerHTML='<b></b>'+(aberto?'Aberto agora':'Fechado agora')+', Santo Antônio';
+document.querySelector('#horas tr[data-d="'+d+'"]').classList.add('hoje');
+const iso=x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');
+dia.min=iso(agora);
+f.addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=nome.value.trim(), q=Number(qtd.value);
+ let msg='';
+ if(!n) msg='Escreva seu nome.';
+ else if(!dia.value||dia.value<dia.min) msg='Escolha um dia a partir de hoje.';
+ else if(!hora.value||hora.value<'11:00') msg='A casa abre às 11h. Escolha um horário a partir daí.';
+ else if(!Number.isInteger(q)||q<1||q>60) msg='Informe de 1 a 60 pessoas.';
+ erro.textContent=msg;
+ if(msg) return;
+ const br=dia.value.split('-').reverse().join('/');
+ const txt=`Oi! Sou ${n} e queria reservar mesa em Santo Antônio para ${q} ${q>1?'pessoas':'pessoa'}, dia ${br} às ${hora.value}.`;
+ window.open('https://wa.me/554830374378?text='+encodeURIComponent(txt),'_blank','noopener');
+});
+new IntersectionObserver(([e])=>fixo.style.visibility=e.isIntersecting?'hidden':'').observe(document.getElementById('reserva'));
+</script>
+</body>
+</html>
