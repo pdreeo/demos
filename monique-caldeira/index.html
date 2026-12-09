@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Monique Caldeira — manicure russa e naturalidade em Curitiba (prévia)</title>
+<meta name="description" content="Prévia não oficial de site para Monique Caldeira: atendimento de unhas e cursos, na Av. República Argentina, 1336, Água Verde.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#173a2e;--green2:#0f2a21;--sage:#dfe7e1;--white:#ffffff;--off:#f6f7f5;--ink:#122019;--mute:#5d6b63;--line:#c9d4cd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font-family:'Inter Tight',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(1100px,100% - 40px);margin-inline:auto}
+.mc{font-family:'Marcellus',serif}
+h1,h2,h3{font-family:'Marcellus',serif;font-weight:400;line-height:1.05;letter-spacing:.005em}
+
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:76px;border-bottom:1px solid var(--line)}
+.mono{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mono i{font-style:normal;font-family:'Marcellus';width:42px;height:42px;border:1px solid var(--green);border-radius:50%;display:grid;place-items:center;font-size:15px;letter-spacing:.04em;color:var(--green)}
+.mono span{font-size:14px;letter-spacing:.18em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:var(--white);text-decoration:none;font-weight:600;font-size:15px;padding:14px 22px;border:1px solid var(--green);transition:background .15s,color .15s,transform .12s}
+.btn:hover{background:var(--green2)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--green)}
+.btn.ghost:hover{background:var(--green);color:var(--white)}
+header .btn{padding:9px 16px;font-size:14px}
+
+/* hero */
+.hero{padding:76px 0 64px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.hero .k{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+.hero h1{font-size:clamp(52px,7.6vw,104px);margin:16px 0 20px;color:var(--green)}
+.hero p{max-width:44ch;font-size:19px;color:#2c3a33}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ring{width:min(34vw,340px);aspect-ratio:1;border-radius:50%;border:1px solid var(--green);display:grid;place-items:center;position:relative}
+.ring::before{content:"";position:absolute;inset:14px;border-radius:50%;border:1px solid var(--line)}
+.ring b{font-family:'Marcellus';font-weight:400;font-size:clamp(70px,10vw,130px);color:var(--green);letter-spacing:-.02em}
+.ring small{position:absolute;bottom:22%;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+
+/* duas portas */
+.doors{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.door{padding:56px 44px 56px 0;display:flex;flex-direction:column;gap:16px}
+.door+.door{padding:56px 0 56px 44px;border-left:1px solid var(--line)}
+.door .k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.door h2{font-size:clamp(36px,4.6vw,56px);color:var(--green)}
+.door ul{list-style:none;border-top:1px solid var(--line)}
+.door li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
+.door li span{color:var(--mute);font-size:14px}
+
+/* o que é */
+.what{background:var(--green);color:var(--white);padding:96px 0}
+.what .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.what h2{font-size:clamp(40px,5.4vw,70px)}
+.what p{opacity:.85;font-size:18px;margin-top:16px;max-width:46ch}
+.compare{border-top:1px solid rgba(255,255,255,.25)}
+.compare div{display:grid;grid-template-columns:1fr 1fr;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.25);gap:16px}
+.compare div:first-child{font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+
+/* cursos */
+.cursos{padding:96px 0}
+.cursos h2{font-size:clamp(40px,5.4vw,70px);color:var(--green)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border-left:1px solid var(--line)}
+.curso{border-right:1px solid var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 26px;display:flex;flex-direction:column;gap:12px;text-decoration:none;transition:background .15s}
+.curso:hover{background:var(--sage)}
+.curso .tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.curso h3{font-size:30px;color:var(--green)}
+.curso p{font-size:15px;color:#2c3a33}
+.curso em{font-style:normal;font-weight:600;color:var(--green);margin-top:auto}
+.cursos .obs{font-size:13px;color:var(--mute);margin-top:16px}
+
+/* local */
+.local{background:var(--off);padding:84px 0}
+.local .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.local h2{font-size:clamp(36px,4.6vw,56px);color:var(--green)}
+.local dl div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.local dt{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+
+footer{background:var(--green2);color:rgba(255,255,255,.6);padding:26px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding:44px 0 40px}
+  .ring{width:220px;justify-self:start}
+  .doors,.what .grid,.local .wrap{grid-template-columns:1fr}
+  .door,.door+.door{padding:40px 0;border-left:0}
+  .door+.door{border-top:1px solid var(--line)}
+  .cards{grid-template-columns:1fr}
+  .what,.cursos,.local{padding:60px 0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="mono" href="#"><i>MC</i><span>Monique Caldeira</span></a>
+    <a class="btn" href="https://wa.me/5541991556021?text=Oi%20Monique!%20Vi%20o%20site." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <span class="k">Unhas · Água Verde · Curitiba</span>
+      <h1>Unha natural, feita com técnica.</h1>
+      <p>Especialista em naturalidade e manicure russa, e instrutora certificada internacionalmente. Atende no estúdio e ensina outras manicures.</p>
+      <div class="ctas">
+        <a class="btn" href="https://wa.me/5541991556021?text=Oi%20Monique!%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar horário</a>
+        <a class="btn ghost" href="#cursos">Sou manicure, quero curso</a>
+      </div>
+    </div>
+    <div class="ring" aria-hidden="true"><b>MC</b><small>naturalidade</small></div>
+  </section>
+
+  <div class="doors">
+    <div class="door">
+      <span class="k">Para clientes</span>
+      <h2>Atendimento</h2>
+      <ul>
+        <li>Manicure russa <span>especialidade</span></li>
+        <li>Unhas naturais <span>naturalidade</span></li>
+        <li>Outros serviços <span>a listar com você</span></li>
+      </ul>
+      <a class="btn" style="align-self:flex-start" href="https://wa.me/5541991556021?text=Oi!%20Quero%20agendar%20manicure%20russa." target="_blank" rel="noopener">Agendar manicure russa</a>
+    </div>
+    <div class="door">
+      <span class="k">Para profissionais</span>
+      <h2>Cursos</h2>
+      <ul>
+        <li>Curso MR <span>manicure russa</span></li>
+        <li>Curso FVSM <span>a descrever</span></li>
+        <li>Worknails <span>a descrever</span></li>
+      </ul>
+      <a class="btn ghost" style="align-self:flex-start" href="#cursos">Ver cursos</a>
+    </div>
+  </div>
+</div>
+
+<section class="what">
+  <div class="wrap grid">
+    <div>
+      <h2>Por que manicure russa?</h2>
+      <p>Quem procura no Google ainda não sabe a diferença. O site explica em 20 segundos e manda direto pro agendamento. O texto final é seu: aqui vai um rascunho pra você ajustar.</p>
+    </div>
+    <div class="compare" aria-label="Comparação ilustrativa">
+      <div><span>Manicure comum</span><span>Manicure russa</span></div>
+      <div><span>Feita com água</span><span>Feita a seco, com broca</span></div>
+      <div><span>Alicate na cutícula</span><span>Acabamento rente e limpo</span></div>
+      <div><span>Esmalte comum</span><span>Combina com esmaltação em gel</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cursos" id="cursos">
+  <div class="wrap">
+    <h2>Cursos presenciais.</h2>
+    <p style="max-width:52ch;color:#2c3a33;margin-top:14px">Turmas que hoje só aparecem nos destaques e nos posts. Cada curso ganha a sua página, com data, vagas e inscrição.</p>
+    <div class="cards">
+      <a class="curso" href="https://wa.me/5541991556021?text=Oi%20Monique!%20Quero%20saber%20do%20Curso%20MR." target="_blank" rel="noopener"><span class="tag">curso</span><h3>MR</h3><p>Manicure russa, a especialidade da casa.</p><em>Quero saber →</em></a>
+      <a class="curso" href="https://wa.me/5541991556021?text=Oi%20Monique!%20Quero%20saber%20do%20Curso%20FVSM." target="_blank" rel="noopener"><span class="tag">curso</span><h3>FVSM</h3><p>Conteúdo a descrever com você.</p><em>Quero saber →</em></a>
+      <a class="curso" href="https://wa.me/5541991556021?text=Oi%20Monique!%20Quero%20saber%20do%20Worknails." target="_blank" rel="noopener"><span class="tag">evento</span><h3>Worknails</h3><p>Conteúdo a descrever com você.</p><em>Quero saber →</em></a>
+    </div>
+    <p class="obs">Nomes tirados dos destaques do Instagram (WORKNAILS, CURSO MR, CURSO FVSM). Datas, carga horária e valores a incluir.</p>
+  </div>
+</section>
+
+<section class="local">
+  <div class="wrap">
+    <div>
+      <h2>Estúdio na República Argentina.</h2>
+      <p style="margin-top:14px;color:#2c3a33;max-width:40ch">5,0 no Google, com 163 avaliações. Atendimento com hora marcada.</p>
+      <p style="margin-top:22px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Studio%20Unhas%20Monique%20Caldeira%2C%20Av.%20Rep.%20Argentina%2C%201336%2C%20Curitiba" target="_blank" rel="noopener">Abrir no Google Maps</a></p>
+    </div>
+    <dl>
+      <div><dt>Endereço</dt><dd>Av. Rep. Argentina, 1336 – Água Verde, Curitiba – PR, 80240-210</dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5541991556021" target="_blank" rel="noopener">(41) 99155-6021</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/moniquecaldeiranails/" target="_blank" rel="noopener">@moniquecaldeiranails</a></dd></div>
+      <div><dt>TikTok</dt><dd><a href="https://www.tiktok.com/@moniquecaldeiranails" target="_blank" rel="noopener">@moniquecaldeiranails</a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Monique Caldeira · Curitiba</span><span>Prévia conceitual feita por Pedro para apresentação. Não é o site oficial; dados a validar.</span></div></footer>
+</body>
+</html>

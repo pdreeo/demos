@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Healthy Hair — espaço de beleza nas Mercês, Curitiba (prévia)</title>
+<meta name="description" content="Prévia não oficial de site para o Healthy Hair: cabelos, unhas, cílios, sobrancelha, estética e laser num endereço só, nas Mercês.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--board:#151515;--board2:#222;--cream:#f1ebe2;--cream2:#e5dccf;--sage:#8fa58a;--sage2:#5f7a5b;--ink:#151515;--mute:#6a655d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Public Sans',system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 36px);margin-inline:auto}
+.bs{font-family:'Big Shoulders Display',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:.9}
+
+header{background:var(--board);color:var(--cream)}
+header .wrap{height:60px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:'Big Shoulders Display';font-weight:900;font-size:24px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.logo span{color:var(--sage)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--sage2);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 20px;transition:background .15s,transform .12s}
+.btn:hover{background:#4c6449}
+.btn:active{transform:scale(.97)}
+.btn.cr{background:var(--cream);color:var(--board)}
+.btn.cr:hover{background:#fff}
+header .btn{padding:8px 14px;font-size:13px}
+
+/* hero: quadro de letras de recepção */
+.hero{background:var(--board);color:var(--cream);padding:56px 0 72px}
+.hero .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(60px,9vw,132px);font-weight:900}
+.hero h1 span{color:var(--sage)}
+.hero p{font-size:19px;max-width:38ch;margin-top:22px;opacity:.88}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.felt{background:repeating-linear-gradient(0deg,#1d1d1d 0 6px,#191919 6px 12px);border:10px solid #3a2f26;padding:26px 24px;font-family:'Big Shoulders Display';font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(18px,2.2vw,24px);line-height:1.6;color:#f5f2ec;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.felt .t{font-size:13px;letter-spacing:.3em;opacity:.7;display:block;margin-bottom:10px}
+.felt a{display:flex;justify-content:space-between;text-decoration:none;border-bottom:1px dashed rgba(245,242,236,.15)}
+.felt a:hover{color:var(--sage)}
+.felt a em{font-style:normal;opacity:.55}
+
+/* diretório */
+section{padding:88px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.sh h2{font-size:clamp(46px,6.4vw,86px);font-weight:900}
+.sh p{max-width:40ch;color:var(--mute)}
+.dir{display:grid;grid-template-columns:repeat(3,1fr);border-top:3px solid var(--ink)}
+.area{padding:26px 24px 30px 0;border-bottom:1px solid var(--cream2);display:flex;flex-direction:column;gap:10px;text-decoration:none}
+.area:nth-child(3n+2),.area:nth-child(3n+3){padding-left:24px;border-left:1px solid var(--cream2)}
+.area .n{font-family:'Big Shoulders Display';font-weight:800;font-size:15px;color:var(--sage2);letter-spacing:.14em}
+.area b{font-family:'Big Shoulders Display';font-weight:900;text-transform:uppercase;font-size:clamp(34px,3.6vw,48px);line-height:.92;transition:color .15s}
+.area:hover b{color:var(--sage2)}
+.area span{font-size:15px;color:var(--mute)}
+.area em{font-style:normal;font-weight:700;font-size:14px;margin-top:6px}
+
+/* combo de um dia */
+.combo{background:var(--sage)}
+.combo .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.combo h2{font-size:clamp(46px,6vw,80px);font-weight:900;color:var(--board)}
+.combo p{font-size:18px;margin-top:16px;max-width:42ch}
+.timeline{list-style:none;background:var(--cream);padding:24px 26px}
+.timeline li{display:grid;grid-template-columns:70px 1fr;padding:12px 0;border-bottom:1px solid var(--cream2);gap:10px}
+.timeline li:last-child{border-bottom:0}
+.timeline b{font-family:'Big Shoulders Display';font-size:22px}
+
+/* equipe */
+.equipe .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.equipe blockquote{font-family:'Big Shoulders Display';font-weight:800;text-transform:uppercase;font-size:clamp(32px,4vw,52px);line-height:.98}
+.equipe cite{display:block;font-family:'Public Sans';text-transform:none;font-style:normal;font-size:14px;color:var(--mute);margin-top:14px;font-weight:500}
+.slot{aspect-ratio:4/3;border:3px dashed var(--ink);display:flex;align-items:flex-end;padding:14px;font-weight:700;font-size:13px}
+
+.local{background:var(--board);color:var(--cream)}
+.local .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.local h2{font-size:clamp(44px,6vw,76px);font-weight:900}
+.local dl div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid rgba(241,235,226,.15)}
+.local dt{font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.6;padding-top:3px}
+
+footer{background:#0c0c0c;color:rgba(241,235,226,.55);padding:24px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:860px){
+  .hero .grid,.combo .grid,.equipe .grid,.local .grid{grid-template-columns:1fr;gap:32px}
+  .dir{grid-template-columns:1fr 1fr}
+  .area,.area:nth-child(3n+2),.area:nth-child(3n+3){padding:22px 14px 24px 0;border-left:0}
+  .area:nth-child(2n){padding-left:14px;border-left:1px solid var(--cream2)}
+  section{padding:60px 0}
+}
+@media (max-width:440px){.dir{grid-template-columns:1fr}.area:nth-child(2n){padding-left:0;border-left:0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">Healthy <span>Hair</span></a>
+    <a class="btn" href="https://wa.me/5541996653827?text=Oi!%20Vi%20o%20site%20do%20Healthy%20Hair." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <h1 class="bs">Tudo num <span>endereço</span> só.</h1>
+      <p>Cabelo, unha, cílios, sobrancelha, estética facial e corporal e laser, nas Mercês. "Espaço completo e com toda atenção que você merece", como diz a bio.</p>
+      <div class="ctas">
+        <a class="btn" href="https://wa.me/5541996653827?text=Oi!%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar no WhatsApp</a>
+        <a class="btn cr" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+    <div class="felt" aria-label="Quadro de serviços">
+      <span class="t">Healthy Hair · Mercês</span>
+      <a href="#servicos">Cabelos <em>→</em></a>
+      <a href="#servicos">Unhas <em>→</em></a>
+      <a href="#servicos">Cílios <em>→</em></a>
+      <a href="#servicos">Sobrancelhas <em>→</em></a>
+      <a href="#servicos">Estética <em>→</em></a>
+      <a href="#servicos">Laser <em>→</em></a>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="sh"><h2 class="bs">Seis áreas, uma agenda.</h2><p>As mesmas áreas dos destaques do Instagram. Toque numa pra chamar já com o serviço escrito.</p></div>
+    <div class="dir">
+      <a class="area" href="https://wa.me/5541996653827?text=Oi!%20Quero%20agendar%20cabelo." target="_blank" rel="noopener"><span class="n">01</span><b>Cabelos</b><span>Corte, cor e tratamento</span><em>Agendar →</em></a>
+      <a class="area" href="https://wa.me/5541996653827?text=Oi!%20Quero%20agendar%20unhas." target="_blank" rel="noopener"><span class="n">02</span><b>Unhas</b><span>Mãos e pés</span><em>Agendar →</em></a>
+      <a class="area" href="https://wa.me/5541996653827?text=Oi!%20Quero%20agendar%20c%C3%ADlios." target="_blank" rel="noopener"><span class="n">03</span><b>Cílios</b><span>Extensão e manutenção</span><em>Agendar →</em></a>
+      <a class="area" href="https://wa.me/5541996653827?text=Oi!%20Quero%20agendar%20sobrancelha." target="_blank" rel="noopener"><span class="n">04</span><b>Sobrancelhas</b><span>Design</span><em>Agendar →</em></a>
+      <a class="area" href="https://wa.me/5541996653827?text=Oi!%20Quero%20saber%20da%20est%C3%A9tica%20facial%20e%20corporal." target="_blank" rel="noopener"><span class="n">05</span><b>Estética</b><span>Facial e corporal</span><em>Agendar →</em></a>
+      <a class="area" href="https://wa.me/5541996653827?text=Oi!%20Quero%20saber%20do%20laser." target="_blank" rel="noopener"><span class="n">06</span><b>Laser</b><span>Com avaliação</span><em>Agendar →</em></a>
+    </div>
+    <p style="font-size:13px;color:var(--mute);margin-top:16px">As descrições de cada área são rascunho. Serviços exatos e preços a confirmar com vocês.</p>
+  </div>
+</section>
+
+<section class="combo">
+  <div class="wrap grid">
+    <div>
+      <h2 class="bs">Resolve tudo numa tarde.</h2>
+      <p>A vantagem de um espaço completo é marcar tudo junto. Esse bloco ajuda a cliente a montar o próprio combo e mandar de uma vez.</p>
+      <p style="margin-top:24px"><a class="btn" style="background:var(--board)" href="https://wa.me/5541996653827?text=Oi!%20Quero%20marcar%20mais%20de%20um%20servi%C3%A7o%20no%20mesmo%20dia." target="_blank" rel="noopener">Marcar mais de um serviço</a></p>
+    </div>
+    <ol class="timeline" aria-label="Exemplo de tarde">
+      <li><b>14h</b><span>Sobrancelha</span></li>
+      <li><b>14h40</b><span>Unhas</span></li>
+      <li><b>16h</b><span>Escova</span></li>
+      <li><b>17h</b><span>Pronta. (exemplo ilustrativo)</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="equipe">
+  <div class="wrap grid">
+    <div>
+      <blockquote>"Um ambiente agradável, calmo e com pessoas de bem com a vida!"<cite>avaliação no Google · 4,9 de nota, com 86 avaliações</cite></blockquote>
+    </div>
+    <div class="slot">foto: a equipe ou o espaço (de vocês)</div>
+  </div>
+</section>
+
+<section class="local">
+  <div class="wrap grid">
+    <div>
+      <h2 class="bs">Nas Mercês.</h2>
+      <p style="opacity:.8;margin-top:14px;max-width:38ch">Hoje o Google mostra que fecha às 19h. A grade completa de horários fica pra confirmar com vocês.</p>
+      <p style="margin-top:22px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Healthy%20Hair%2C%20R.%20Ten.%20Jo%C3%A3o%20Gomes%20da%20Silva%2C%20204%2C%20Curitiba" target="_blank" rel="noopener">Abrir no Google Maps</a></p>
+    </div>
+    <dl>
+      <div><dt>Endereço</dt><dd>R. Ten. João Gomes da Silva, 204 – Mercês, Curitiba – PR, 80810-100</dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5541996653827" target="_blank" rel="noopener">(41) 99665-3827</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/healthyhair.merces/" target="_blank" rel="noopener">@healthyhair.merces</a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Healthy Hair · Curitiba</span><span>Prévia conceitual feita por Pedro para apresentação. Não é o site oficial; fotos e dados a validar.</span></div></footer>
+</body>
+</html>

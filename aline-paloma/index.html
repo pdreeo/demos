@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Aline Paloma Studio — sobrancelhas, cílios e cursos em Curitiba (prévia)</title>
+<meta name="description" content="Prévia não oficial de site para o Aline Paloma Studio: micropigmentação, sobrancelhas, cílios e cursos do iniciante ao avançado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#24132f;--plum2:#341d45;--mag:#d72f7c;--leaf:#3e6b3b;--leaf2:#cfe3c4;--paper:#fbf6f8;--ink:#1d1222;--mute:#6b5c70}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:'Syne',system-ui,sans-serif;line-height:.95;letter-spacing:-.02em}
+.star{display:inline-block;width:1em;height:1em;background:var(--mag);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+
+header{position:sticky;top:0;z-index:10;background:var(--plum);color:#fff}
+header .wrap{height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-family:'Syne';font-weight:800;font-size:18px;text-decoration:none;letter-spacing:-.01em;display:flex;gap:8px;align-items:center}
+.logo .star{width:14px;height:14px}
+header nav{display:flex;gap:24px;font-size:14px}
+header nav a{text-decoration:none;opacity:.85}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 20px;background:var(--mag);color:#fff;border:2px solid var(--mag);transition:background .15s,color .15s,transform .12s}
+.btn:hover{background:#b9246a;border-color:#b9246a}
+.btn:active{transform:scale(.97)}
+.btn.out{background:transparent;color:inherit;border-color:currentColor}
+.btn.out:hover{background:#fff;color:var(--plum);border-color:#fff}
+header .btn{padding:8px 14px;font-size:13px}
+
+/* hero dividido: agendar | aprender */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100svh - 62px);max-height:820px}
+.side{padding:60px 48px 48px;display:flex;flex-direction:column;justify-content:space-between;gap:32px;position:relative;overflow:hidden}
+.side.a{background:var(--plum2);color:#fff}
+.side.b{background:var(--leaf);color:#fff}
+.side .k{font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.side h1,.side h2{font-size:clamp(44px,6vw,86px);margin-top:14px}
+.side p{max-width:34ch;font-size:17px;opacity:.9;margin-top:16px}
+.side ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.side li{border:1.5px solid rgba(255,255,255,.45);padding:6px 12px;font-size:14px}
+.side .bigstar{position:absolute;right:-50px;top:-40px;width:220px;height:220px;opacity:.95;animation:gira 30s linear infinite}
+.side.b .bigstar{background:var(--leaf2);right:auto;left:-70px;top:auto;bottom:-80px;width:200px;height:200px;opacity:.25}
+@keyframes gira{to{transform:rotate(360deg)}}
+.side .row{display:flex;gap:10px;flex-wrap:wrap}
+
+/* faixa de credencial */
+.cred{background:var(--ink);color:#fff}
+.cred .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.cred div{padding:24px 20px 24px 0;border-right:1px solid rgba(255,255,255,.15)}
+.cred div+div{padding-left:20px}
+.cred div:last-child{border-right:0}
+.cred b{font-family:'Syne';font-size:34px;display:block;line-height:1}
+.cred span{font-size:14px;opacity:.75}
+
+section{padding:90px 0}
+.title{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:38px}
+.title h2{font-size:clamp(38px,5vw,64px)}
+.title p{color:var(--mute);max-width:40ch}
+
+/* procedimentos como lista grande */
+.proc{border-top:2px solid var(--ink)}
+.proc a{display:grid;grid-template-columns:60px 1fr auto;gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid #d9cfdc;text-decoration:none;transition:background .15s,padding .2s}
+.proc a:hover{background:#f3e7ef;padding-left:12px}
+.proc .n{font-family:'Syne';font-weight:700;color:var(--mag)}
+.proc b{font-family:'Syne';font-size:clamp(24px,3vw,36px);font-weight:700;letter-spacing:-.02em}
+.proc span{font-size:14px;color:var(--mute)}
+
+/* cursos */
+.cursos{background:var(--leaf2)}
+.niveis{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--leaf)}
+.nivel{padding:30px 26px;border-right:2px solid var(--leaf);background:var(--paper)}
+.nivel:last-child{border-right:0}
+.nivel .k{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);font-weight:700}
+.nivel h3{font-size:28px;margin:10px 0 12px}
+.nivel p{font-size:15px;color:var(--mute)}
+.cursos .foot{margin-top:24px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.cursos small{color:var(--leaf)}
+
+/* quem sou eu */
+.eu{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.slot{aspect-ratio:4/5;border:2px dashed var(--mag);display:flex;align-items:flex-end;padding:16px;font-size:13px;color:var(--mag);font-weight:700;background:#fbeaf2}
+.eu h2{font-size:clamp(38px,5vw,62px)}
+.eu p{font-size:18px;margin-top:18px;max-width:44ch;color:#3e3044}
+
+/* local */
+.local{background:var(--plum);color:#fff}
+.local .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.local h2{font-size:clamp(38px,5vw,60px)}
+.local dl div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.local dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;padding-top:3px}
+
+footer{background:var(--ink);color:rgba(255,255,255,.6);font-size:13px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:860px){
+  header nav{display:none}
+  .hero{grid-template-columns:1fr;max-height:none;min-height:0}
+  .side{padding:44px 22px 40px}
+  .cred .wrap{grid-template-columns:1fr}
+  .cred div,.cred div+div{padding:16px 0;border-right:0;border-bottom:1px solid rgba(255,255,255,.15)}
+  section{padding:60px 0}
+  .proc a{grid-template-columns:40px 1fr}
+  .proc span{grid-column:2}
+  .niveis{grid-template-columns:1fr}
+  .nivel{border-right:0;border-bottom:2px solid var(--leaf)}
+  .nivel:last-child{border-bottom:0}
+  .eu,.local .wrap{grid-template-columns:1fr;gap:28px}
+  .slot{aspect-ratio:4/3}
+}
+@media (prefers-reduced-motion:reduce){.side .bigstar{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#"><span class="star"></span>Aline Paloma Studio</a>
+    <nav><a href="#procedimentos">Procedimentos</a><a href="#cursos">Cursos</a><a href="#local">Onde fica</a></nav>
+    <a class="btn" href="https://wa.me/5541987817765?text=Oi%20Aline!%20Vi%20o%20site%20e%20quero%20agendar." target="_blank" rel="noopener">Agendar</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="side a">
+    <span class="star bigstar" aria-hidden="true"></span>
+    <div>
+      <span class="k">Para você</span>
+      <h1>Vem fazer.</h1>
+      <p>Sobrancelha, micropigmentação, cílios e make, com quem faz isso há mais de 9 anos.</p>
+      <ul><li>Sobrancelhas</li><li>Micropigmentação</li><li>Lábios</li><li>Cílios</li><li>Make</li></ul>
+    </div>
+    <div class="row">
+      <a class="btn" href="https://wa.me/5541987817765?text=Oi%20Aline!%20Quero%20agendar%20um%20procedimento." target="_blank" rel="noopener">Agendar no WhatsApp</a>
+      <a class="btn out" href="#procedimentos">Ver procedimentos</a>
+    </div>
+  </div>
+  <div class="side b">
+    <span class="star bigstar" aria-hidden="true"></span>
+    <div>
+      <span class="k">Para profissionais</span>
+      <h2>Vem aprender.</h2>
+      <p>Cursos do iniciante ao avançado, com a mesma técnica que ela usa no estúdio.</p>
+    </div>
+    <div class="row">
+      <a class="btn out" href="#cursos">Ver os cursos</a>
+    </div>
+  </div>
+</div>
+
+<div class="cred">
+  <div class="wrap">
+    <div><b>9+ anos</b><span>de experiência, segundo a bio</span></div>
+    <div><b>5,0</b><span>de nota no Google</span></div>
+    <div><b>312</b><span>fotos publicadas no perfil do Google</span></div>
+  </div>
+</div>
+
+<section id="procedimentos">
+  <div class="wrap">
+    <div class="title"><h2>Procedimentos.</h2><p>Toca no que você quer e já abre o WhatsApp com a mensagem pronta.</p></div>
+    <div class="proc">
+      <a href="https://wa.me/5541987817765?text=Oi!%20Quero%20agendar%20design%20de%20sobrancelha." target="_blank" rel="noopener"><span class="n">01</span><b>Design de sobrancelha</b><span>agendar →</span></a>
+      <a href="https://wa.me/5541987817765?text=Oi!%20Quero%20saber%20da%20micropigmenta%C3%A7%C3%A3o%20de%20sobrancelha." target="_blank" rel="noopener"><span class="n">02</span><b>Micropigmentação</b><span>agendar →</span></a>
+      <a href="https://wa.me/5541987817765?text=Oi!%20Quero%20saber%20da%20micropigmenta%C3%A7%C3%A3o%20de%20l%C3%A1bios." target="_blank" rel="noopener"><span class="n">03</span><b>Lábios</b><span>agendar →</span></a>
+      <a href="https://wa.me/5541987817765?text=Oi!%20Quero%20agendar%20extens%C3%A3o%20de%20c%C3%ADlios." target="_blank" rel="noopener"><span class="n">04</span><b>Extensão de cílios</b><span>agendar →</span></a>
+      <a href="https://wa.me/5541987817765?text=Oi!%20Quero%20agendar%20uma%20make." target="_blank" rel="noopener"><span class="n">05</span><b>Make</b><span>agendar →</span></a>
+    </div>
+    <p style="font-size:13px;color:var(--mute);margin-top:16px">Lista tirada da bio e dos destaques do Instagram. Duração, preço e cuidados de cada procedimento a completar com você.</p>
+  </div>
+</section>
+
+<section class="cursos" id="cursos">
+  <div class="wrap">
+    <div class="title"><h2>Cursos, do zero ao avançado.</h2><p>Hoje os cursos aparecem só num destaque do Instagram. Aqui cada turma pode ter data, vagas e o que a aluna leva.</p></div>
+    <div class="niveis">
+      <div class="nivel"><span class="k">Nível 1</span><h3>Iniciante</h3><p>Para quem nunca pegou numa pinça. Conteúdo, carga horária e data a definir com você.</p></div>
+      <div class="nivel"><span class="k">Nível 2</span><h3>Aperfeiçoamento</h3><p>Para quem já atende e quer subir o nível da técnica.</p></div>
+      <div class="nivel"><span class="k">Nível 3</span><h3>Avançado</h3><p>Técnicas de micropigmentação e cílios mais exigentes.</p></div>
+    </div>
+    <div class="foot">
+      <a class="btn" style="background:var(--leaf);border-color:var(--leaf)" href="https://wa.me/5541987817765?text=Oi%20Aline!%20Quero%20saber%20dos%20pr%C3%B3ximos%20cursos." target="_blank" rel="noopener">Quero saber da próxima turma</a>
+      <small>Os nomes dos níveis são ilustrativos.</small>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap eu">
+    <div class="slot">foto: a Aline atendendo (de vocês)</div>
+    <div>
+      <h2>"Vem saber quem sou eu e o que eu faço."</h2>
+      <p>A frase é de um post do seu Instagram e vira a seção "sobre" do site: sua história, as técnicas que você usa e as premiações (você tem um destaque com esse nome).</p>
+    </div>
+  </div>
+</section>
+
+<section class="local" id="local">
+  <div class="wrap">
+    <div>
+      <h2>Onde fica.</h2>
+      <p style="opacity:.8;margin-top:16px;max-width:38ch">Com hora marcada. Endereço do perfil do Google. A bio do Instagram fala em Batel: confirmar qual vale.</p>
+      <p style="margin-top:24px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Aline%20Paloma%20Studio%2C%20Av.%20Igua%C3%A7u%2C%202947%2C%20Curitiba" target="_blank" rel="noopener">Abrir no Google Maps</a></p>
+    </div>
+    <dl>
+      <div><dt>Endereço</dt><dd>Av. Iguaçu, 2947, 9º andar, sala 91 – Água Verde, Curitiba – PR, 80240-031</dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5541987817765" target="_blank" rel="noopener">(41) 98781-7765</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/alinepalomastudio/" target="_blank" rel="noopener">@alinepalomastudio</a></dd></div>
+      <div><dt>Horário</dt><dd>Com hora marcada. Dias e horários a confirmar.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Aline Paloma Studio · Curitiba</span><span>Prévia conceitual feita por Pedro para apresentação. Não é o site oficial; fotos e dados a validar.</span></div></footer>
+</body>
+</html>

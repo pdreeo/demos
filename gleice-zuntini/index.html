@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Studio Gleice Zuntini — fibra de vidro no Hauer, Curitiba (prévia)</title>
+<meta name="description" content="Prévia não oficial de site para o Studio Gleice Zuntini: unhas em fibra de vidro, gel e o curso Expert Fibra.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--nude:#f2e7dd;--nude2:#e8d6c8;--blush:#d9a99a;--cocoa:#3a2620;--cocoa2:#5a3d33;--white:#fffdfb;--mute:#7c665c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--cocoa);font-family:'Jost',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:'Tenor Sans',sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em}
+
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:70px}
+.name{text-decoration:none;font-family:'Tenor Sans';font-size:15px;letter-spacing:.32em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--cocoa);color:var(--white);text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.02em;padding:13px 22px;border-radius:40px;border:1px solid var(--cocoa);transition:background .15s,color .15s,transform .12s}
+.btn:hover{background:var(--cocoa2)}
+.btn:active{transform:scale(.97)}
+.btn.soft{background:transparent;color:var(--cocoa)}
+.btn.soft:hover{background:var(--cocoa);color:var(--white)}
+header .btn{padding:9px 16px;font-size:14px}
+
+/* hero com "fibras" */
+.hero{background:var(--nude);position:relative;overflow:hidden}
+.hero .wrap{padding:90px 0 100px;position:relative;z-index:1}
+.hero .k{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--mute)}
+.hero h1{font-size:clamp(50px,8vw,116px);margin:18px 0 22px;max-width:12ch}
+.hero p{font-size:19px;max-width:40ch}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.fibers{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+.fibers path{fill:none;stroke:var(--white);stroke-width:1.2}
+.fibers path:nth-child(3n){stroke:var(--blush)}
+
+/* serviços como unhas */
+section{padding:92px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.sh h2{font-size:clamp(38px,5vw,62px)}
+.sh p{max-width:38ch;color:var(--mute)}
+.nails{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;align-items:end}
+.nail{text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.nail i{display:block;width:100%;max-width:120px;aspect-ratio:.62;border-radius:50% 50% 12px 12px/62% 62% 12px 12px;background:linear-gradient(160deg,var(--white) 0 18%,var(--nude2) 18% 100%);border:1px solid var(--nude2);transition:transform .25s cubic-bezier(.2,.8,.2,1),background .2s}
+.nail:nth-child(2) i{background:linear-gradient(160deg,var(--white) 0 18%,var(--blush) 18%)}
+.nail:nth-child(3) i{background:linear-gradient(160deg,var(--white) 0 18%,#c47a6c 18%)}
+.nail:nth-child(4) i{background:linear-gradient(160deg,var(--white) 0 18%,var(--nude) 18% 70%,var(--white) 70%)}
+.nail:nth-child(5) i{background:linear-gradient(160deg,var(--white) 0 18%,#e6c3b3 18%)}
+.nail:nth-child(6) i{background:linear-gradient(160deg,var(--white) 0 18%,var(--cocoa2) 18%)}
+.nail:hover i{transform:translateY(-8px)}
+.nail b{font-family:'Tenor Sans';font-weight:400;font-size:17px;line-height:1.2}
+.nail span{font-size:13px;color:var(--mute);margin-top:-8px}
+.obs{font-size:13px;color:var(--mute);margin-top:26px}
+
+/* expert fibra */
+.expert{background:var(--cocoa);color:var(--nude)}
+.expert .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.expert .k{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--blush)}
+.expert h2{font-size:clamp(46px,6.6vw,88px);margin:14px 0 18px}
+.expert p{opacity:.85;font-size:18px;max-width:44ch}
+.box{border:1px solid rgba(242,231,221,.3);padding:30px}
+.box dl div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid rgba(242,231,221,.18)}
+.box dt{font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.6;padding-top:3px}
+
+/* cafezinho */
+.cafe .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.cup{aspect-ratio:1;max-width:360px;border-radius:50%;background:var(--nude);display:grid;place-items:center;position:relative}
+.cup::before{content:"";width:58%;aspect-ratio:1;border-radius:50%;background:var(--cocoa2);box-shadow:inset 0 0 0 14px var(--white)}
+.cup span{position:absolute;bottom:-28px;font-size:13px;color:var(--mute)}
+.cafe h2{font-size:clamp(36px,4.6vw,56px)}
+.cafe blockquote{font-family:'Tenor Sans';font-size:22px;line-height:1.35;margin-top:22px;padding-left:18px;border-left:2px solid var(--blush)}
+.cafe cite{display:block;font-family:'Jost';font-style:normal;font-size:13px;color:var(--mute);margin-top:8px}
+
+/* local */
+.local{background:var(--nude)}
+.local .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.local h2{font-size:clamp(36px,4.6vw,56px)}
+.local dl div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--nude2)}
+.local dt{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+
+footer{background:var(--cocoa);color:rgba(242,231,221,.6);padding:26px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .nails{grid-template-columns:repeat(3,1fr);row-gap:34px}
+  .expert .grid,.cafe .grid,.local .wrap{grid-template-columns:1fr;gap:34px}
+  .cup{max-width:240px}
+  section{padding:62px 0}
+  .hero .wrap{padding:56px 0 64px}
+}
+@media (max-width:420px){.nails{grid-template-columns:repeat(2,1fr)}}
+@media (prefers-reduced-motion:reduce){.nail:hover i{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="name" href="#">Gleice Zuntini</a>
+    <a class="btn" href="https://wa.me/5541996514752?text=Oi%20Gleice!%20Vi%20o%20site." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <svg class="fibers" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M620 -20 C760 160 900 260 1220 300"/><path d="M660 -20 C800 200 950 300 1220 360"/><path d="M700 -20 C840 230 980 340 1220 420"/>
+    <path d="M740 -20 C880 260 1010 380 1220 480"/><path d="M780 -20 C920 290 1040 420 1220 540"/><path d="M820 -20 C960 320 1080 470 1220 620"/>
+    <path d="M580 -20 C720 130 870 220 1220 240"/><path d="M540 -20 C690 100 840 180 1220 180"/>
+  </svg>
+  <div class="wrap">
+    <span class="k">Nail designer · Hauer · Curitiba</span>
+    <h1>Especialista em fibra de vidro.</h1>
+    <p>Alongamento em fibra, gel e nail art, feito com capricho e com cafezinho na mesa. E pra quem quer aprender, o curso Expert Fibra.</p>
+    <div class="ctas">
+      <a class="btn" href="https://wa.me/5541996514752?text=Oi%20Gleice!%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar horário</a>
+      <a class="btn soft" href="#expert">Curso Expert Fibra</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sh"><h2>O que ela faz.</h2><p>Escolhe e já chama no WhatsApp, com a mensagem pronta.</p></div>
+    <div class="nails">
+      <a class="nail" href="https://wa.me/5541996514752?text=Oi!%20Quero%20alongamento%20em%20fibra%20de%20vidro." target="_blank" rel="noopener"><i></i><b>Fibra de vidro</b><span>alongamento</span></a>
+      <a class="nail" href="https://wa.me/5541996514752?text=Oi!%20Quero%20esmalta%C3%A7%C3%A3o%20em%20gel." target="_blank" rel="noopener"><i></i><b>Esmaltação em gel</b><span>na unha natural</span></a>
+      <a class="nail" href="https://wa.me/5541996514752?text=Oi!%20Quero%20banho%20de%20gel." target="_blank" rel="noopener"><i></i><b>Banho de gel</b><span>reforço</span></a>
+      <a class="nail" href="https://wa.me/5541996514752?text=Oi!%20Quero%20fazer%20nail%20art." target="_blank" rel="noopener"><i></i><b>Nail art</b><span>decoração</span></a>
+      <a class="nail" href="https://wa.me/5541996514752?text=Oi!%20Quero%20agendar%20a%20manuten%C3%A7%C3%A3o." target="_blank" rel="noopener"><i></i><b>Retorno</b><span>manutenção</span></a>
+      <a class="nail" href="https://wa.me/5541996514752?text=Oi!%20Quero%20agendar%20uma%20remo%C3%A7%C3%A3o." target="_blank" rel="noopener"><i></i><b>Remoção</b><span>sem agredir</span></a>
+    </div>
+    <p class="obs">Serviços tirados dos destaques do Instagram. Preços e duração a confirmar com você.</p>
+  </div>
+</section>
+
+<section class="expert" id="expert">
+  <div class="wrap grid">
+    <div>
+      <span class="k">Curso presencial · Curitiba</span>
+      <h2>Expert Fibra.</h2>
+      <p>"Transformando talento em propósito e sucesso." O curso que hoje tem destaque próprio no Instagram e um botão no Linktree ganha uma página com tudo que a aluna precisa saber antes de chamar.</p>
+      <p style="margin-top:26px"><a class="btn" style="background:var(--nude);color:var(--cocoa);border-color:var(--nude)" href="https://wa.me/5541996514752?text=Oi%20Gleice!%20Quero%20saber%20do%20curso%20Expert%20Fibra." target="_blank" rel="noopener">Quero saber da próxima turma</a></p>
+    </div>
+    <div class="box">
+      <dl>
+        <div><dt>Formato</dt><dd>Presencial, no studio</dd></div>
+        <div><dt>Para quem</dt><dd>A definir com você</dd></div>
+        <div><dt>Duração</dt><dd>A definir com você</dd></div>
+        <div><dt>Próxima turma</dt><dd>A definir com você</dd></div>
+        <div><dt>Dúvidas</dt><dd>Você tem um destaque "Dúvidas do Curso": as respostas entram aqui</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="cafe">
+  <div class="wrap grid">
+    <div class="cup" aria-hidden="true"><span>o cafezinho das avaliações</span></div>
+    <div>
+      <h2>Tem até cafezinho.</h2>
+      <p style="margin-top:14px;color:var(--mute)">5,0 no Google, com 53 avaliações. Quase todas falam do capricho e do atendimento.</p>
+      <blockquote>"Muito atenciosa, dedicada e detalhista no trabalho que ela entrega."<cite>avaliação no Google</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="local">
+  <div class="wrap">
+    <div>
+      <h2>No Hauer.</h2>
+      <p style="margin-top:14px;color:var(--mute);max-width:38ch">Atendimento com hora marcada.</p>
+      <p style="margin-top:22px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Studio%20Gleice%20Zuntini%2C%20R.%20Paulo%20Set%C3%BAbal%2C%201645%2C%20Curitiba" target="_blank" rel="noopener">Abrir no Google Maps</a></p>
+    </div>
+    <dl>
+      <div><dt>Endereço</dt><dd>R. Paulo Setúbal, 1645 – Hauer, Curitiba – PR, 81670-130</dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5541996514752" target="_blank" rel="noopener">(41) 99651-4752</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/nailsgleicezuntini/" target="_blank" rel="noopener">@nailsgleicezuntini</a></dd></div>
+      <div><dt>Horário</dt><dd>A confirmar com você</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Studio Gleice Zuntini · Curitiba</span><span>Prévia conceitual feita por Pedro para apresentação. Não é o site oficial; fotos e dados a validar.</span></div></footer>
+</body>
+</html>

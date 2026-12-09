@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Estética Danielle Bocchi — Centro Cívico, Curitiba (prévia)</title>
+<meta name="description" content="Prévia não oficial de site para a Estética Danielle Bocchi: facial, corporal, glúteos e o protocolo Lipo Shape.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--nude:#efe2d6;--nude2:#e4d0bf;--sand:#f8f2ec;--rose:#a8605a;--rose2:#8c4943;--esp:#2b1e19;--mute:#76665d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--esp);font-family:'Figtree',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:'Gloock',Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+
+header{border-bottom:1px solid var(--nude2);background:var(--sand);position:sticky;top:0;z-index:10}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.brand{text-decoration:none;line-height:1.05}
+.brand b{font-family:'Gloock';font-weight:400;font-size:21px;display:block}
+.brand small{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--esp);color:var(--sand);text-decoration:none;font-weight:600;font-size:15px;padding:13px 22px;border:1.5px solid var(--esp);transition:background .15s,color .15s,transform .12s}
+.btn:hover{background:var(--rose2);border-color:var(--rose2)}
+.btn:active{transform:scale(.97)}
+.btn.line{background:transparent;color:var(--esp)}
+.btn.line:hover{background:var(--esp);color:var(--sand)}
+header .btn{padding:9px 16px;font-size:14px}
+
+/* hero: o protocolo como protagonista */
+.hero{padding:80px 0 0}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:end}
+.hero .k{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+.hero h1{font-size:clamp(54px,8vw,112px);margin:16px 0 22px}
+.hero h1 span{display:block;color:var(--rose)}
+.hero p{font-size:19px;max-width:42ch;color:#4c3d36}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.panel{background:var(--nude);aspect-ratio:3/4;position:relative;display:flex;align-items:flex-end;padding:22px;overflow:hidden}
+.panel::before{content:"";position:absolute;inset:12% 18% 22%;border-radius:50% 50% 46% 46%/60% 60% 40% 40%;background:var(--nude2)}
+.panel::after{content:"";position:absolute;left:50%;top:8%;bottom:8%;width:1.5px;background:var(--rose);opacity:.5}
+.panel span{position:relative;font-size:13px;color:var(--mute)}
+.hero hr{border:0;border-top:1px solid var(--nude2);margin-top:80px}
+
+/* abas por área */
+section{padding:90px 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:36px}
+.sh h2{font-size:clamp(38px,5vw,64px)}
+.sh p{color:var(--mute);max-width:42ch}
+.tabs{display:flex;gap:0;border-bottom:1.5px solid var(--esp);overflow-x:auto}
+.tabs button{font:inherit;font-weight:600;font-size:16px;background:none;border:0;padding:14px 22px;cursor:pointer;color:var(--mute);border-bottom:3px solid transparent;margin-bottom:-1.5px;white-space:nowrap;transition:color .15s,border-color .15s}
+.tabs button[aria-selected="true"]{color:var(--esp);border-color:var(--rose)}
+.tabs button:hover{color:var(--esp)}
+.pane{display:none;padding-top:8px}
+.pane.on{display:block;animation:in .25s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pane a{display:grid;grid-template-columns:1fr auto;gap:16px;padding:22px 0;border-bottom:1px solid var(--nude2);text-decoration:none;align-items:baseline}
+.pane a:hover b{color:var(--rose2)}
+.pane b{font-family:'Gloock';font-weight:400;font-size:clamp(24px,2.6vw,32px);transition:color .15s}
+.pane span{font-size:14px;color:var(--mute)}
+
+/* lipo shape */
+.lipo{background:var(--esp);color:var(--sand)}
+.lipo .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.lipo .k{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#d9a79f}
+.lipo h2{font-size:clamp(48px,7vw,96px);margin:14px 0 18px}
+.lipo p{opacity:.85;max-width:42ch;font-size:18px}
+.steps{list-style:none;border-top:1px solid rgba(248,242,236,.2)}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:20px 0;border-bottom:1px solid rgba(248,242,236,.2)}
+.steps li i{font-style:normal;font-family:'Gloock';font-size:26px;color:#d9a79f}
+.steps li b{display:block;font-weight:600}
+.steps li span{font-size:15px;opacity:.75}
+
+/* prova */
+.prova .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1.5px solid var(--esp)}
+.prova div{padding:28px 24px 0 0}
+.prova div+div{padding-left:24px;border-left:1px solid var(--nude2)}
+.prova b{font-family:'Gloock';font-size:48px;font-weight:400;line-height:1;display:block}
+.prova span{color:var(--mute);font-size:15px}
+
+.visit{background:var(--nude)}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.visit h2{font-size:clamp(38px,5vw,60px)}
+.visit dl div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--nude2)}
+.visit dt{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.legal{font-size:13px;color:var(--mute);margin-top:18px;max-width:52ch}
+
+footer{background:var(--esp);color:rgba(248,242,236,.6);padding:26px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:860px){
+  .hero{padding-top:44px}
+  .hero .grid,.sh,.lipo .grid,.visit .wrap{grid-template-columns:1fr;gap:28px}
+  .panel{aspect-ratio:4/3}
+  .hero hr{margin-top:48px}
+  section{padding:60px 0}
+  .prova .wrap{grid-template-columns:1fr}
+  .prova div,.prova div+div{padding:20px 0;border-left:0;border-bottom:1px solid var(--nude2)}
+  .visit dl div{grid-template-columns:96px 1fr}
+}
+@media (prefers-reduced-motion:reduce){.pane.on{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#"><b>Danielle Bocchi</b><small>Estética · Curitiba</small></a>
+    <a class="btn" href="https://wa.me/5541997581018?text=Oi!%20Vi%20o%20site%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <span class="k">Facial · Corporal · Glúteos</span>
+        <h1>Corpo mais definido, <span>face mais jovem.</span></h1>
+        <p>Estética facial e corporal no Centro Cívico, com o Lipo Shape, o protocolo da casa. Tudo começa com uma avaliação.</p>
+        <div class="ctas">
+          <a class="btn" href="https://wa.me/5541997581018?text=Oi!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação no WhatsApp</a>
+          <a class="btn line" href="#tratamentos">Ver tratamentos</a>
+        </div>
+      </div>
+      <div class="panel"><span>Foto da Dani ou da clínica (de vocês) entra aqui.</span></div>
+    </div>
+    <hr>
+  </div>
+</section>
+
+<section id="tratamentos">
+  <div class="wrap">
+    <div class="sh"><h2>Escolha por área.</h2><p>Os mesmos tratamentos que estão nos destaques do Instagram, organizados pra quem chega pelo Google.</p></div>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" aria-controls="p1" id="t1">Corporal</button>
+      <button role="tab" aria-selected="false" aria-controls="p2" id="t2">Facial</button>
+      <button role="tab" aria-selected="false" aria-controls="p3" id="t3">Glúteos</button>
+    </div>
+    <div class="pane on" id="p1" role="tabpanel" aria-labelledby="t1">
+      <a href="https://wa.me/5541997581018?text=Oi!%20Quero%20saber%20do%20Lipo%20Shape." target="_blank" rel="noopener"><b>Lipo Shape</b><span>protocolo exclusivo →</span></a>
+      <a href="https://wa.me/5541997581018?text=Oi!%20Quero%20saber%20do%20tratamento%20de%20gordura%20localizada." target="_blank" rel="noopener"><b>Gordura localizada</b><span>perguntar →</span></a>
+    </div>
+    <div class="pane" id="p2" role="tabpanel" aria-labelledby="t2">
+      <a href="https://wa.me/5541997581018?text=Oi!%20Quero%20saber%20da%20limpeza%20de%20pele." target="_blank" rel="noopener"><b>Limpeza de pele</b><span>perguntar →</span></a>
+      <a href="https://wa.me/5541997581018?text=Oi!%20Quero%20saber%20do%20bioestimulador." target="_blank" rel="noopener"><b>Bioestimulador de colágeno</b><span>com avaliação →</span></a>
+      <a href="https://wa.me/5541997581018?text=Oi!%20Quero%20saber%20do%20preenchimento%20labial." target="_blank" rel="noopener"><b>Labial</b><span>com avaliação →</span></a>
+      <a href="https://wa.me/5541997581018?text=Oi!%20Quero%20saber%20da%20toxina%20botul%C3%ADnica." target="_blank" rel="noopener"><b>Toxina botulínica</b><span>com avaliação →</span></a>
+    </div>
+    <div class="pane" id="p3" role="tabpanel" aria-labelledby="t3">
+      <a href="https://wa.me/5541997581018?text=Oi!%20Quero%20saber%20dos%20tratamentos%20para%20gl%C3%BAteos." target="_blank" rel="noopener"><b>Glúteos</b><span>perguntar →</span></a>
+    </div>
+    <p class="legal">Lista tirada dos destaques do Instagram. Indicação, quem faz cada procedimento e os cuidados entram depois, com vocês. Nenhum resultado é prometido.</p>
+  </div>
+</section>
+
+<section class="lipo">
+  <div class="wrap grid">
+    <div>
+      <span class="k">Protocolo exclusivo</span>
+      <h2>Lipo Shape.</h2>
+      <p>É o que está no topo da bio e tem um destaque só dele. No site ganha uma página própria explicando pra quem é, como funciona e quantas sessões leva.</p>
+      <p style="margin-top:26px"><a class="btn" style="background:#d9a79f;color:#2b1e19;border-color:#d9a79f" href="https://wa.me/5541997581018?text=Oi!%20Quero%20saber%20se%20o%20Lipo%20Shape%20%C3%A9%20pra%20mim." target="_blank" rel="noopener">O Lipo Shape é pra mim?</a></p>
+    </div>
+    <ol class="steps">
+      <li><i>1</i><div><b>Avaliação</b><span>Entender o objetivo e ver se o protocolo é indicado.</span></div></li>
+      <li><i>2</i><div><b>Plano</b><span>Número de sessões e cuidados, definidos por vocês.</span></div></li>
+      <li><i>3</i><div><b>Acompanhamento</b><span>Retorno e ajustes durante o protocolo.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="prova" style="padding-top:70px;padding-bottom:70px">
+  <div class="wrap">
+    <div><b>5,0</b><span>de nota no Google, com 529 avaliações</span></div>
+    <div><b>6,5 mil</b><span>seguidores no Instagram</span></div>
+    <div><b>Sáb</b><span>também atende aos sábados (a confirmar)</span></div>
+  </div>
+</section>
+
+<section class="visit">
+  <div class="wrap">
+    <div>
+      <h2>Centro Cívico, sala 706.</h2>
+      <p style="margin-top:16px;color:#4c3d36;max-width:40ch">Atendimento com hora marcada. Agende pelo WhatsApp e já tire as dúvidas antes de ir.</p>
+      <p style="margin-top:24px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Est%C3%A9tica%20Danielle%20Bocchi%2C%20Av.%20C%C3%A2ndido%20de%20Abreu%2C%20140%2C%20Curitiba" target="_blank" rel="noopener">Como chegar</a></p>
+    </div>
+    <dl>
+      <div><dt>Endereço</dt><dd>Av. Cândido de Abreu, 140, sala 706 – Centro Cívico, Curitiba – PR</dd></div>
+      <div><dt>Horário</dt><dd>Seg a sex 9h–19h30 · sáb 8h–15h (a confirmar)</dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5541997581018" target="_blank" rel="noopener">(41) 99758-1018</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/esteticadanibocchi/" target="_blank" rel="noopener">@esteticadanibocchi</a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Estética Danielle Bocchi · Curitiba</span><span>Prévia conceitual feita por Pedro para apresentação. Não é o site oficial; dados a validar.</span></div></footer>
+<script>
+(function(){
+  var tabs=document.querySelectorAll('[role=tab]');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected','false');document.getElementById(x.getAttribute('aria-controls')).classList.remove('on');});
+    t.setAttribute('aria-selected','true');document.getElementById(t.getAttribute('aria-controls')).classList.add('on');
+  });});
+})();
+</script>
+</body>
+</html>
