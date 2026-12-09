@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Prévia de site para Padaria Família Lorenzi">
+<meta property="og:description" content="Prévia não oficial feita por Pedro.">
+<meta property="og:image" content="https://pdreeo.github.io/demos/lorenzi/preview.jpg">
+<meta property="og:url" content="https://pdreeo.github.io/demos/lorenzi/">
+<title>Padaria Família Lorenzi (prévia)</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Kalam:wght@700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{-webkit-text-size-adjust:100%;overflow-wrap:break-word}svg{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit;border-radius:0}input,select,textarea{min-width:0;max-width:100%}button{cursor:pointer}[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px}.aviso{background:#fff;color:#222;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px;border-bottom:1px solid #ddd}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+:root{--ocre:#c98a1c;--cafe:#4a2a12;--papel:#fff6df;--cortica:#b9854f}
+body{background:var(--cortica) radial-gradient(rgba(74,42,18,.25) 1px,transparent 1.5px) 0 0/9px 9px;color:var(--cafe);font:400 17px/1.5 'PT Sans',system-ui,sans-serif}
+header{background:var(--cafe);color:var(--papel);text-align:center;padding:30px 16px 26px;border-bottom:8px solid var(--ocre)}
+h1{font:400 clamp(2.2rem,7vw,4.6rem)/1.05 'Alfa Slab One',serif;color:#f0b948}
+header p{margin-top:8px}
+.mural{max-width:1080px;margin:0 auto;padding:36px 14px 64px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.papel{background:var(--papel);padding:34px clamp(18px,3vw,32px) 28px;box-shadow:0 8px 14px rgba(0,0,0,.25);position:relative}
+.papel::before{content:'';position:absolute;top:10px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#c0392b;box-shadow:0 3px 3px rgba(0,0,0,.35)}
+.largo{grid-column:1/-1}
+h2{font:400 clamp(1.6rem,3.4vw,2.2rem)/1.15 'Alfa Slab One',serif;margin-bottom:16px}
+.hojeG{font:400 clamp(2.4rem,7vw,5rem)/1 'Alfa Slab One',serif;text-align:center}
+.hojeG[data-aberto=false]{color:#a53320}
+table{width:100%;border-collapse:collapse}
+td{padding:8px 6px;border-bottom:2px dotted var(--ocre)}
+td+td{text-align:right;font-weight:700}
+tr.hoje{background:#ffe59a}
+.recado{background:#ffe97a;transform:rotate(-1.4deg);font:700 22px/1.4 Kalam,cursive}
+.linha{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;padding:12px 0;border-bottom:2px dotted var(--ocre)}
+.linha b{font-size:19px}
+.passo{display:flex;align-items:center;gap:6px}
+.passo button{width:42px;height:42px;border:2px solid var(--cafe);background:none;font-weight:700;font-size:20px}
+.passo output{width:30px;text-align:center;font-weight:700;font-size:19px}
+.dados{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+label{font-weight:700;display:grid;gap:5px}
+input{border:2px solid var(--cafe);background:#fff;padding:11px;width:100%}
+.bt{display:inline-block;background:var(--cafe);color:var(--papel);border:0;padding:14px 22px;font:400 18px 'Alfa Slab One',serif;text-decoration:none;margin:16px 8px 0 0}
+#erro{color:#a53320;font-weight:700;margin-top:12px;min-height:1.5em}
+.foto{background:#fff;padding:10px 10px 36px;box-shadow:0 8px 14px rgba(0,0,0,.25);transform:rotate(1.6deg)}
+.foto div{min-height:240px;background:#e9d3a6;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+footer{background:var(--cafe);color:var(--papel);text-align:center;padding:22px 16px;font-size:14px}
+@media(max-width:760px){.mural{grid-template-columns:1fr}.dados{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="aviso">Este não é o site oficial. Prévia feita por Pedro. Dados a conferir; as fotos entram as de vocês.</div>
+<header>
+ <h1>Família Lorenzi</h1>
+ <p>Padaria artesanal na Agronômica. Pães, cucas, doces, salgados e encomendas.</p>
+</header>
+<main class="mural">
+ <section class="papel largo" style="text-align:center">
+  <h2>Agora</h2>
+  <p class="hojeG" data-status></p>
+ </section>
+ <section class="papel">
+  <h2>Horário da semana</h2>
+  <table><tr data-d="1"><td>Segunda</td><td>7h às 20h</td></tr><tr data-d="2"><td>Terça</td><td>7h às 20h</td></tr><tr data-d="3"><td>Quarta</td><td>7h às 20h</td></tr><tr data-d="4"><td>Quinta</td><td>7h às 20h</td></tr><tr data-d="5"><td>Sexta</td><td>7h às 20h</td></tr><tr data-d="6"><td>Sábado</td><td>7h às 19h</td></tr><tr data-d="0"><td>Domingo</td><td>Fechado</td></tr></table>
+ </section>
+ <section class="papel recado">
+  <h2>Fim de ano muda!</h2>
+  <p>24/12: horário a confirmar<br>25/12: a confirmar<br>31/12: a confirmar<br>01/01: a confirmar</p>
+  <p>O "aberto agora" acima não conta feriado. Na dúvida, chama a gente.</p>
+ </section>
+ <section class="papel largo" id="encomenda">
+  <h2>Caderno de encomendas</h2>
+  <div id="itens"></div>
+  <form id="f" novalidate>
+   <div class="dados"><label>Seu nome<input id="nome" maxlength="60" autocomplete="name"></label><label>Dia da retirada<input id="dia" type="date"></label></div>
+   <p id="erro" role="alert"></p>
+   <button class="bt" type="submit">Mandar encomenda no WhatsApp</button>
+   <p style="font-size:14px;margin-top:12px">Sabores, tamanhos, quantidades mínimas e preços quem confirma é a padaria.</p>
+  </form>
+ </section>
+ <div class="foto"><div>Foto de vocês: a cuca saindo do forno</div></div>
+ <section class="papel">
+  <h2>Onde fica</h2>
+  <p>R. Rui Barbosa, 256<br>Agronômica, Florianópolis</p>
+  <a class="bt" href="https://www.google.com/maps/search/?api=1&amp;query=Padaria%20Fam%C3%ADlia%20Lorenzi%2C%20R.%20Rui%20Barbosa%2C%20256%20-%20Agron%C3%B4mica%2C%20Florian%C3%B3polis%20-%20SC%2C%2088025-330" target="_blank" rel="noopener">Ver no mapa</a>
+  <a class="bt" href="https://wa.me/554832280441?text=Oi!%20Queria%20confirmar%20o%20hor%C3%A1rio%20de%20voc%C3%AAs." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+ </section>
+</main>
+<footer>Padaria Família Lorenzi. <a href="https://www.instagram.com/padariafamilialorenzi/" target="_blank" rel="noopener">Instagram</a></footer>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const zapUrl=(n,t)=>'https://wa.me/'+n+'?text='+encodeURIComponent(t);
+const abrir=u=>window.open(u,'_blank','noopener');
+const hh=v=>Math.floor(v)+'h'+(v%1?String(Math.round(v%1*60)).padStart(2,'0'):'');
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const br=s=>s.split('-').reverse().join('/');
+const diaDaSemana=s=>new Date(s+'T12:00:00').getDay();
+function situacao(H){const f=H[agora.getDay()],h=agora.getHours()+agora.getMinutes()/60;const ab=!!f&&h>=f[0]&&h<f[1];
+$$('[data-d="'+agora.getDay()+'"]').forEach(e=>e.classList.add('hoje'));
+$$('[data-status]').forEach(e=>{e.textContent=ab?'Aberto agora, até '+hh(f[1]):'Fechado agora';e.dataset.aberto=ab});return ab}
+situacao({1:[7,20],2:[7,20],3:[7,20],4:[7,20],5:[7,20],6:[7,19]});
+const nomes=['Cuca','Pães artesanais','Doces','Salgados','Pão de queijo'];const q=nomes.map(()=>0);
+$('#itens').innerHTML=nomes.map((n,i)=>'<div class="linha"><b>'+n+'</b><span class="passo"><button type="button" data-i="'+i+'" data-v="-1" aria-label="Menos '+n+'">−</button><output id="q'+i+'">0</output><button type="button" data-i="'+i+'" data-v="1" aria-label="Mais '+n+'">+</button></span></div>').join('');
+$$('.passo button').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;q[i]=Math.max(0,Math.min(99,q[i]+ +b.dataset.v));$('#q'+i).textContent=q[i]});
+const dia=$('#dia');dia.min=iso(agora);
+$('#f').addEventListener('submit',e=>{e.preventDefault();const lista=nomes.map((n,i)=>q[i]?q[i]+'x '+n.toLowerCase():'').filter(Boolean),n=$('#nome').value.trim(),d=dia.value;let m='';
+if(!lista.length)m='Marque pelo menos um item no caderno.';else if(!n)m='Escreva seu nome.';else if(!d||d<dia.min)m='Escolha um dia a partir de hoje.';else if(diaDaSemana(d)===0)m='Domingo a padaria fecha. Escolha outro dia.';
+$('#erro').textContent=m;if(m)return;
+abrir(zapUrl('554832280441','Oi! Sou '+n+'. Queria encomendar: '+lista.join(', ')+'. Retirada dia '+br(d)+'.'));});
+</script>
+</body>
+</html>

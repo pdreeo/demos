@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Prévia de site para Bella Estética Perdizes">
+<meta property="og:description" content="Prévia não oficial feita por Pedro.">
+<meta property="og:image" content="https://pdreeo.github.io/demos/bella-estetica/preview.jpg">
+<meta property="og:url" content="https://pdreeo.github.io/demos/bella-estetica/">
+<title>Bella Estética Perdizes (prévia)</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@200;300;400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{-webkit-text-size-adjust:100%;overflow-wrap:break-word}svg{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit;border-radius:0}input,select,textarea{min-width:0;max-width:100%}button{cursor:pointer}[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px}.aviso{background:#fff;color:#222;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px;border-bottom:1px solid #ddd}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+body{background:#fff;color:#2f2a24;font:400 18px/1.7 'Josefin Sans',system-ui,sans-serif}
+header{text-align:center;padding:48px 18px 0}
+.mono{width:96px;height:96px;margin:0 auto 20px;border:1px solid #a8894b;color:#a8894b;display:flex;align-items:center;justify-content:center;font:200 62px/1 'Josefin Sans',sans-serif;padding-top:10px}
+h1{font-weight:300;font-size:clamp(2.6rem,7.5vw,5.8rem);line-height:1.05}
+header p{max-width:40ch;margin:22px auto 0}
+.bt{display:inline-block;border:1px solid #3b352e;background:#3b352e;color:#fff;padding:15px 30px;text-decoration:none;font-weight:600;margin-top:28px}
+.bt.v{background:#fff;color:#3b352e;margin-inline:4px}
+.salas{display:grid;grid-auto-flow:column;grid-auto-columns:min(70%,560px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:56px 20px 18px;scroll-padding-inline:20px}
+.sala{scroll-snap-align:start;aspect-ratio:4/3;background:#efe8dc;display:flex;align-items:flex-end;padding:20px;font-size:15px}
+.sala:nth-child(2){background:#e6dccb}.sala:nth-child(4){background:#e6dccb}
+.setas{display:flex;justify-content:flex-end;gap:8px;padding:0 20px}
+.setas button{width:52px;height:46px;border:1px solid #3b352e;background:#fff;font-size:20px}
+section{max-width:760px;margin:0 auto;padding:88px 22px 0}
+h2{font-weight:300;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:26px;text-align:center}
+ul{list-style:none;text-align:center}
+ul li{font-size:clamp(1.4rem,3.6vw,2rem);font-weight:300;padding:18px 0;border-top:1px solid #e6dccb}
+.nota{font-size:15px;text-align:center;margin-top:14px}
+.dias{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.dias button{border:1px solid #cdbfa5;background:#fff;padding:14px 2px;line-height:1.3}
+.dias button b{display:block;font-weight:600}
+.dias button small{font-size:13px}
+.dias button[aria-pressed=true]{background:#3b352e;color:#fff;border-color:#3b352e}
+.centro{text-align:center}
+footer{text-align:center;padding:88px 18px 34px;font-size:15px}
+@media(max-width:620px){.dias{grid-template-columns:repeat(3,1fr)}.salas{grid-auto-columns:84%}}
+</style>
+</head>
+<body>
+<div class="aviso">Este não é o site oficial. Prévia feita por Pedro. Dados a conferir; as fotos entram as de vocês.</div>
+<header>
+ <div class="mono">B</div>
+ <h1>Um horário só seu, na Turiassu.</h1>
+ <p>Estética facial e corporal em Perdizes, com atendimento individual.</p>
+ <a class="bt" href="#visita">Agendar minha visita</a>
+</header>
+<main>
+<div class="salas" id="salas" tabindex="0" aria-label="Fotos do espaço">
+ <div class="sala">Foto de vocês: a recepção</div><div class="sala">Foto de vocês: a toalha bordada</div><div class="sala">Foto de vocês: a sala de atendimento</div><div class="sala">Foto de vocês: a fachada</div>
+</div>
+<div class="setas"><button id="ant" aria-label="Foto anterior">‹</button><button id="prox" aria-label="Próxima foto">›</button></div>
+<section>
+ <h2>O que fazemos</h2>
+ <ul><li>Limpeza de pele</li><li>Drenagem</li><li>Skincare personalizado</li><li>Estética facial e corporal</li></ul>
+ <p class="nota">Lista completa, duração e valores a confirmar.</p>
+</section>
+<section id="visita" class="centro">
+ <h2>Que dia você consegue vir?</h2>
+ <div class="dias" id="dias" role="group" aria-label="Dia da semana"></div>
+ <a class="bt" id="enviar" target="_blank" rel="noopener" href="#">Combinar pelo WhatsApp</a>
+ <p class="nota">O horário fica reservado só depois da resposta da clínica.</p>
+</section>
+<section class="centro">
+ <h2>Onde estamos</h2>
+ <p>R. Turiassu, 591, Perdizes, São Paulo<br><span data-status></span></p>
+ <p><a class="bt v" href="https://www.google.com/maps/search/?api=1&amp;query=Bella%20Est%C3%A9tica%20Perdizes%2C%20R.%20Turiassu%2C%20591%20-%20Perdizes%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005005-001" target="_blank" rel="noopener">Abrir no mapa</a> <a class="bt v" href="https://www.instagram.com/bellaestetica.of/" target="_blank" rel="noopener">Instagram</a></p>
+</section>
+</main>
+<footer>Bella Estética Perdizes</footer>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const zapUrl=(n,t)=>'https://wa.me/'+n+'?text='+encodeURIComponent(t);
+const abrir=u=>window.open(u,'_blank','noopener');
+const hh=v=>Math.floor(v)+'h'+(v%1?String(Math.round(v%1*60)).padStart(2,'0'):'');
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const br=s=>s.split('-').reverse().join('/');
+const diaDaSemana=s=>new Date(s+'T12:00:00').getDay();
+function situacao(H){const f=H[agora.getDay()],h=agora.getHours()+agora.getMinutes()/60;const ab=!!f&&h>=f[0]&&h<f[1];
+$$('[data-d="'+agora.getDay()+'"]').forEach(e=>e.classList.add('hoje'));
+$$('[data-status]').forEach(e=>{e.textContent=ab?'Aberto agora, até '+hh(f[1]):'Fechado agora';e.dataset.aberto=ab});return ab}
+situacao({1:[9,16],2:[10,19],3:[10,19],4:[10,19],5:[10,19],6:[10,16]});
+const D=[['segunda','Seg','9h–16h'],['terça','Ter','10h–19h'],['quarta','Qua','10h–19h'],['quinta','Qui','10h–19h'],['sexta','Sex','10h–19h'],['sábado','Sáb','10h–16h']];
+$('#dias').innerHTML=D.map((d,i)=>'<button type="button" data-i="'+i+'" aria-pressed="false"><b>'+d[1]+'</b><small>'+d[2]+'</small></button>').join('');
+function link(d){$('#enviar').href=zapUrl('5511991613398',d?'Oi! Queria agendar um horário na '.replace('na ',d==='sábado'?'no ':'na ')+d+'. O que tem disponível?':'Oi! Queria agendar um horário. O que tem disponível?')}
+$$('#dias button').forEach(b=>b.onclick=()=>{$$('#dias button').forEach(x=>x.setAttribute('aria-pressed',x===b));link(D[+b.dataset.i][0])});link('');
+const anda=s=>$('#salas').scrollBy({left:s*$('.sala').offsetWidth,behavior:'smooth'});
+$('#ant').onclick=()=>anda(-1);$('#prox').onclick=()=>anda(1);
+</script>
+</body>
+</html>

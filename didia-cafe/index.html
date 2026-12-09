@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Prévia de site para Didia Café">
+<meta property="og:description" content="Prévia não oficial feita por Pedro.">
+<meta property="og:image" content="https://pdreeo.github.io/demos/didia-cafe/preview.jpg">
+<meta property="og:url" content="https://pdreeo.github.io/demos/didia-cafe/">
+<title>Didia Café, Lagoa da Conceição (prévia)</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{-webkit-text-size-adjust:100%;overflow-wrap:break-word}svg{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit;border-radius:0}input,select,textarea{min-width:0;max-width:100%}button{cursor:pointer}[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px}.aviso{background:#fff;color:#222;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px;border-bottom:1px solid #ddd}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+body{--fundo:#f5ecd9;--texto:#14495a;--agua:#2c7186;--astro:#e8913c;background:var(--fundo);color:var(--texto);font:400 18px/1.55 'Bricolage Grotesque',system-ui,sans-serif;transition:background .5s,color .5s}
+body.noite{--fundo:#3d0f20;--texto:#f6dfd2;--agua:#220712;--astro:#f6dfd2}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:16px clamp(16px,5vw,60px)}
+header b{font-weight:800;font-size:30px;letter-spacing:-.03em}
+.chave{display:flex;border:2px solid currentColor;border-radius:99px;overflow:hidden}
+.chave button{border:0;background:none;padding:9px 18px;font-weight:800}
+.chave button[aria-pressed=true]{background:var(--texto);color:var(--fundo)}
+.abre{padding:30px clamp(16px,5vw,60px) 0}
+h1{font-weight:800;font-size:clamp(3rem,10vw,8.4rem);line-height:.92;letter-spacing:-.045em;max-width:11ch}
+.abre p{margin-top:18px;max-width:36ch}
+.vista{width:100%;height:clamp(220px,34vw,420px);margin-top:20px}
+.vista .sol{fill:var(--astro);transition:transform .6s}
+body.noite .vista .sol{transform:translate(520px,-30px)}
+section{padding:70px clamp(16px,5vw,60px);max-width:1100px;margin-inline:auto}
+h2{font-weight:800;font-size:clamp(2rem,5.5vw,3.6rem);letter-spacing:-.035em;line-height:1;margin-bottom:20px}
+.lista{columns:2;column-gap:48px;list-style:none;font-size:clamp(1.4rem,3vw,2rem);font-weight:800;letter-spacing:-.02em}
+.lista li{padding:10px 0;border-bottom:2px solid currentColor;break-inside:avoid}
+small{display:block;font-size:14px;margin-top:16px}
+.mosaico{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin-top:36px}
+.mosaico div{min-height:230px;border:2px dashed currentColor;display:flex;align-items:flex-end;padding:14px;font-size:14px}
+.chegar{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.bt{display:inline-block;background:var(--texto);color:var(--fundo);padding:14px 22px;border-radius:99px;font-weight:800;text-decoration:none;margin:10px 8px 0 0}
+.quando{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;line-height:1.05;letter-spacing:-.03em}
+footer{padding:30px 16px;text-align:center;font-size:14px}
+@media(max-width:700px){.lista{columns:1}.mosaico,.chegar{grid-template-columns:1fr}.mosaico div{min-height:160px}}
+</style>
+</head>
+<body>
+<div class="aviso">Este não é o site oficial. Prévia feita por Pedro. Dados a conferir; as fotos entram as de vocês.</div>
+<header>
+ <b id="marca">didia</b>
+ <div class="chave" role="group" aria-label="Dia ou noite"><button id="bdia" aria-pressed="true">de dia</button><button id="bnoite" aria-pressed="false">dinoite</button></div>
+</header>
+<main>
+<div class="abre">
+ <h1 id="titulo">café, brunch e uma vista pra ficar</h1>
+ <p id="sub">Na Lagoa da Conceição, num cantinho da Recanto das Garças.</p>
+</div>
+<svg class="vista" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Desenho da lagoa com morros ao fundo">
+ <circle class="sol" cx="360" cy="150" r="74"/>
+ <path d="M0 270L190 150l130 90 170-120 190 150 140-80 150 90 230-130v170H0z" fill="var(--agua)" opacity=".55"/>
+ <path d="M0 270h1200v150H0z" fill="var(--agua)"/>
+ <g stroke="var(--fundo)" stroke-width="5" stroke-linecap="round" fill="none" opacity=".8"><path d="M90 320q30-14 60 0t60 0M520 350q30-14 60 0t60 0M900 310q30-14 60 0t60 0M300 390q30-14 60 0t60 0M760 395q30-14 60 0t60 0"/></g>
+</svg>
+<section id="cardapio">
+ <div data-modo="dia">
+  <h2>de dia, na xícara e no prato</h2>
+  <ul class="lista"><li>café</li><li>brunch</li><li>toasts</li><li>pão de queijo</li></ul>
+  <small>Itens vistos nas publicações da casa. Cardápio completo e preços a confirmar.</small>
+  <div class="mosaico"><div>Foto de vocês: a vista da mesa</div><div>Foto de vocês: o toast de perto</div><div>Foto de vocês: o portão com plantas</div></div>
+ </div>
+ <div data-modo="noite" hidden>
+  <h2>dinoite, o lado bar</h2>
+  <ul class="lista"><li>drinks: carta a confirmar</li><li>petiscos: a confirmar</li><li>dias e horários: a confirmar</li><li>agenda: a confirmar</li></ul>
+  <div class="mosaico"><div>Foto de vocês: o balcão à noite</div><div>Foto de vocês: um drink</div><div>Foto de vocês: a lagoa no escuro</div></div>
+ </div>
+</section>
+<section class="chegar" id="chegar">
+ <div>
+  <h2>quando</h2>
+  <p class="quando">quinta a domingo<br>9h às 16h</p>
+  <small>Horário do café. A quarta-feira aparece no Instagram, mas não no Google: confirmar com a casa.</small>
+ </div>
+ <div>
+  <h2>como chegar</h2>
+  <p>R. Recanto das Garças, 50<br>Lagoa da Conceição, Florianópolis</p>
+  <a class="bt" href="https://www.google.com/maps/search/?api=1&amp;query=Didia%20Caf%C3%A9%20(Dinoite%20Bar)%2C%20R.%20Recanto%20das%20Gar%C3%A7as%2C%2050%20-%20Lagoa%20da%20Concei%C3%A7%C3%A3o%2C%20Florian%C3%B3polis%20-%20SC%2C%2088062-055" target="_blank" rel="noopener">abrir no mapa</a>
+  <a class="bt" href="https://www.instagram.com/didiacafe/" target="_blank" rel="noopener">chamar no direct</a>
+  <a class="bt" href="tel:+5548998147089">ligar</a>
+ </div>
+</section>
+</main>
+<footer>Didia Café e Dinoite Bar.</footer>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const zapUrl=(n,t)=>'https://wa.me/'+n+'?text='+encodeURIComponent(t);
+const abrir=u=>window.open(u,'_blank','noopener');
+const hh=v=>Math.floor(v)+'h'+(v%1?String(Math.round(v%1*60)).padStart(2,'0'):'');
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const br=s=>s.split('-').reverse().join('/');
+const diaDaSemana=s=>new Date(s+'T12:00:00').getDay();
+function situacao(H){const f=H[agora.getDay()],h=agora.getHours()+agora.getMinutes()/60;const ab=!!f&&h>=f[0]&&h<f[1];
+$$('[data-d="'+agora.getDay()+'"]').forEach(e=>e.classList.add('hoje'));
+$$('[data-status]').forEach(e=>{e.textContent=ab?'Aberto agora, até '+hh(f[1]):'Fechado agora';e.dataset.aberto=ab});return ab}
+function modo(n){document.body.classList.toggle('noite',n);$('#bdia').setAttribute('aria-pressed',!n);$('#bnoite').setAttribute('aria-pressed',n);
+$$('[data-modo]').forEach(e=>e.hidden=(e.dataset.modo==='noite')!==n);
+$('#marca').textContent=n?'dinoite':'didia';
+$('#titulo').textContent=n?'quando o café vira bar':'café, brunch e uma vista pra ficar';
+$('#sub').textContent=n?'O mesmo lugar, de outro jeito. Os dias de Dinoite entram aqui.':'Na Lagoa da Conceição, num cantinho da Recanto das Garças.';}
+$('#bdia').onclick=()=>modo(false);$('#bnoite').onclick=()=>modo(true);
+</script>
+</body>
+</html>

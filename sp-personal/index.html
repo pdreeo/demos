@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Prévia de site para SP Personal da Beleza">
+<meta property="og:description" content="Prévia não oficial feita por Pedro.">
+<meta property="og:image" content="https://pdreeo.github.io/demos/sp-personal/preview.jpg">
+<meta property="og:url" content="https://pdreeo.github.io/demos/sp-personal/">
+<title>SP Personal da Beleza, Campeche (prévia)</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{-webkit-text-size-adjust:100%;overflow-wrap:break-word}svg{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit;border-radius:0}input,select,textarea{min-width:0;max-width:100%}button{cursor:pointer}[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px}.aviso{background:#fff;color:#222;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px;border-bottom:1px solid #ddd}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+:root{--roxo:#4b1d6e;--rosa:#ffcfe3;--pink:#c4246f}
+html{font-size:18px}
+html.grande{font-size:22px}
+body{background:#fff;color:#241233;font:400 1rem/1.65 Lexend,system-ui,sans-serif}
+h1,h2{font-weight:800;line-height:1.12}
+header{background:var(--roxo);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px clamp(16px,4vw,48px)}
+header b{font-size:1.1rem;line-height:1.2}
+#letra{background:#fff;color:var(--roxo);border:0;border-radius:8px;padding:10px 14px;font-weight:800;white-space:nowrap}
+.abre{background:var(--rosa);padding:48px clamp(16px,6vw,80px);position:relative;overflow:hidden}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);max-width:15ch;color:var(--roxo)}
+.abre p{margin-top:14px;max-width:36ch}
+.pes{position:absolute;right:4%;top:20px;width:min(240px,26vw);fill:var(--pink);opacity:.55}
+section{padding:52px clamp(16px,6vw,80px);max-width:1000px;margin:0 auto}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);color:var(--roxo);margin-bottom:20px}
+.opcoes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opcoes button{border:3px solid var(--roxo);border-radius:14px;background:#fff;padding:22px 16px;font-weight:600;font-size:1.15rem;text-align:left}
+.opcoes button[aria-pressed=true]{background:var(--roxo);color:#fff}
+.resposta{margin-top:18px;background:var(--rosa);border-radius:14px;padding:22px}
+.bt{display:inline-block;background:var(--pink);color:#fff;border-radius:14px;padding:18px 26px;font-weight:800;text-decoration:none;margin-top:14px;text-align:center}
+.bt.r{background:var(--roxo);margin-right:8px}
+.tres{list-style:none}
+.tres li{border-left:8px solid var(--pink);padding:6px 0 6px 18px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.chips li{background:var(--rosa);border-radius:99px;padding:10px 18px;font-weight:600}
+.foto{border:3px dashed var(--pink);border-radius:14px;min-height:200px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;margin-top:24px}
+footer{background:var(--roxo);color:#fff;text-align:center;padding:28px 16px;font-size:.9rem}
+@media(max-width:620px){.opcoes{grid-template-columns:1fr}.pes{display:none}}
+</style>
+</head>
+<body>
+<div class="aviso">Este não é o site oficial. Prévia feita por Pedro. Dados a conferir; as fotos entram as de vocês.</div>
+<header><b>SP Personal da Beleza</b><button id="letra" aria-pressed="false">Aumentar letra</button></header>
+<main>
+<div class="abre">
+ <svg class="pes" viewBox="0 0 200 220" aria-hidden="true"><g><ellipse cx="60" cy="130" rx="32" ry="55" transform="rotate(-12 60 130)"/><circle cx="30" cy="60" r="13"/><circle cx="55" cy="52" r="10"/><circle cx="76" cy="57" r="9"/><circle cx="93" cy="68" r="8"/></g><g transform="translate(70 30)"><ellipse cx="70" cy="130" rx="32" ry="55" transform="rotate(12 70 130)"/><circle cx="100" cy="60" r="13"/><circle cx="75" cy="52" r="10"/><circle cx="54" cy="57" r="9"/><circle cx="37" cy="68" r="8"/></g></svg>
+ <h1>Seu pé está incomodando? Conta pra gente.</h1>
+ <p>Podologia e estética no Campeche, de terça a sábado.</p>
+</div>
+<section>
+ <h2>O que você está sentindo?</h2>
+ <div class="opcoes" role="group" aria-label="Escolha o incômodo">
+  <button data-t="unha encravada" aria-pressed="false">Unha encravada</button>
+  <button data-t="calo" aria-pressed="false">Calo</button>
+  <button data-t="calcanhar rachado" aria-pressed="false">Calcanhar rachado</button>
+  <button data-t="dor no pé, e não sei o que é" aria-pressed="false">Dor, e não sei o que é</button>
+ </div>
+ <div class="resposta" aria-live="polite">
+  <p id="texto">Toque em uma opção. A mensagem para o WhatsApp já sai pronta.</p>
+  <a class="bt" id="enviar" target="_blank" rel="noopener" href="#">Chamar no WhatsApp</a>
+ </div>
+ <p style="font-size:.85rem;margin-top:12px">Em caso de ferida, febre, inchaço forte ou diabetes, procure também um médico.</p>
+</section>
+<section>
+ <h2>Como é o atendimento</h2>
+ <ul class="tres">
+  <li><strong>Antes:</strong> você conta o que sente e marca o horário.</li>
+  <li><strong>No dia:</strong> a podóloga olha o pé e explica o que dá para fazer.</li>
+  <li><strong>Depois:</strong> você sai sabendo como cuidar em casa.</li>
+ </ul>
+ <p style="font-size:.85rem">Etapas a confirmar com a equipe.</p>
+</section>
+<section>
+ <h2>Aqui também tem</h2>
+ <ul class="chips"><li>Spa dos pés</li><li>Manicure</li><li>Estética facial</li><li>Estética corporal</li><li>Depilação</li></ul>
+ <div class="foto">Foto de vocês: a sala de podologia</div>
+</section>
+<section>
+ <h2>Quando e onde</h2>
+ <p>Terça a sexta, das 9h às 19h. Sábado, das 9h às 18h.<br><strong data-status></strong></p>
+ <p style="margin-top:12px">Servidão Butiá do Sul, 37, Campeche, Florianópolis</p>
+ <a class="bt r" href="https://www.google.com/maps/search/?api=1&amp;query=SP%20Personal%20da%20Beleza%2C%20Servid%C3%A3o%20Buti%C3%A1%20do%20Sul%2C%2037%20-%20Campeche%2C%20Florian%C3%B3polis%20-%20SC%2C%2088063-030" target="_blank" rel="noopener">Abrir no mapa</a><a class="bt r" href="tel:+5548996052576">Ligar</a>
+</section>
+</main>
+<footer>SP Personal da Beleza. <a href="https://www.instagram.com/sppersonaldabeleza/" target="_blank" rel="noopener">Instagram</a></footer>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const zapUrl=(n,t)=>'https://wa.me/'+n+'?text='+encodeURIComponent(t);
+const abrir=u=>window.open(u,'_blank','noopener');
+const hh=v=>Math.floor(v)+'h'+(v%1?String(Math.round(v%1*60)).padStart(2,'0'):'');
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const br=s=>s.split('-').reverse().join('/');
+const diaDaSemana=s=>new Date(s+'T12:00:00').getDay();
+function situacao(H){const f=H[agora.getDay()],h=agora.getHours()+agora.getMinutes()/60;const ab=!!f&&h>=f[0]&&h<f[1];
+$$('[data-d="'+agora.getDay()+'"]').forEach(e=>e.classList.add('hoje'));
+$$('[data-status]').forEach(e=>{e.textContent=ab?'Aberto agora, até '+hh(f[1]):'Fechado agora';e.dataset.aberto=ab});return ab}
+situacao({2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[9,18]});
+const link=t=>$('#enviar').href=zapUrl('5548996052576',t?'Oi! Estou com '+t+'. Queria marcar com a podóloga.':'Oi! Queria marcar um horário.');
+$$('.opcoes button').forEach(b=>b.onclick=()=>{$$('.opcoes button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+$('#texto').textContent='Vamos enviar: "Estou com '+b.dataset.t+'. Queria marcar com a podóloga."';link(b.dataset.t)});
+$('#letra').onclick=e=>{const g=document.documentElement.classList.toggle('grande');e.currentTarget.textContent=g?'Letra normal':'Aumentar letra';e.currentTarget.setAttribute('aria-pressed',g)};
+link('');
+</script>
+</body>
+</html>

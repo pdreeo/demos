@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Prévia de site para Dela Café">
+<meta property="og:description" content="Prévia não oficial feita por Pedro.">
+<meta property="og:image" content="https://pdreeo.github.io/demos/dela-cafe/preview.jpg">
+<meta property="og:url" content="https://pdreeo.github.io/demos/dela-cafe/">
+<title>Dela Café, Vila Mariana (prévia)</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{-webkit-text-size-adjust:100%;overflow-wrap:break-word}svg{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit;border-radius:0}input,select,textarea{min-width:0;max-width:100%}button{cursor:pointer}[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px}.aviso{background:#fff;color:#222;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px;border-bottom:1px solid #ddd}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+:root{--rosa:#f4a6b8;--mostarda:#e9ae1f;--oliva:#4f5a23;--leite:#fffaf0}
+body{background:var(--rosa);color:#2c3010;font:400 17px/1.55 Karla,system-ui,sans-serif}
+h1,h2,h3,.grd{font-family:Grandstander,cursive;line-height:1}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px clamp(16px,5vw,64px)}
+.topo b{font:800 34px/1 Grandstander,cursive;color:var(--oliva)}
+.selo{background:var(--leite);border-radius:99px;padding:7px 16px;font-size:14px;font-weight:700}
+.abre{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;padding:20px clamp(16px,5vw,64px) 80px}
+.placa{aspect-ratio:1;border-radius:50%;background:var(--mostarda);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:9%;border:10px solid var(--leite);outline:4px solid var(--oliva);width:min(560px,100%)}
+h1{font-size:clamp(2.4rem,5.4vw,5rem);color:var(--oliva);font-weight:800}
+.placa p{margin-top:14px;max-width:24ch;font-weight:700}
+.torta{width:min(480px,100%);margin-inline:auto}
+.bt{display:inline-block;background:var(--oliva);color:var(--leite);border:0;border-radius:99px;padding:15px 26px;font:600 18px Grandstander,cursive;text-decoration:none}
+.bt.c{background:var(--leite);color:var(--oliva)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;justify-content:center}
+.cardapio{background:var(--leite);padding:80px clamp(16px,5vw,64px);border-radius:50% 50% 0 0/70px 70px 0 0}
+.miolo{max-width:720px;margin-inline:auto}
+h2{font-size:clamp(2.2rem,5vw,3.6rem);color:var(--oliva);margin-bottom:24px;text-align:center}
+.abas{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.abas button{border:3px solid var(--oliva);background:none;border-radius:99px;padding:8px 20px;font-weight:700}
+.abas button[aria-pressed=true]{background:var(--oliva);color:var(--leite)}
+.itens{list-style:none}
+.itens li{display:flex;align-items:center;gap:18px;padding:16px 0;border-bottom:3px dotted var(--mostarda)}
+.itens i{width:46px;height:46px;border-radius:50%;flex:none;background:var(--mostarda)}
+.itens li[data-c~=cafe] i{background:var(--oliva);box-shadow:inset 0 0 0 9px var(--rosa)}
+.itens li[data-c~=doce] i{background:var(--rosa);box-shadow:inset 0 0 0 7px var(--mostarda)}
+.itens strong{font:600 clamp(1.3rem,3.4vw,1.9rem) Grandstander,cursive}
+.nota{font-size:14px;text-align:center;margin-top:20px}
+.fotos{display:flex;justify-content:center;flex-wrap:wrap;gap:20px;padding:56px 16px;background:var(--mostarda)}
+.fotos div{width:min(260px,70vw);aspect-ratio:1;border-radius:50%;background:var(--leite);border:8px solid var(--oliva);display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;font-size:14px;font-weight:700}
+.vem{background:var(--oliva);color:var(--leite);padding:80px clamp(16px,5vw,64px)}
+.vem h2{color:var(--mostarda)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:48px;max-width:900px;margin-inline:auto}
+.duas .bt{background:var(--mostarda);color:#2c3010}
+.dias{list-style:none}
+.dias li{display:flex;justify-content:space-between;gap:12px;padding:8px 14px;border-radius:99px}
+.dias li.hoje{background:var(--rosa);color:#2c3010;font-weight:700}
+footer{padding:28px 16px;text-align:center;font-size:14px}
+@media(max-width:760px){.abre,.duas{grid-template-columns:1fr}.placa{margin-inline:auto}.torta{max-width:300px}}
+</style>
+</head>
+<body>
+<div class="aviso">Este não é o site oficial. Prévia feita por Pedro. Dados a conferir; as fotos entram as de vocês.</div>
+<header class="topo"><b>DeLa</b><span class="selo" data-status>Vila Mariana</span></header>
+<main>
+<div class="abre">
+ <div class="placa">
+  <h1>A torta de maçã é aqui.</h1>
+  <p>Café especial, brunch, almoço e doces na Rua Humberto I.</p>
+  <div class="acoes"><a class="bt" href="#cardapio">Ver o que tem</a></div>
+ </div>
+ <svg class="torta" viewBox="0 0 400 400" role="img" aria-label="Desenho de uma torta vista de cima">
+  <circle cx="200" cy="200" r="188" fill="#fffaf0"/><circle cx="200" cy="200" r="150" fill="#b9761b"/><circle cx="200" cy="200" r="128" fill="#e9ae1f"/>
+  <defs><clipPath id="c"><circle cx="200" cy="200" r="130"/></clipPath></defs>
+  <g clip-path="url(#c)" stroke="#d08e2a" stroke-width="22"><path d="M40 110H360M40 170H360M40 230H360M40 290H360"/><path d="M110 40V360M170 40V360M230 40V360M290 40V360" stroke="#c98424"/></g>
+  <circle cx="200" cy="200" r="140" fill="none" stroke="#a5650f" stroke-width="22" stroke-dasharray="26 8"/>
+ </svg>
+</div>
+<section class="cardapio" id="cardapio">
+ <div class="miolo">
+  <h2>O que o povo pede</h2>
+  <div class="abas" role="group" aria-label="Filtrar">
+   <button data-f="tudo" aria-pressed="true">Tudo</button><button data-f="comer" aria-pressed="false">Pra comer</button><button data-f="doce" aria-pressed="false">Doce</button><button data-f="cafe" aria-pressed="false">Café</button>
+  </div>
+  <ul class="itens">
+   <li data-c="doce"><i></i><strong>Torta de maçã</strong></li>
+   <li data-c="comer"><i></i><strong>Pão de queijo</strong></li>
+   <li data-c="comer"><i></i><strong>Avocado toast</strong></li>
+   <li data-c="doce"><i></i><strong>Banoffee</strong></li>
+   <li data-c="cafe doce"><i></i><strong>Affogato</strong></li>
+   <li data-c="cafe"><i></i><strong>Cafés especiais</strong></li>
+  </ul>
+  <p class="nota">Itens citados nas avaliações do Google e na bio. Cardápio completo e preços a confirmar.</p>
+ </div>
+</section>
+<div class="fotos"><div>Foto de vocês: a torta cortada</div><div>Foto de vocês: a fachada e a placa</div><div>Foto de vocês: o café com desenho no leite</div></div>
+<section class="vem">
+ <div class="duas">
+  <div>
+   <h2>Quando</h2>
+   <ul class="dias"><li data-d="2"><span>Terça</span><span>8h às 19h</span></li><li data-d="3"><span>Quarta</span><span>8h às 19h</span></li><li data-d="4"><span>Quinta</span><span>8h às 19h</span></li><li data-d="5"><span>Sexta</span><span>8h às 19h</span></li><li data-d="6"><span>Sábado</span><span>8h às 19h</span></li><li data-d="0"><span>Domingo</span><span>8h às 19h</span></li><li data-d="1"><span>Segunda</span><span>fechado</span></li></ul>
+  </div>
+  <div style="text-align:center">
+   <h2>Pertinho do Ana Rosa</h2>
+   <p>R. Humberto I, 747, Vila Mariana</p>
+   <div class="acoes">
+    <a class="bt" href="https://www.google.com/maps/dir/?api=1&amp;origin=Metr%C3%B4%20Ana%20Rosa%2C%20S%C3%A3o%20Paulo&amp;destination=R.%20Humberto%20I%2C%20747%2C%20S%C3%A3o%20Paulo&amp;travelmode=walking" target="_blank" rel="noopener">Rota a pé do metrô</a>
+    <a class="bt" href="https://wa.me/5511964084477?text=Oi!%20Vi%20o%20site%20e%20queria%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">WhatsApp</a>
+    <a class="bt" href="https://linktr.ee/delacafe" target="_blank" rel="noopener">Pedir em casa (iFood e Rappi)</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer>Dela Café. <a href="https://www.instagram.com/delacafe_/" target="_blank" rel="noopener">@delacafe_</a></footer>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const zapUrl=(n,t)=>'https://wa.me/'+n+'?text='+encodeURIComponent(t);
+const abrir=u=>window.open(u,'_blank','noopener');
+const hh=v=>Math.floor(v)+'h'+(v%1?String(Math.round(v%1*60)).padStart(2,'0'):'');
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const br=s=>s.split('-').reverse().join('/');
+const diaDaSemana=s=>new Date(s+'T12:00:00').getDay();
+function situacao(H){const f=H[agora.getDay()],h=agora.getHours()+agora.getMinutes()/60;const ab=!!f&&h>=f[0]&&h<f[1];
+$$('[data-d="'+agora.getDay()+'"]').forEach(e=>e.classList.add('hoje'));
+$$('[data-status]').forEach(e=>{e.textContent=ab?'Aberto agora, até '+hh(f[1]):'Fechado agora';e.dataset.aberto=ab});return ab}
+situacao({0:[8,19],2:[8,19],3:[8,19],4:[8,19],5:[8,19],6:[8,19]});
+$$('.abas button').forEach(b=>b.onclick=()=>{$$('.abas button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+$$('.itens li').forEach(li=>li.hidden=b.dataset.f!=='tudo'&&!li.dataset.c.split(' ').includes(b.dataset.f));});
+</script>
+</body>
+</html>

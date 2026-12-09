@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Prévia de site para Pão da Patcha">
+<meta property="og:description" content="Prévia não oficial feita por Pedro.">
+<meta property="og:image" content="https://pdreeo.github.io/demos/pao-da-patcha/preview.jpg">
+<meta property="og:url" content="https://pdreeo.github.io/demos/pao-da-patcha/">
+<title>Pão da Patcha, Pompeia (prévia)</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{-webkit-text-size-adjust:100%;overflow-wrap:break-word}svg{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit;border-radius:0}input,select,textarea{min-width:0;max-width:100%}button{cursor:pointer}[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px}.aviso{background:#fff;color:#222;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px;border-bottom:1px solid #ddd}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+:root{--magenta:#b8146e;--agua:#a8ddd2;--papel:#fdfbf4;--tinta:#33202b;--verm:#d5382c}
+body{background:var(--agua);color:var(--tinta);font:400 17px/1.7 'Atkinson Hyperlegible',system-ui,sans-serif}
+h1,h2,h3,.mao{font-family:'Patrick Hand SC',cursive;font-weight:400;line-height:1.05}
+.lenco{height:38px;background:var(--magenta) radial-gradient(circle,#ffd84d 3px,transparent 4px) 0 0/38px 38px;background-image:radial-gradient(circle at 19px 19px,#ffd84d 4px,transparent 5px),radial-gradient(circle at 19px 9px,#fff 5px,transparent 6px),radial-gradient(circle at 19px 29px,#fff 5px,transparent 6px),radial-gradient(circle at 9px 19px,#fff 5px,transparent 6px),radial-gradient(circle at 29px 19px,#fff 5px,transparent 6px);background-size:38px 38px}
+.caderno{max-width:860px;margin:32px auto;background:var(--papel) repeating-linear-gradient(transparent 0 31px,#cfe4ee 31px 32px);box-shadow:8px 8px 0 rgba(51,32,43,.18);position:relative;padding:48px clamp(18px,6vw,72px) 64px clamp(40px,9vw,96px)}
+.caderno::before{content:'';position:absolute;top:0;bottom:0;left:clamp(24px,5.5vw,62px);width:2px;background:var(--verm);opacity:.6}
+.logo{width:150px;height:150px;border-radius:50%;background:var(--magenta);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font:400 36px/1 'Patrick Hand SC',cursive;transform:rotate(-6deg)}
+h1{font-size:clamp(2.8rem,9vw,5.4rem);color:var(--magenta);margin:24px 0 8px}
+.status{display:inline-block;background:#fff3a6;padding:0 10px;font-weight:700}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin:20px 0 40px;font:400 22px 'Patrick Hand SC',cursive}
+h2{font-size:clamp(2rem,6vw,3rem);margin:72px 0 16px;text-decoration:underline wavy var(--magenta) 2px;text-underline-offset:10px}
+.foto{background:#fff;padding:10px 10px 44px;box-shadow:3px 5px 0 rgba(51,32,43,.2);transform:rotate(2deg);position:relative;margin:28px 0;max-width:340px}
+.foto::before{content:'';position:absolute;top:-12px;left:36%;width:90px;height:26px;background:rgba(255,216,77,.75);transform:rotate(-4deg)}
+.foto div{aspect-ratio:4/3;background:var(--agua);display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font-size:14px}
+.agenda{list-style:none}
+.agenda li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:12px 0;border-bottom:2px dashed var(--magenta)}
+.agenda .mao{font-size:24px;color:var(--magenta)}
+label{display:block;font:400 22px 'Patrick Hand SC',cursive;margin-top:16px}
+input,textarea,select{display:block;width:100%;background:#fff;border:2px solid var(--tinta);padding:11px}
+.bt{display:inline-block;background:var(--magenta);color:#fff;border:0;padding:12px 24px;font:400 24px 'Patrick Hand SC',cursive;text-decoration:none;box-shadow:4px 4px 0 var(--tinta);margin-top:20px}
+.bt.s{background:#fff;color:var(--tinta);margin-right:10px}
+#erro{color:var(--verm);font-weight:700;min-height:1.7em;margin-top:10px}
+small{display:block;font-size:14px;margin-top:12px}
+address{font-style:normal}
+footer{text-align:center;padding:0 16px 32px;font-size:14px}
+@media(max-width:560px){.caderno{margin:16px 8px}.agenda li{grid-template-columns:1fr;gap:0}}
+</style>
+</head>
+<body>
+<div class="aviso">Este não é o site oficial. Prévia feita por Pedro. Dados a conferir; as fotos entram as de vocês.</div>
+<div class="lenco"></div>
+<main class="caderno">
+ <div class="logo">Pão da<br>Patcha</div>
+ <h1>Nossa casinha na Pompeia</h1>
+ <p>Padaria e cafeteria de bairro, de terça a sábado.<br><span class="status" data-status></span></p>
+ <nav><a href="#casa">A casinha</a><a href="#forno">Do forno</a><a href="#oficinas">Oficinas</a><a href="#encomenda">Encomendar</a><a href="#chegar">Chegar</a></nav>
+ <section id="casa">
+  <h2>A casinha</h2>
+  <p>Pães artesanais, café e a porta aberta pra vizinhança. A história da Patcha entra aqui, contada por ela (texto a confirmar).</p>
+  <p>E teve o Globo Repórter: <a href="https://linktr.ee/paodapatcha" target="_blank" rel="noopener">veja o vídeo pelo link da padaria</a>.</p>
+  <div class="foto"><div>Foto de vocês: a Patcha com o lenço florido</div></div>
+ </section>
+ <section id="forno">
+  <h2>O que sai do forno</h2>
+  <p>Pães artesanais, café, cestas e encomendas de Natal. A lista do dia e os preços entram quando a padaria mandar.</p>
+  <div class="foto" style="transform:rotate(-2deg)"><div>Foto de vocês: a fornada na bancada</div></div>
+ </section>
+ <section id="oficinas">
+  <h2>Oficinas e tardes com arte</h2>
+  <ul class="agenda">
+   <li><span class="mao">Em breve</span><span>Próxima oficina: tema, data e vagas a confirmar.</span></li>
+   <li><span class="mao">Em breve</span><span>Próxima tarde com arte: programação a confirmar.</span></li>
+  </ul>
+  <a class="bt s" id="oficina" href="https://wa.me/5511991686333?text=Oi!%20Quando%20%C3%A9%20a%20pr%C3%B3xima%20oficina%3F" target="_blank" rel="noopener">Perguntar a próxima data</a>
+ </section>
+ <section id="encomenda">
+  <h2>Bilhete de encomenda</h2>
+  <form id="f" novalidate>
+   <label for="nome">Seu nome</label><input id="nome" maxlength="60" autocomplete="name">
+   <label for="oque">O que você quer</label><textarea id="oque" rows="3" maxlength="300" placeholder="Ex.: dois pães e uma cesta de Natal"></textarea>
+   <label for="dia">Para retirar no dia</label><input id="dia" type="date">
+   <p id="erro" role="alert"></p>
+   <button class="bt" type="submit">Mandar pelo WhatsApp</button>
+   <small>A encomenda só vale depois que a padaria confirmar. As de Natal também têm formulário próprio no <a href="https://linktr.ee/paodapatcha" target="_blank" rel="noopener">link da padaria</a>.</small>
+  </form>
+ </section>
+ <section id="chegar">
+  <h2>Como chegar</h2>
+  <address>R. Raul Pompéia, 462, Pompeia, São Paulo</address>
+  <p>Terça a sábado, das 9h às 18h30.</p>
+  <a class="bt s" href="https://www.google.com/maps/search/?api=1&amp;query=P%C3%A3o%20da%20Patcha%2C%20R.%20Raul%20Pomp%C3%A9ia%2C%20462%20-%20Pompeia%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005025-010" target="_blank" rel="noopener">Abrir no mapa</a><a class="bt s" href="https://www.instagram.com/paodapatcha/" target="_blank" rel="noopener">Instagram</a>
+ </section>
+</main>
+<footer>Pão da Patcha, padaria e cafeteria de bairro.</footer>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const zapUrl=(n,t)=>'https://wa.me/'+n+'?text='+encodeURIComponent(t);
+const abrir=u=>window.open(u,'_blank','noopener');
+const hh=v=>Math.floor(v)+'h'+(v%1?String(Math.round(v%1*60)).padStart(2,'0'):'');
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const br=s=>s.split('-').reverse().join('/');
+const diaDaSemana=s=>new Date(s+'T12:00:00').getDay();
+function situacao(H){const f=H[agora.getDay()],h=agora.getHours()+agora.getMinutes()/60;const ab=!!f&&h>=f[0]&&h<f[1];
+$$('[data-d="'+agora.getDay()+'"]').forEach(e=>e.classList.add('hoje'));
+$$('[data-status]').forEach(e=>{e.textContent=ab?'Aberto agora, até '+hh(f[1]):'Fechado agora';e.dataset.aberto=ab});return ab}
+situacao({2:[9,18.5],3:[9,18.5],4:[9,18.5],5:[9,18.5],6:[9,18.5]});
+const dia=$('#dia');dia.min=iso(agora);
+$('#f').addEventListener('submit',e=>{e.preventDefault();const n=$('#nome').value.trim(),o=$('#oque').value.trim(),d=dia.value;let m='';
+if(!n)m='Escreva seu nome.';else if(!o)m='Conte o que você quer encomendar.';else if(!d||d<dia.min)m='Escolha um dia a partir de hoje.';else if([0,1].includes(diaDaSemana(d)))m='Domingo e segunda a casinha fecha. Escolha de terça a sábado.';
+$('#erro').textContent=m;if(m)return;
+abrir(zapUrl('5511991686333','Oi! Sou '+n+' e queria encomendar: '+o+'. Retirada dia '+br(d)+'.'));});
+</script>
+</body>
+</html>

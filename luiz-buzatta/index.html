@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Prévia de site para Espaço de Beleza Luiz Buzatta">
+<meta property="og:description" content="Prévia não oficial feita por Pedro.">
+<meta property="og:image" content="https://pdreeo.github.io/demos/luiz-buzatta/preview.jpg">
+<meta property="og:url" content="https://pdreeo.github.io/demos/luiz-buzatta/">
+<title>Espaço de Beleza Luiz Buzatta (prévia)</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{-webkit-text-size-adjust:100%;overflow-wrap:break-word}svg{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit;border-radius:0}input,select,textarea{min-width:0;max-width:100%}button{cursor:pointer}[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px}.aviso{background:#fff;color:#222;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px;border-bottom:1px solid #ddd}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+:root{--mata:#173b2d;--bege:#e4cfaa;--caramelo:#a96b30;--claro:#f7efe0}
+body{background:var(--mata);color:var(--claro);font:400 17px/1.55 'Instrument Sans',system-ui,sans-serif}
+h1,h2,.serif{font-family:'Young Serif',Georgia,serif;font-weight:400;line-height:1.1}
+header{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px clamp(16px,5vw,64px)}
+.logo{width:76px;height:76px;border-radius:50%;background:var(--bege);color:var(--mata);display:flex;align-items:center;justify-content:center;font:400 26px 'Young Serif',serif;flex:none}
+header span{font-size:15px;text-align:right}
+.abre{padding:44px clamp(16px,5vw,64px) 36px}
+h1{font-size:clamp(2.6rem,7vw,5.6rem);max-width:14ch;color:var(--bege)}
+.abre p{margin-top:16px;max-width:46ch}
+.balcao{display:grid;grid-template-columns:1fr 1fr;background:var(--claro);color:var(--mata)}
+.menu{display:flex;flex-direction:column}
+.menu button{background:none;border:0;border-bottom:2px solid var(--bege);text-align:left;padding:22px clamp(16px,4vw,48px);font:400 clamp(1.5rem,3.4vw,2.4rem) 'Young Serif',serif}
+.menu button[aria-selected=true]{background:var(--caramelo);color:#fff}
+.painel{background:var(--bege);padding:clamp(24px,4vw,56px);display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.painel h2{font-size:clamp(2rem,4vw,3rem)}
+.pessoa{display:flex;align-items:center;gap:16px;border-block:2px solid var(--mata);padding:16px 0;width:100%}
+.pessoa i{width:70px;height:70px;border-radius:50%;border:2px dashed var(--mata);flex:none}
+.bt{display:inline-block;background:var(--mata);color:var(--claro);padding:15px 24px;font-weight:600;text-decoration:none}
+.fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px 0}
+.fotos div{min-height:260px;background:#22503e;display:flex;align-items:flex-end;padding:16px;font-size:14px}
+.pe{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:64px clamp(16px,5vw,64px)}
+.pe h2{color:var(--bege);margin-bottom:16px;font-size:2.2rem}
+.pe .bt{background:var(--bege);color:var(--mata);margin:16px 8px 0 0}
+@media(max-width:760px){.balcao,.pe,.fotos{grid-template-columns:1fr}.menu{flex-direction:row;flex-wrap:wrap}.menu button{flex:1 1 50%;font-size:1.15rem;padding:16px}.fotos div{min-height:150px}}
+</style>
+</head>
+<body>
+<div class="aviso">Este não é o site oficial. Prévia feita por Pedro. Dados a conferir; as fotos entram as de vocês.</div>
+<header><span class="logo">luiz</span><span>Vila Mariana<br><span data-status></span></span></header>
+<main>
+<div class="abre">
+ <h1>Não sabe quem procurar? Escolhe o serviço.</h1>
+ <p>Cabelo, terapia capilar, podologia, estética, manicure e massagem no mesmo endereço da Humberto I.</p>
+</div>
+<div class="balcao">
+ <div class="menu" role="tablist" aria-label="Serviços" id="menu"></div>
+ <div class="painel" role="tabpanel" aria-live="polite">
+  <h2 id="nome"></h2>
+  <p id="texto"></p>
+  <div class="pessoa"><i></i><p><strong>Quem atende</strong><br>Nome e foto do profissional a confirmar</p></div>
+  <a class="bt" id="enviar" target="_blank" rel="noopener" href="#">Chamar no WhatsApp</a>
+  <small>A mensagem vai para o número principal do espaço.</small>
+ </div>
+</div>
+<div class="fotos"><div>Foto de vocês: o Luiz atendendo</div><div>Foto de vocês: a sala de podologia</div><div>Foto de vocês: o espaço por dentro</div></div>
+<section class="pe">
+ <div>
+  <h2>Quando abre</h2>
+  <p>Terça a sexta, das 9h às 19h<br>Sábado, das 9h às 18h<br>Domingo e segunda, fechado</p>
+ </div>
+ <div>
+  <h2>Onde fica</h2>
+  <p>R. Humberto I, 787<br>Vila Mariana, São Paulo</p>
+  <a class="bt" href="https://www.google.com/maps/search/?api=1&amp;query=Espa%C3%A7o%20de%20Beleza%20Luiz%20Buzatta%2C%20R.%20Humberto%20I%2C%20787%20-%20Vila%20Mariana%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2004018-032" target="_blank" rel="noopener">Abrir no mapa</a><a class="bt" href="https://www.instagram.com/espacoluizbuzatta/" target="_blank" rel="noopener">Instagram</a>
+ </div>
+</section>
+</main>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const zapUrl=(n,t)=>'https://wa.me/'+n+'?text='+encodeURIComponent(t);
+const abrir=u=>window.open(u,'_blank','noopener');
+const hh=v=>Math.floor(v)+'h'+(v%1?String(Math.round(v%1*60)).padStart(2,'0'):'');
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const br=s=>s.split('-').reverse().join('/');
+const diaDaSemana=s=>new Date(s+'T12:00:00').getDay();
+function situacao(H){const f=H[agora.getDay()],h=agora.getHours()+agora.getMinutes()/60;const ab=!!f&&h>=f[0]&&h<f[1];
+$$('[data-d="'+agora.getDay()+'"]').forEach(e=>e.classList.add('hoje'));
+$$('[data-status]').forEach(e=>{e.textContent=ab?'Aberto agora, até '+hh(f[1]):'Fechado agora';e.dataset.aberto=ab});return ab}
+situacao({2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[9,18]});
+const S=[['Cabelo','Corte e visagismo: a ideia é pensar o corte junto com o formato do seu rosto.','cabelo'],['Terapia capilar','Para quem quer cuidar do couro cabeludo e do fio. A avaliação vem primeiro.','terapia capilar'],['Podologia','Cuidado dos pés e das unhas com atendimento de podologia.','podologia'],['Estética','Procedimentos de estética. A lista completa entra com a confirmação do espaço.','estética'],['Manicure','Mãos e pés em dia.','manicure'],['Massagem','Tipos de massagem e duração a confirmar.','massagem']];
+$('#menu').innerHTML=S.map((s,i)=>'<button type="button" role="tab" data-i="'+i+'">'+s[0]+'</button>').join('');
+function ver(i){$$('#menu button').forEach((b,j)=>b.setAttribute('aria-selected',i===j));$('#nome').textContent=S[i][0];$('#texto').textContent=S[i][1];
+$('#enviar').textContent='Perguntar sobre '+S[i][2];$('#enviar').href=zapUrl('5511974819922','Oi! Queria atendimento de '+S[i][2]+'. Com quem eu falo e que horários tem?');}
+$$('#menu button').forEach(b=>b.onclick=()=>ver(+b.dataset.i));ver(0);
+</script>
+</body>
+</html>
