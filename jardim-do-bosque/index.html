@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jardim do Bosque Gastronomia — Centro Cívico, Curitiba (prévia)</title>
+<meta name="description" content="Prévia não oficial de site para o Jardim do Bosque: brunch, almoço e café no jardim, a 3 minutos a pé do MON.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1f3b2c;--forest2:#16291f;--moss:#4f6b4a;--sand:#efe4d0;--sand2:#e3d3b6;--clay:#c8612f;--ink:#1a1f1b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:'Young Serif',Georgia,serif;font-weight:400;line-height:1.05}
+
+.top{position:absolute;inset:0 0 auto 0;z-index:5;color:var(--sand)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:76px}
+.seal{display:flex;align-items:center;gap:12px;text-decoration:none}
+.seal i{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--sand);display:grid;place-items:center;font-style:normal;font-family:'Young Serif';font-size:18px}
+.seal span{font-family:'Young Serif';font-size:18px;line-height:1.05}
+.seal small{display:block;font-family:'DM Sans';font-size:10px;letter-spacing:.24em;text-transform:uppercase;opacity:.75}
+.top nav{display:flex;gap:26px;font-size:14px}
+.top nav a{text-decoration:none;opacity:.85}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--clay);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 20px;border-radius:999px;transition:transform .15s ease,background .15s}
+.btn:hover{background:#b0521f}
+.btn:active{transform:scale(.97)}
+.btn.line{background:transparent;border:1.5px solid currentColor;color:inherit}
+
+/* hero com arco, como a placa redonda da entrada */
+.hero{background:var(--forest);color:var(--sand);padding:130px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end}
+.hero .k{font-size:13px;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.hero h1{font-size:clamp(46px,6.4vw,84px);margin:16px 0 20px}
+.hero p{font-size:19px;max-width:40ch;opacity:.9}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 70px}
+.arch{aspect-ratio:3/3.6;border-radius:999px 999px 0 0;background:radial-gradient(120% 80% at 50% 20%,#e07a3c 0,#a9471d 38%,var(--forest2) 78%);position:relative;display:flex;align-items:center;justify-content:center;text-align:center}
+.arch .sign{width:56%;aspect-ratio:1;border-radius:50%;background:var(--forest2);box-shadow:0 0 70px 10px rgba(224,122,60,.55);display:grid;place-items:center;color:#f3d9b5}
+.arch .sign b{font-family:'Young Serif';font-weight:400;font-size:clamp(22px,2.6vw,34px);line-height:1}
+.arch .sign small{display:block;font-size:10px;letter-spacing:.26em;margin-top:8px;text-transform:uppercase}
+.arch figcaption{position:absolute;bottom:14px;left:0;right:0;font-size:12px;color:var(--sand);opacity:.75}
+
+/* faixa de regras da casa */
+.rules{background:var(--sand2)}
+.rules .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.rules div{padding:24px 20px 24px 0;border-right:1px solid rgba(26,31,27,.18)}
+.rules div+div{padding-left:20px}
+.rules div:last-child{border-right:0}
+.rules b{display:block;font-family:'Young Serif';font-weight:400;font-size:21px}
+.rules span{font-size:14px;color:#4a4f45}
+
+section{padding:96px 0}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.head h2{font-size:clamp(36px,4.8vw,60px)}
+.head p{color:#4a4f45;max-width:44ch}
+
+/* momentos do dia */
+.mom{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.m{background:#f7efe0;padding:28px 26px 30px;border-top:4px solid var(--forest)}
+.m:nth-child(2){border-color:var(--clay)}
+.m:nth-child(3){border-color:var(--moss)}
+.m .h{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#5c6156}
+.m h3{font-size:30px;margin:8px 0 12px}
+.m p{font-size:16px;color:#3f443b}
+.menu-cta{margin-top:30px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.menu-cta small{color:#5c6156}
+
+/* do MON até aqui */
+.walk{background:var(--forest2);color:var(--sand)}
+.walk .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.walk h2{font-size:clamp(36px,4.8vw,60px)}
+.walk p{opacity:.85;margin-top:16px;max-width:40ch;font-size:18px}
+.route{width:100%;height:auto}
+.route .path{stroke-dasharray:6 8;animation:anda 18s linear infinite}
+@keyframes anda{to{stroke-dashoffset:-280}}
+
+/* pet e vegano */
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.tags span{border:1.5px solid var(--forest);padding:7px 14px;border-radius:999px;font-size:14px;font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.slot{aspect-ratio:4/3;border:1.5px dashed var(--moss);display:flex;align-items:flex-end;padding:14px;font-size:13px;color:#4a4f45;background:rgba(79,107,74,.06)}
+
+.visit{background:var(--sand2)}
+.visit dl div{display:grid;grid-template-columns:140px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(26,31,27,.18)}
+.visit dt{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#5c6156;padding-top:2px}
+
+footer{background:var(--forest);color:rgba(239,228,208,.7);padding:30px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:860px){
+  .top nav{display:none}
+  .hero{padding-top:104px}
+  .hero .wrap,.head,.walk .grid,.two{grid-template-columns:1fr;gap:28px}
+  .hero .ctas{margin-bottom:20px}
+  .arch{aspect-ratio:1/1;max-width:420px;width:100%;justify-self:center}
+  .rules .wrap{grid-template-columns:1fr 1fr}
+  .rules div,.rules div+div{padding:18px 10px 18px 0;border-right:0;border-bottom:1px solid rgba(26,31,27,.18)}
+  .mom{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .visit dl div{grid-template-columns:100px 1fr}
+}
+@media (prefers-reduced-motion:reduce){.route .path{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="seal" href="#"><i>J</i><span>Jardim do Bosque<small>gastronomia</small></span></a>
+    <nav><a href="#dia">Cardápio</a><a href="#mon">Do MON até aqui</a><a href="#visita">Visitar</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="k">Centro Cívico · Curitiba</p>
+      <h1>Um refúgio verde a três minutos do MON.</h1>
+      <p>Brunch, almoço e café no jardim. Área interna ou externa, pet friendly e com opções vegetarianas e veganas.</p>
+      <div class="ctas">
+        <a class="btn" href="https://jardimdobosque.cloudfy.net.br/home" target="_blank" rel="noopener">Ver o cardápio</a>
+        <a class="btn line" href="#mon">Como chegar a pé</a>
+      </div>
+    </div>
+    <figure class="arch" aria-label="Ilustração da placa redonda da entrada">
+      <div class="sign"><div><b>Jardim<br>do Bosque</b><small>gastronomia</small></div></div>
+      <figcaption>Ilustração da placa. A foto real do jardim entra aqui.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="rules">
+  <div class="wrap">
+    <div><b>Terça a sábado</b><span>9h às 18h</span></div>
+    <div><b>Domingo</b><span>9h às 17h</span></div>
+    <div><b>Almoço 11h–15h</b><span>por ordem de chegada</span></div>
+    <div><b>Não reservamos</b><span>é só chegar</span></div>
+  </div>
+</div>
+
+<section id="dia">
+  <div class="wrap">
+    <div class="head">
+      <h2>Do café ao almoço, no mesmo jardim.</h2>
+      <p>O cardápio completo continua no sistema de pedidos de vocês. O site só mostra o caminho e o momento certo de ir.</p>
+    </div>
+    <div class="mom">
+      <div class="m"><span class="h">a partir das 9h</span><h3>Café e brunch</h3><p>Para começar o dia no jardim antes de entrar no museu.</p></div>
+      <div class="m"><span class="h">das 11h às 15h</span><h3>Almoço</h3><p>Entrada, prato e sobremesa. Sem reserva, por ordem de chegada.</p></div>
+      <div class="m"><span class="h">à tarde</span><h3>Café e doce</h3><p>Suco, café e sobremesa depois da visita ao MON.</p></div>
+    </div>
+    <div class="menu-cta">
+      <a class="btn" href="https://jardimdobosque.cloudfy.net.br/home" target="_blank" rel="noopener">Abrir cardápio completo</a>
+      <small>Os pratos e os preços ficam no cardápio de vocês, que já existe.</small>
+    </div>
+  </div>
+</section>
+
+<section class="walk" id="mon">
+  <div class="wrap grid">
+    <div>
+      <h2>Saiu do MON? É logo ali.</h2>
+      <p>Tv. João Bonn, 54. Três minutos a pé do Museu Oscar Niemeyer, segundo vocês mesmos. Dá pra encaixar antes ou depois da visita.</p>
+      <p style="margin-top:26px"><a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=Museu%20Oscar%20Niemeyer%2C%20Curitiba&destination=Tv.%20Jo%C3%A3o%20Bonn%2C%2054%2C%20Curitiba&travelmode=walking" target="_blank" rel="noopener">Rota a pé desde o MON</a></p>
+    </div>
+    <svg class="route" viewBox="0 0 520 340" aria-hidden="true">
+      <rect x="0" y="0" width="520" height="340" fill="#1f3b2c"/>
+      <path d="M0 250 L520 210" stroke="#2c4a39" stroke-width="22"/>
+      <path d="M300 0 L340 340" stroke="#2c4a39" stroke-width="16"/>
+      <ellipse cx="120" cy="120" rx="78" ry="34" fill="#efe4d0"/>
+      <rect x="110" y="150" width="20" height="40" fill="#efe4d0"/>
+      <text x="120" y="80" text-anchor="middle" fill="#efe4d0" font-family="DM Sans" font-size="15" letter-spacing="3">MON</text>
+      <path class="path" d="M128 192 C170 260 260 250 330 232 S410 150 420 120" fill="none" stroke="#c8612f" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="420" cy="116" r="16" fill="#c8612f"/>
+      <text x="420" y="80" text-anchor="middle" fill="#efe4d0" font-family="Young Serif" font-size="18">Jardim do Bosque</text>
+      <text x="270" y="300" text-anchor="middle" fill="#efe4d0" font-family="DM Sans" font-size="14" opacity=".8">~3 min a pé</text>
+    </svg>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <h2 style="font-size:clamp(34px,4.4vw,54px)">Pode trazer o cachorro.</h2>
+      <p style="margin-top:16px;max-width:42ch;color:#3f443b">Tem espaço pet, área interna e externa e opções vegetarianas e veganas. Nas avaliações, quem mais aparece são os sucos, as opções veganas e a sensação de estar na natureza.</p>
+      <div class="tags"><span>pet friendly</span><span>vegetariano</span><span>vegano</span><span>área externa</span><span>eventos</span></div>
+    </div>
+    <div class="slot">foto: o jardim com mesas (de vocês)</div>
+  </div>
+</section>
+
+<section class="visit" id="visita">
+  <div class="wrap two">
+    <div>
+      <h2 style="font-size:clamp(34px,4.4vw,54px)">Antes de ir.</h2>
+      <p style="margin-top:16px;color:#3f443b;max-width:40ch">4,8 no Google, com 757 avaliações. Pra evento ou dúvida, fala direto no WhatsApp.</p>
+      <p style="margin-top:24px"><a class="btn" href="https://wa.me/5541988207413?text=Oi!%20Vi%20o%20site%20do%20Jardim%20do%20Bosque." target="_blank" rel="noopener">Falar no WhatsApp</a></p>
+    </div>
+    <dl>
+      <div><dt>Endereço</dt><dd>Tv. João Bonn, 54 – Centro Cívico, Curitiba – PR, 80540-300</dd></div>
+      <div><dt>Horário</dt><dd>Ter a sáb 9h–18h · Dom 9h–17h · almoço 11h–15h</dd></div>
+      <div><dt>Reserva</dt><dd>Não fazem, é por ordem de chegada</dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5541988207413" target="_blank" rel="noopener">(41) 98820-7413</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/jardimdobosquegastronomia/" target="_blank" rel="noopener">@jardimdobosquegastronomia</a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Jardim do Bosque Gastronomia · Curitiba</span><span>Prévia conceitual feita por Pedro para apresentação. Não é o site oficial; fotos e dados a validar.</span></div></footer>
+</body>
+</html>
