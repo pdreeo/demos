@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>La Bassani · encomendas de bolo, doces e salgados no Tatuapé (prévia)</title>
+<meta name="description" content="Prévia não oficial: catálogo e pedido pelo WhatsApp para a Confeitaria La Bassani, Tatuapé.">
+<meta property="og:title" content="Prévia de site para a Confeitaria La Bassani">
+<meta property="og:description" content="Prévia não oficial feita por Pedro.">
+<meta property="og:image" content="https://pdreeo.github.io/demos/la-bassani/img/bolo-physalis.jpg">
+<meta property="og:url" content="https://pdreeo.github.io/demos/la-bassani/">
+<meta name="theme-color" content="#3a2116">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cacau:#3a2116;--choc:#4b2b1c;--leite:#7a5236;
+  --creme:#f6eee2;--papel:#fcf8f2;--linha:#e4d6c2;
+  --fita:#b88a3e;--fita-txt:#8a6322;
+  --ink:#2b1a12;--mute:#6f5a4b;
+  --r:4px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 16px/1.55 Figtree,system-ui,sans-serif;background:var(--papel);color:var(--ink)}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--fita);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 14px;z-index:99}
+.skip:focus{left:8px;top:8px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+.serif{font-family:'Rozha One',Georgia,serif;font-weight:400;letter-spacing:-.01em}
+
+/* aviso */
+.aviso{background:#fff;color:#4a3a30;font-size:13px;line-height:1.4;text-align:center;padding:8px 14px;border-bottom:1px solid var(--linha)}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:20;background:rgba(252,248,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.topo .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.marca{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.marca b{font:400 1.75rem 'Rozha One',Georgia,serif;color:var(--cacau)}
+.marca small{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--fita-txt);margin-top:3px}
+.topo nav{display:flex;gap:22px;font-weight:500;font-size:15px}
+.topo nav a{text-decoration:none;position:relative;padding:12px 0}
+.topo nav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:var(--fita);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.topo nav a:hover::after{transform:scaleX(1)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border:0;border-radius:var(--r);background:var(--cacau);color:var(--creme);font-weight:600;text-decoration:none;transition:transform .15s ease,background .2s}
+.bt:hover{background:var(--choc);transform:translateY(-1px)}
+.bt:active{transform:scale(.97)}
+.bt.claro{background:var(--creme);color:var(--cacau)}
+.bt.claro:hover{background:#fff}
+.bt.linha{background:transparent;color:var(--cacau);box-shadow:inset 0 0 0 1.5px var(--cacau)}
+.topo .bt{min-height:42px;padding:0 16px;font-size:15px}
+
+/* capa */
+.capa{position:relative;background:var(--creme)}
+.capa .w{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;min-height:calc(100svh - 101px);padding:48px 0 72px}
+.selo{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--fita-txt);font-weight:600}
+.selo::before{content:"";width:28px;height:2px;background:var(--fita)}
+.capa h1{font:400 clamp(2.4rem,4.4vw,3.7rem)/1.04 'Rozha One',Georgia,serif;color:var(--cacau);margin:18px 0 20px;letter-spacing:-.015em}
+.capa p.lead{font-size:1.15rem;max-width:34ch;color:var(--mute)}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.capa .fatos{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:34px;padding-top:22px;border-top:1px solid var(--linha);font-size:14.5px;color:var(--mute)}
+.capa .fatos b{color:var(--cacau);font-weight:700}
+.foto-capa{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:var(--r)}
+.foto-capa img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.foto-capa:hover img{transform:scale(1.025)}
+.renda{display:block;width:100%;height:18px;color:var(--cacau)}
+[data-enter]{animation:entra .8s cubic-bezier(.2,.7,.2,1) both}
+[data-enter="2"]{animation-delay:.12s}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* kit festa */
+.kit{background:var(--cacau);color:var(--creme);padding:88px 0}
+.kit .w{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.kit h2,.sec h2{font:400 clamp(2.1rem,4vw,3.2rem)/1.05 'Rozha One',Georgia,serif}
+.kit .intro{color:#e3d3bf;margin:14px 0 26px;max-width:38ch}
+.pessoas{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pessoas button{min-height:64px;border:1.5px solid rgba(246,238,226,.35);background:transparent;border-radius:var(--r);font-weight:600;transition:background .2s,border-color .2s,transform .15s}
+.pessoas button span{display:block;font-size:12px;font-weight:500;opacity:.75}
+.pessoas button:hover{border-color:var(--creme);transform:translateY(-1px)}
+.pessoas button[aria-pressed=true]{background:var(--creme);color:var(--cacau);border-color:var(--creme)}
+.cartao-kit{background:var(--creme);color:var(--ink);border-radius:var(--r);padding:30px;position:relative}
+.cartao-kit::before{content:"";position:absolute;left:0;right:0;top:-9px;height:10px;background:radial-gradient(circle at 9px 10px,var(--creme) 8px,transparent 8.5px) 0 0/18px 10px repeat-x}
+.cartao-kit h3{font:400 1.9rem 'Rozha One',Georgia,serif;color:var(--cacau)}
+.cartao-kit .preco{font:400 2.6rem 'Rozha One',Georgia,serif;color:var(--cacau);margin:4px 0 18px}
+.cartao-kit ul{list-style:none;border-top:1px solid var(--linha)}
+.cartao-kit li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--linha)}
+.cartao-kit label{display:block;font-size:14px;font-weight:600;margin:18px 0 6px}
+select,input,textarea{font:inherit;width:100%;min-height:48px;padding:10px 12px;border:1.5px solid var(--linha);border-radius:var(--r);background:#fff;color:var(--ink)}
+select:focus,input:focus,textarea:focus{border-color:var(--fita);outline:none}
+.cartao-kit .nota{font-size:13.5px;color:var(--mute);margin-top:12px}
+.cartao-kit .bt{width:100%;margin-top:20px}
+.kit .fotos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.kit .fotos div{aspect-ratio:1;overflow:hidden;border-radius:var(--r)}
+.kit .fotos img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.kit .fotos div:hover img{transform:scale(1.03)}
+
+/* seções de catálogo */
+.sec{padding:88px 0}
+.sec .cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+.sec .cab p{color:var(--mute);max-width:46ch}
+.sec h2{color:var(--cacau)}
+.linhas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.linhas button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--linha);background:#fff;font-weight:600;font-size:14.5px;transition:border-color .2s,background .2s}
+.linhas button:hover{border-color:var(--leite)}
+.linhas button[aria-pressed=true]{background:var(--cacau);border-color:var(--cacau);color:var(--creme)}
+.bolos{display:grid;grid-template-columns:1fr 360px;gap:48px;align-items:start}
+.preco-linha{display:flex;align-items:baseline;gap:12px;padding-bottom:12px;border-bottom:2px solid var(--cacau);margin-bottom:4px}
+.preco-linha{flex-wrap:wrap;row-gap:2px}
+.preco-linha b{white-space:nowrap;font:400 1.6rem 'Rozha One',Georgia,serif;color:var(--cacau)}
+.preco-linha span{color:var(--mute);font-size:14.5px}
+.item{display:grid;grid-template-columns:1fr auto;gap:6px 18px;align-items:center;padding:16px 0;border-bottom:1px solid var(--linha)}
+.item h3{font-size:1.05rem;font-weight:700;color:var(--cacau)}
+.item p{font-size:14.5px;color:var(--mute);grid-column:1}
+.add{grid-row:1/3;grid-column:2;min-height:44px;min-width:44px;padding:0 14px;border-radius:var(--r);border:1.5px solid var(--cacau);background:transparent;font-weight:600;font-size:14.5px;color:var(--cacau);transition:background .2s,color .2s,transform .15s}
+.add:hover{background:var(--cacau);color:var(--creme)}
+.add:active{transform:scale(.96)}
+.add.ok{background:var(--cacau);color:var(--creme)}
+.lateral{position:sticky;top:90px;display:grid;gap:10px}
+.lateral div{overflow:hidden;border-radius:var(--r);aspect-ratio:1}
+.lateral div:first-child{aspect-ratio:4/5}
+.lateral img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lateral div:hover img{transform:scale(1.03)}
+.lateral img.redonda{transform:scale(1.42)}
+.lateral div:hover img.redonda{transform:scale(1.46)}
+.lateral .duas{display:grid;grid-template-columns:1fr 1fr;gap:10px;aspect-ratio:auto;overflow:visible}
+
+/* docinhos e salgados */
+.doces{background:var(--creme)}
+.colunas{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.grupo{margin-bottom:34px}
+.grupo .preco-linha b{font-size:1.35rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chips span{font-size:14px;padding:6px 10px;background:#fff;border-radius:var(--r);border:1px solid var(--linha)}
+.qtd{display:flex;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+.qtd .passo{display:inline-flex;align-items:center;border:1.5px solid var(--cacau);border-radius:var(--r)}
+.qtd .passo button{width:44px;height:44px;border:0;background:transparent;font-size:1.2rem;font-weight:700;color:var(--cacau)}
+.qtd .passo button:hover{background:rgba(58,33,22,.08)}
+.qtd output{min-width:64px;text-align:center;font-weight:700}
+.qtd .add{grid-row:auto;grid-column:auto}
+.foto-larga{aspect-ratio:1004/425;overflow:hidden;border-radius:var(--r);margin:0 0 28px}
+.foto-larga img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.foto-larga:hover img{transform:scale(1.025)}
+.doces .foto-alta{aspect-ratio:3/4;overflow:hidden;border-radius:var(--r);margin-bottom:28px}
+.doces .foto-alta img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.doces .foto-alta:hover img{transform:scale(1.025)}
+
+/* loja */
+.loja{background:var(--choc);color:var(--creme);padding:88px 0}
+.loja .w{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:end}
+.loja .rua{font:400 clamp(2.8rem,7vw,5.6rem)/.95 'Rozha One',Georgia,serif;letter-spacing:-.02em}
+.loja .rua span{display:block;color:var(--fita)}
+.loja dl{display:grid;gap:18px}
+.loja dt{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:#d9c3a6}
+.loja dd{font-size:1.1rem;margin-top:2px}
+.loja dd a{display:inline-block;padding:10px 0;text-decoration-color:rgba(246,238,226,.4);text-underline-offset:4px}
+.loja .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+
+footer{background:var(--cacau);color:#d9c3a6;font-size:13.5px;padding:28px 0 110px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* pedido */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--cacau);color:var(--creme);padding:10px 0 calc(10px + env(safe-area-inset-bottom))}
+.barra .w{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.barra .resumo{font-size:14.5px;line-height:1.3}
+.barra .resumo b{display:block;font-size:1.05rem}
+.barra .bt{min-height:48px}
+.gaveta{position:fixed;inset:0;z-index:40;display:none}
+.gaveta.aberta{display:block}
+.gaveta .fundo{position:absolute;inset:0;background:rgba(30,16,10,.5);animation:fade .2s both}
+.gaveta .painel{position:absolute;right:0;top:0;bottom:0;width:min(460px,100%);background:var(--papel);display:flex;flex-direction:column;animation:entraLado .28s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fade{from{opacity:0}}
+@keyframes entraLado{from{transform:translateX(30px);opacity:0}}
+.painel header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--linha)}
+.painel header h2{font:400 1.6rem 'Rozha One',Georgia,serif;color:var(--cacau)}
+.fechar{width:44px;height:44px;border:0;background:transparent;font-size:1.6rem;line-height:1}
+.painel .corpo{flex:1;overflow:auto;padding:8px 20px 20px}
+.linha-ped{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--linha);font-size:15px}
+.linha-ped small{display:block;color:var(--mute)}
+.linha-ped button{width:44px;height:44px;border:0;background:transparent;color:var(--mute);font-size:1.2rem}
+.vazio{color:var(--mute);padding:28px 0}
+.painel form label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
+.painel .total{display:flex;justify-content:space-between;font-weight:700;font-size:1.1rem;padding:16px 0 4px}
+.painel .obs{font-size:13px;color:var(--mute)}
+.painel footer{background:none;padding:16px 20px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--linha)}
+.painel footer .bt{width:100%}
+.erro{color:#a3261b;font-size:13.5px;margin-top:4px;min-height:1em}
+
+@media (max-width:900px){
+  .topo nav{display:none}
+  .capa .w,.kit .w,.bolos,.colunas,.loja .w{grid-template-columns:1fr;gap:34px}
+  .capa .w{min-height:auto;padding:28px 0 48px}
+  .foto-capa{aspect-ratio:4/3.4;order:-1}
+  .lateral{position:static;grid-template-columns:1fr 1fr}
+  .lateral div:first-child{aspect-ratio:1}
+  .lateral .duas{display:contents}
+  .sec,.kit,.loja{padding:60px 0}
+  .kit .fotos{display:none}
+  .doces .foto-alta{aspect-ratio:4/3}
+}
+@media (max-width:520px){
+  .w{width:calc(100% - 32px)}
+  .capa .acoes .bt{width:100%}
+  .pessoas{grid-template-columns:repeat(3,1fr)}
+  .cartao-kit{padding:22px}
+  .topo .bt{display:none}
+  .marca b{font-size:1.55rem}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="aviso">Prévia não oficial feita por Pedro. Produtos e valores da tabela de 2025 que a La Bassani publica no Linktree; conferir antes de usar.</div>
+
+<header class="topo">
+  <div class="w">
+    <a class="marca" href="#topo" aria-label="La Bassani, início"><b>LaBassani</b><small>confeitaria tradicional</small></a>
+    <nav aria-label="Seções">
+      <a href="#kit">Kit festa</a>
+      <a href="#bolos">Bolos</a>
+      <a href="#doces">Doces e salgados</a>
+      <a href="#loja">Loja</a>
+    </nav>
+    <button class="bt" type="button" data-abrir>Ver pedido</button>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="capa" id="topo">
+  <div class="w">
+    <div data-enter>
+      <span class="selo">Rua Mossâmedes · Tatuapé</span>
+      <h1>Bolo, doce e salgado da festa, encomendados de uma vez.</h1>
+      <p class="lead">Escolhe aqui o bolo por quilo, os docinhos, os salgados ou o kit festa de 10 a 50 pessoas. O pedido chega pronto no nosso WhatsApp e a gente confirma.</p>
+      <div class="acoes">
+        <a class="bt" href="#kit">Montar kit festa</a>
+        <a class="bt linha" href="#bolos">Escolher bolo</a>
+      </div>
+      <div class="fatos">
+        <span><b>Kit 10 pessoas</b> R$ 350</span>
+        <span><b>Bolo clássico</b> R$ 98 o kg</span>
+        <span><b>Salgados</b> R$ 190 o cento</span>
+      </div>
+    </div>
+    <div class="foto-capa" data-enter="2">
+      <img src="img/bolo-physalis.jpg" alt="Bolo de chocolate com physalis e medalha dourada La Bassani, amarrado com a fita marrom da confeitaria" width="640" height="640" fetchpriority="high">
+    </div>
+  </div>
+  <svg class="renda" viewBox="0 0 120 18" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 18V9c5 0 5-9 10-9s5 9 10 9 5-9 10-9 5 9 10 9 5-9 10-9 5 9 10 9 5-9 10-9 5 9 10 9 5-9 10-9 5 9 10 9 5-9 10-9 5 9 10 9 5-9 10-9 5 9 10 9v9z"/></svg>
+</section>
+
+<section class="kit" id="kit" aria-labelledby="kit-t">
+  <div class="w">
+    <div>
+      <h2 id="kit-t">Kit festa: escolhe quantas pessoas e pronto.</h2>
+      <p class="intro">Bolo, salgados e doces na medida certa. As quantidades são as da tabela da casa.</p>
+      <div class="pessoas" role="group" aria-label="Quantidade de pessoas">
+        <button type="button" data-kit="10">10<span>pessoas</span></button>
+        <button type="button" data-kit="15">15<span>pessoas</span></button>
+        <button type="button" data-kit="20">20<span>pessoas</span></button>
+        <button type="button" data-kit="30">30<span>pessoas</span></button>
+        <button type="button" data-kit="40">40<span>pessoas</span></button>
+        <button type="button" data-kit="50">50<span>pessoas</span></button>
+      </div>
+      <div class="fotos">
+        <div><img src="img/capa.jpg" alt="Bolo de chocolate com physalis e raspas, foto da capa do cardápio da La Bassani" loading="lazy" width="1079" height="1205"></div>
+        <div><img src="img/docinhos.jpg" alt="Docinhos finos em forminhas, com pérolas de açúcar" loading="lazy" width="480" height="640"></div>
+      </div>
+    </div>
+    <div class="cartao-kit" aria-live="polite">
+      <h3 id="kit-nome">Kit festa · 20 pessoas</h3>
+      <div class="preco" id="kit-preco">R$ 700,00</div>
+      <ul id="kit-itens"></ul>
+      <label for="kit-sabor">Sabor do bolo</label>
+      <select id="kit-sabor">
+        <option>Brigadeiro</option><option>Morango</option><option>Prestígio</option><option>Tropical</option><option>Ameixa com coco</option>
+      </select>
+      <p class="nota">Salgados do kit: coxinha, risoles, bolinha de queijo, quibe, croquete e esfiha. Doces: brigadeiro, beijinho, cajuzinho e bicho de pé.</p>
+      <button class="bt" type="button" id="kit-add">Pôr o kit no pedido</button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="bolos" aria-labelledby="bolos-t">
+  <div class="w">
+    <div class="cab">
+      <h2 id="bolos-t">Bolos por quilo</h2>
+      <p>Escolhe a linha, toca no sabor e diz quantos quilos. Temático tem topper e decoração cobrados à parte.</p>
+    </div>
+    <div class="linhas" role="group" aria-label="Linha de bolo" id="linhas"></div>
+    <div class="bolos">
+      <div>
+        <div class="preco-linha"><b id="linha-preco"></b><span id="linha-nome"></span></div>
+        <div id="lista-bolos"></div>
+      </div>
+      <div class="lateral">
+        <div><img src="img/bolo-rosas.jpg" alt="Bolo branco de dois andares com rosas e terço de pérolas" loading="lazy" width="480" height="640"></div>
+        <div class="duas">
+          <div><img class="redonda" src="img/bolo-snickers.jpg" alt="Bolo com ganache escorrendo e pedaços de Snickers" loading="lazy" width="579" height="579"></div>
+          <div><img class="redonda" src="img/bolo-raffaello.jpg" alt="Bolo de chantilly com amêndoas e bombons de coco" loading="lazy" width="580" height="580"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec doces" id="doces" aria-labelledby="doces-t">
+  <div class="w">
+    <div class="cab">
+      <h2 id="doces-t">Docinhos, salgados e lanche de metro</h2>
+      <p>Docinho é por unidade, salgado é por cento. Escolhe a linha e a quantidade; os sabores você combina com a gente.</p>
+    </div>
+    <div class="colunas">
+      <div id="col-doces">
+        <div class="foto-alta"><img src="img/docinhos.jpg" alt="Docinhos finos brancos e de chocolate com anjinhos de açúcar" loading="lazy" width="480" height="640"></div>
+      </div>
+      <div id="col-salgados">
+        <div class="foto-larga"><img src="img/sanduiche-metro.jpg" alt="Sanduíche de metro fatiado com cereja no palito, em bandeja rendada" loading="lazy" width="1004" height="425"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="loja" id="loja" aria-labelledby="loja-t">
+  <div class="w">
+    <h2 class="rua" id="loja-t">Rua Mossâmedes, 81<span>Tatuapé</span></h2>
+    <div>
+      <dl>
+        <div><dt>WhatsApp de pedidos</dt><dd><a href="https://wa.me/5511976396795">(11) 97639-6795</a></dd></div>
+        <div><dt>Telefone da loja</dt><dd><a href="tel:+551126716118">(11) 2671-6118</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/confeitaria_labassani/" rel="noopener">@confeitaria_labassani</a></dd></div>
+      </dl>
+      <div class="acoes" style="margin-top:26px">
+        <a class="bt claro" href="https://www.google.com/maps/search/?api=1&query=Confeitaria+La+Bassani+Rua+Moss%C3%A2medes+81+Tatuap%C3%A9" rel="noopener">Ver no mapa</a>
+        <button class="bt linha" type="button" data-abrir style="color:var(--creme);box-shadow:inset 0 0 0 1.5px var(--creme)">Ver pedido</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <span>Prévia não oficial feita por Pedro para a Confeitaria La Bassani. Não é o site da confeitaria.</span>
+    <span>Fotos: Instagram e cardápio da La Bassani.</span>
+  </div>
+</footer>
+
+<div class="barra" role="region" aria-label="Seu pedido">
+  <div class="w">
+    <div class="resumo" id="barra-resumo"><b>Pedido vazio</b>escolha um kit, bolo ou doce</div>
+    <button class="bt claro" type="button" data-abrir>Ver pedido</button>
+  </div>
+</div>
+
+<div class="gaveta" id="gaveta" aria-hidden="true">
+  <div class="fundo" data-fechar></div>
+  <div class="painel" role="dialog" aria-modal="true" aria-labelledby="ped-t">
+    <header><h2 id="ped-t">Seu pedido</h2><button class="fechar" type="button" data-fechar aria-label="Fechar pedido">×</button></header>
+    <div class="corpo">
+      <div id="ped-lista"></div>
+      <div class="total"><span>Estimativa</span><span id="ped-total">R$ 0,00</span></div>
+      <p class="obs">Valor pela tabela publicada. Bolo é cobrado pelo peso real; a confeitaria confirma o total.</p>
+      <form id="ped-form" novalidate>
+        <label for="f-nome">Seu nome</label>
+        <input id="f-nome" name="nome" autocomplete="name" required>
+        <div class="erro" id="e-nome"></div>
+        <label for="f-data">Data da festa</label>
+        <input id="f-data" name="data" type="date" required>
+        <div class="erro" id="e-data"></div>
+        <label for="f-obs">Observação</label>
+        <textarea id="f-obs" name="obs" rows="3" placeholder="Ex.: escrever Feliz aniversário, Ana"></textarea>
+      </form>
+    </div>
+    <footer><button class="bt" type="submit" form="ped-form">Mandar pedido no WhatsApp</button><div class="erro" id="e-lista"></div></footer>
+  </div>
+</div>
+
+<script>
+const ZAP='5511976396795';
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const KITS={10:[350,'1 kg',100,50],15:[525,'1,5 kg',150,75],20:[700,'2 kg',200,100],30:[1050,'3 kg',300,150],40:[1400,'4 kg',400,200],50:[1750,'5 kg',500,300]};
+const LINHAS=[
+ {id:'cl',nome:'Clássicos · massa de chocolate',curto:'Clássicos',kg:98,itens:[['Brigadeiro','Recheio de brigadeiro, granulado e raspas ao leite.'],['Prestígio','Recheio de cocada, cobertura de chocolate e raspas.'],['Bicho de pé','Recheio de bicho de pé, chocolate e raspas.'],['Paçoca','Creme de paçoca, chocolate e raspas ao leite.'],['Cocadão','Brigadeiro e cocada, chocolate, raspas e cocada.']]},
+ {id:'e1c',nome:'Especial 1 · massa de chocolate',curto:'Especial 1',kg:115,itens:[['Brigadeiro branco e preto','Recheio de brigadeiro branco e preto, granulado.'],['Floresta negra','Chantilly, cerejas picadas e raspas de chocolate.'],['Mousse de chocolate','Mousse de chocolate, cobertura e raspas. Opcional: morangos.'],['Mousse mesclado','Massa branca e de chocolate, mousse preto e branco.'],['Sensação','Trufa de chocolate e creme com morango.'],['Sensação supreme','Leite condensado de morango e mousse de chocolate, brigadeiro e ganache.']]},
+ {id:'e1b',nome:'Especial 1 · massa de baunilha',curto:'Baunilha',kg:115,itens:[['Ameixa com coco','Doce de leite, ameixa e cocada, chantilly e coco.'],['Coco','Creme de baunilha e cocada, chantilly e coco.'],['Floresta branca','Chantilly, cerejas picadas e raspas de chocolate.'],['Frutas vermelhas','Mousse de frutas vermelhas e calda.'],['Limão','Creme de limão, chantilly e raspas.'],['Merengão de morango','Creme, morango, chantilly e suspiro.'],['Morango','Creme e morangos fatiados, marshmallow ou chantilly.'],['Mousse de chocolate branco','Mousse branco, chantilly e raspas brancas.'],['Mousse de maracujá','Mousse de maracujá, chantilly e calda.'],['Salada de frutas','Creme, pêssego, abacaxi, morango e cereja.'],['Tropical','Leite condensado e abacaxi, chantilly e coco.']]},
+ {id:'e2',nome:'Especial 2',curto:'Especial 2',kg:120,itens:[['Delícia','Chocolate e baunilha, baba de moça e doce de leite, chantilly e coco.'],['Limão com chocolate','Mousse de limão e brigadeiro, ganache.'],['Ovomaltine','Mousse de leite ninho e brigadeiro com Ovomaltine.'],['Trufado branco e preto','Trufa branca e preta, chocolate e ganache.'],['Trufado de chocolate','Trufa ao leite. Opcional: morangos.'],['Trufado de maracujá','Baba de moça de maracujá e trufa ao leite.'],['Abacaxi especial','Doce de leite, abacaxi e creme inglês.'],['Bem casado','Leite condensado consistente e açúcar de confeiteiro.'],['Cheesecake','Creme de cheesecake e frutas vermelhas.'],['Delícia de morango','Leite condensado e mousse branco com morango.'],['Irlene','Doce de leite e creme inglês, chantilly e coco fresco.'],['Leite Ninho branco','Mousse de leite ninho e leite condensado.']]},
+ {id:'p1',nome:'Premium 1',curto:'Premium',kg:130,itens:[['Churros','Pão de ló com canela e doce de leite.'],['Ferrero Rocher','Mousse de Ferrero, raspas ao leite e avelã.'],['Pão de mel','Massa de pão de mel, doce de leite e ganache.'],['Suíço de nozes','Doce de leite e nozes, chocolate e nozes moídas.'],['Ninho com Nutella','Brigadeiro de ninho e de Nutella, mousse e ganache.'],['Trufado Nobless','Trufa belga. Opcional: morangos.'],['Kinder','Brigadeiro de ninho e pedaços de Kinder, ganache.'],['Snickers','Creme trufado, doce de leite e amendoim.'],['Oreo','Trufa, brigadeiro de ninho e Oreo, chantilly Oreo.'],['Nozes','Doce de leite e nozes, chantilly.'],['Limão com nozes','Creme de limão com nozes, chantilly e cereja.'],['Mil folhas','Massa folhada, creme de leite condensado e chantilly.'],['Raffaello','Creme de coco e chocolate branco, chantilly e coco.'],['Pistache','Brigadeiro de pistache e mousse de leite ninho.']]},
+ {id:'tm',nome:'Temáticos · a partir de',curto:'Temáticos',kg:149,itens:[['Bolo temático','Tema e sabor combinados com a confeitaria. Topper, papel de arroz e flores são cobrados à parte.']]}
+];
+const DOCES=[
+ {nome:'Docinhos clássicos',un:2.00,sab:['Brigadeiro','Beijinho','Cajuzinho','Bicho de pé','Brigadeiro branco','Delícia de nozes','Brigadeiro de café com nozes','Limãozinho']},
+ {nome:'Docinhos especiais 1',un:2.20,sab:['2 amores','Brigadeiro flocado','Olho de sogra','Surpresa de uva','Leite ninho','Churros','Mescladinho']},
+ {nome:'Docinhos especiais 2',un:2.40,sab:['Leite ninho com Nutella','Churros com doce de leite']},
+ {nome:'Docinhos premium',un:3.90,sab:['Mini tortinhas','Mini quindins','Mini bombas']},
+ {nome:'Doces finos especiais',un:3.40,sab:['Camafeu de nozes','Damasco trufado','Brigadeiro perolado','Trufa de maracujá']},
+ {nome:'Doces finos premium',un:4.90,sab:['Cesta de frutas vermelhas','Mini bolo trufado','Coração de Nutella crocante','Pavlova de brigadeiro']}
+];
+const SALG=[
+ {nome:'Salgados clássicos',cento:190,sab:['Coxinha','Bolinha de queijo','Bolinho de carne','Risoles','Enroladinho']},
+ {nome:'Salgados especiais',cento:250,sab:['Coxinha creme','Esfiha','Quibe','Croquete','Empada','Mini pizza','Quiche']},
+ {nome:'Salgados premium',cento:380,sab:['Bacalhau','Camarão','Carne seca']}
+];
+let pedido=JSON.parse(localStorage.getItem('lb-pedido')||'[]');
+const salvar=()=>{localStorage.setItem('lb-pedido',JSON.stringify(pedido));render();};
+function addItem(it){pedido.push(it);salvar();}
+function flash(b,txt){const o=b.textContent;b.classList.add('ok');b.textContent=txt;setTimeout(()=>{b.classList.remove('ok');b.textContent=o},1200);}
+
+/* kit */
+let kitN=20;
+function kit(n){kitN=n;const [p,kg,s,d]=KITS[n];
+ document.querySelectorAll('[data-kit]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.kit==n));
+ document.getElementById('kit-nome').textContent='Kit festa · '+n+' pessoas';
+ document.getElementById('kit-preco').textContent=brl(p);
+ document.getElementById('kit-itens').innerHTML=`<li><span>Bolo</span><b>${kg}</b></li><li><span>Salgados</span><b>${s}</b></li><li><span>Doces</span><b>${d}</b></li>`;}
+document.querySelectorAll('[data-kit]').forEach(b=>b.onclick=()=>kit(+b.dataset.kit));kit(20);
+document.getElementById('kit-add').onclick=e=>{const [p]=KITS[kitN];addItem({n:`Kit festa ${kitN} pessoas`,d:'bolo de '+document.getElementById('kit-sabor').value,v:p});flash(e.currentTarget,'Kit no pedido ✓');};
+
+/* bolos */
+let linha=LINHAS[0];
+const elL=document.getElementById('linhas');
+elL.innerHTML=LINHAS.map(l=>`<button type="button" data-l="${l.id}">${l.curto}</button>`).join('');
+function mostra(id){linha=LINHAS.find(l=>l.id===id);
+ elL.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===id));
+ document.getElementById('linha-preco').textContent=brl(linha.kg)+' o kg';
+ document.getElementById('linha-nome').textContent=linha.nome;
+ document.getElementById('lista-bolos').innerHTML=linha.itens.map((it,i)=>`<div class="item"><h3>${it[0]}</h3><p>${it[1]}</p><button class="add" type="button" data-i="${i}" aria-label="Pôr ${it[0]} no pedido">+ 1 kg</button></div>`).join('');}
+elL.onclick=e=>{const b=e.target.closest('button');if(b)mostra(b.dataset.l)};
+document.getElementById('lista-bolos').onclick=e=>{const b=e.target.closest('.add');if(!b)return;const it=linha.itens[b.dataset.i];
+ const ex=pedido.find(x=>x.bolo&&x.n===it[0]&&x.kgp===linha.kg);
+ if(ex){ex.kg+=1;ex.v=ex.kg*ex.kgp;ex.d=ex.kg+' kg · '+linha.curto;salvar();}else addItem({bolo:1,n:it[0],kg:1,kgp:linha.kg,d:'1 kg · '+linha.curto,v:linha.kg});
+ flash(b,'✓');};
+mostra('cl');
+
+/* doces e salgados */
+function bloco(arr,el,tipo){arr.forEach((g,i)=>{const passo=tipo==='d'?25:50;const ini=tipo==='d'?50:100;const div=document.createElement('div');div.className='grupo';
+ div.innerHTML=`<div class="preco-linha"><b>${g.nome}</b><span>${tipo==='d'?brl(g.un)+' a unidade':brl(g.cento)+' o cento'}</span></div><div class="chips">${g.sab.map(s=>`<span>${s}</span>`).join('')}</div>
+ <div class="qtd"><div class="passo"><button type="button" aria-label="Menos">−</button><output>${ini}</output><button type="button" aria-label="Mais">+</button></div><span>unidades</span><button class="add" type="button">Pôr no pedido</button></div>`;
+ let q=ini;const out=div.querySelector('output');const [m,p]=div.querySelectorAll('.passo button');
+ m.onclick=()=>{q=Math.max(passo,q-passo);out.textContent=q};p.onclick=()=>{q+=passo;out.textContent=q};
+ div.querySelector('.add').onclick=e=>{const v=tipo==='d'?q*g.un:q/100*g.cento;addItem({n:g.nome,d:q+' unidades',v});flash(e.currentTarget,'No pedido ✓');};
+ el.appendChild(div);});}
+bloco(DOCES,document.getElementById('col-doces'),'d');
+bloco(SALG,document.getElementById('col-salgados'),'s');
+(function(){const el=document.getElementById('col-salgados');const div=document.createElement('div');div.className='grupo';
+ div.innerHTML=`<div class="preco-linha"><b>Lanche de metro</b><span>de ${brl(121)} a ${brl(171)}</span></div><div class="chips"><span>Salame e prato</span><span>Peito de peru</span><span>Lombo e provolone</span><span>Frango com catupiry</span><span>Carne desfiada</span><span>Berinjela</span></div><div class="qtd"><a class="add" style="display:inline-flex;align-items:center;text-decoration:none" href="https://wa.me/${ZAP}?text=${encodeURIComponent('Oi! Queria saber do lanche de metro.')}">Perguntar no WhatsApp</a></div>`;el.appendChild(div);})();
+
+/* gaveta */
+const gav=document.getElementById('gaveta');let volta=null;
+function render(){const t=pedido.reduce((a,b)=>a+b.v,0);
+ document.getElementById('barra-resumo').innerHTML=pedido.length?`<b>${pedido.length} ${pedido.length>1?'itens':'item'} · ${brl(t)}</b>estimativa pela tabela`:'<b>Pedido vazio</b>escolha um kit, bolo ou doce';
+ document.getElementById('ped-total').textContent=brl(t);
+ document.getElementById('ped-lista').innerHTML=pedido.length?pedido.map((p,i)=>`<div class="linha-ped"><div>${p.n}<small>${p.d}</small></div><b>${brl(p.v)}</b><button type="button" data-x="${i}" aria-label="Tirar ${p.n}">×</button></div>`).join(''):'<p class="vazio">Nada aqui ainda. Começa pelo kit festa ou por um bolo.</p>';}
+document.getElementById('ped-lista').onclick=e=>{const b=e.target.closest('[data-x]');if(b){pedido.splice(+b.dataset.x,1);salvar();}};
+function abrir(){volta=document.activeElement;gav.classList.add('aberta');gav.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';gav.querySelector('.fechar').focus();}
+function fechar(){gav.classList.remove('aberta');gav.setAttribute('aria-hidden','true');document.body.style.overflow='';volta&&volta.focus();}
+document.querySelectorAll('[data-abrir]').forEach(b=>b.onclick=abrir);
+document.querySelectorAll('[data-fechar]').forEach(b=>b.onclick=fechar);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&gav.classList.contains('aberta'))fechar();});
+const hoje=new Date();hoje.setDate(hoje.getDate()+1);document.getElementById('f-data').min=hoje.toISOString().slice(0,10);
+document.getElementById('ped-form').onsubmit=e=>{e.preventDefault();const f=e.target;let ok=true;
+ const set=(id,m)=>{document.getElementById(id).textContent=m;if(m)ok=false;};
+ set('e-nome',f.nome.value.trim()?'':'Diz seu nome pra gente saber de quem é.');
+ set('e-data',f.data.value?'':'Escolhe a data da festa.');
+ set('e-lista',pedido.length?'':'O pedido está vazio.');
+ if(!ok)return;
+ const d=f.data.value.split('-').reverse().join('/');
+ const txt=`Oi, La Bassani! Sou ${f.nome.value.trim()} e queria encomendar para ${d}:\n`+pedido.map(p=>`• ${p.n} (${p.d})`).join('\n')+`\nEstimativa pela tabela: ${brl(pedido.reduce((a,b)=>a+b.v,0))}`+(f.obs.value.trim()?`\nObs.: ${f.obs.value.trim()}`:'');
+ window.open(`https://wa.me/${ZAP}?text=${encodeURIComponent(txt)}`,'_blank','noopener');};
+render();
+</script>
+</body>
+</html>

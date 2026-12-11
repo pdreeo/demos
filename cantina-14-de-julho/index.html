@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Cantina 14 de Julho · rodízio de massas no Bixiga desde a padaria de 1897 (prévia)</title>
+<meta name="description" content="Prévia não oficial: rodízio, horários e endereço da Cantina 14 de Julho, Bixiga.">
+<meta property="og:title" content="Prévia de site para a Cantina 14 de Julho">
+<meta property="og:description" content="Prévia não oficial feita por Pedro.">
+<meta property="og:image" content="https://pdreeo.github.io/demos/cantina-14-de-julho/img/selo.jpg">
+<meta property="og:url" content="https://pdreeo.github.io/demos/cantina-14-de-julho/">
+<meta name="theme-color" content="#2c6b58">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#f4eddd;--papel2:#ebe1cc;--linha:#d6c8ae;
+  --verde:#2c6b58;--verde-esc:#1f4f41;--vermelho:#c23f4c;
+  --tinta:#1f2b27;--mute:#5d6560;
+  --r:0px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 16.5px/1.6 'Public Sans',system-ui,sans-serif;background:var(--papel);color:var(--tinta)}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--vermelho);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 14px;z-index:99}
+.skip:focus{left:8px;top:8px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:'Libre Caslon Text',Georgia,serif;font-weight:700;line-height:1.08}
+h2{font-size:clamp(2rem,4vw,3.1rem);text-transform:uppercase;letter-spacing:.02em;color:var(--verde-esc)}
+.it{font-family:'Libre Caslon Text',Georgia,serif;font-style:italic;font-weight:400}
+.aviso{background:#fff;color:#3a3a36;font-size:13px;line-height:1.4;text-align:center;padding:8px 14px;border-bottom:1px solid var(--linha)}
+
+.topo{position:sticky;top:0;z-index:20;background:rgba(244,237,221,.95);backdrop-filter:blur(8px);border-bottom:3px double var(--verde)}
+.topo .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.marca{text-decoration:none;line-height:1.05;min-height:44px;display:flex;flex-direction:column;justify-content:center}
+.marca b{font:700 1.25rem 'Libre Caslon Text',Georgia,serif;color:var(--vermelho);letter-spacing:.04em}
+.marca span{font:italic 400 .8rem 'Libre Caslon Text',Georgia,serif;color:var(--verde)}
+.topo nav{display:flex;gap:24px;font-weight:600;font-size:14.5px}
+.topo nav a{text-decoration:none;padding:12px 0;position:relative}
+.topo nav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:var(--vermelho);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.topo nav a:hover::after{transform:scaleX(1)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border:0;border-radius:var(--r);background:var(--verde);color:#fff;font-weight:700;font-size:15px;letter-spacing:.02em;text-decoration:none;transition:transform .15s,background .2s}
+.bt:hover{background:var(--verde-esc);transform:translateY(-1px)}
+.bt:active{transform:scale(.97)}
+.bt.verm{background:var(--vermelho)}
+.bt.verm:hover{background:#a8323e}
+.bt.fio{background:transparent;color:var(--verde-esc);box-shadow:inset 0 0 0 2px var(--verde)}
+.topo .bt{min-height:42px;padding:0 16px;font-size:14px}
+
+/* capa */
+.capa .w{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center;min-height:calc(100svh - 104px);padding:40px 0 60px}
+.capa .sub{font:italic 400 1.15rem 'Libre Caslon Text',Georgia,serif;color:var(--verde)}
+.capa h1{font-size:clamp(2.3rem,4.3vw,3.6rem);color:var(--tinta);margin:14px 0 20px}
+.capa h1 em{font-style:normal;color:var(--vermelho)}
+.capa .lead{color:var(--mute);font-size:1.1rem;max-width:40ch}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.capa .fato{margin-top:32px;padding-top:18px;border-top:1px solid var(--linha);display:flex;gap:10px 28px;flex-wrap:wrap;font-size:14.5px;color:var(--mute)}
+.capa .fato b{color:var(--verde-esc)}
+.capa .selo{position:relative;max-width:440px;justify-self:end;width:100%}
+.capa .selo img{width:100%;mix-blend-mode:multiply;filter:contrast(1.05)}
+.salao{position:absolute;left:-12%;bottom:-4%;width:52%;aspect-ratio:350/300;background:url(img/cantina-04.jpg) 0 0/400% 100% no-repeat;box-shadow:0 0 0 8px var(--papel);transition:transform .6s}
+.salao:hover{transform:scale(1.02)}
+[data-enter]{animation:entra .8s cubic-bezier(.2,.7,.2,1) both}
+[data-enter="2"]{animation-delay:.14s}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* faixa bandeira */
+.faixa{height:10px;background:linear-gradient(90deg,var(--verde) 0 33.33%,#fff 33.33% 66.66%,var(--vermelho) 66.66%)}
+
+/* rodízio */
+.rodizio{background:var(--verde-esc);color:#f4eddd;padding:90px 0}
+.rodizio h2{color:#f4eddd}
+.rodizio .w{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.rodizio .lead{color:#cfdcd4;margin:16px 0 26px;max-width:40ch}
+.dias{display:grid;grid-template-columns:1fr 1fr;border:2px solid #f4eddd}
+.dias button{min-height:56px;border:0;background:transparent;font-weight:700;font-size:15px;line-height:1.2;padding:8px 10px;transition:background .2s,color .2s}
+.dias button span{display:block;font-weight:400;font-size:13px;opacity:.8}
+.dias button:hover{background:rgba(244,237,221,.1)}
+.dias button[aria-pressed=true]{background:#f4eddd;color:var(--verde-esc)}
+.menu{list-style:none;margin-top:6px}
+.menu li{display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px dotted rgba(244,237,221,.35);font-size:1.05rem}
+.menu li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--vermelho);transform:translateY(-2px)}
+.menu li.novo{color:#fff;font-weight:600}
+.menu li.novo::after{content:"só no fim de semana";margin-left:auto;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#f2b9bf}
+.fotos-rod{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fotos-rod .a{grid-column:1/-1}
+.fotos-rod div{aspect-ratio:1;background-color:#173b31;background-repeat:no-repeat;transition:transform .6s;box-shadow:0 0 0 6px rgba(244,237,221,.08)}
+.fotos-rod div:hover{transform:scale(1.02)}
+.fotos-rod .a{background-image:url(img/cantina-02.jpg);background-size:300% auto;background-position:0 50%;aspect-ratio:2/1.15!important}
+.fotos-rod .b{background-image:url(img/cantina-02.jpg);background-size:300% 100%;background-position:100% 0}
+.fotos-rod .d{background-image:url(img/cantina-02.jpg);background-size:300% 100%;background-position:50% 0}
+
+/* executivo e à la carte */
+.sec{padding:90px 0}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:2px solid var(--verde);border-bottom:2px solid var(--verde);margin-top:34px}
+.duo article{padding:34px 34px 34px 0}
+.duo article+article{padding:34px 0 34px 34px;border-left:1px solid var(--linha)}
+.duo h3{font-size:1.5rem;color:var(--vermelho);text-transform:uppercase;letter-spacing:.03em}
+.duo .quando{font:italic 400 1rem 'Libre Caslon Text',Georgia,serif;color:var(--verde);margin:4px 0 14px}
+.duo p{color:var(--mute)}
+.duo .ft{aspect-ratio:2/1;margin-top:22px;background-repeat:no-repeat;transition:transform .6s}
+.duo .ft:hover{transform:scale(1.02)}
+.duo .ft.p{background-image:url(img/porpetone.jpg);background-size:cover;background-position:center}
+.duo .ft.i{background-image:url(img/involtini-02.jpg);background-size:cover;background-position:center}
+
+/* 1897 */
+.hist{background:var(--papel2);padding:90px 0}
+.hist .w{display:grid;grid-template-columns:auto 1fr;gap:60px;align-items:center}
+.ano{font:700 clamp(6rem,17vw,14rem)/.85 'Libre Caslon Text',Georgia,serif;color:var(--vermelho);letter-spacing:-.03em}
+.ano small{display:block;font:italic 400 1.1rem 'Libre Caslon Text',Georgia,serif;color:var(--verde);letter-spacing:0;margin-top:14px}
+.hist p{color:var(--mute);margin-top:14px;max-width:58ch}
+.hist p b{color:var(--tinta)}
+.padaria{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.padaria div{aspect-ratio:1;background:url(img/padaria.jpg) no-repeat;background-size:300% 100%;transition:transform .6s}
+.padaria div:hover{transform:scale(1.02)}
+.padaria .p2{background-position:50% 0}.padaria .p3{background-position:100% 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{padding:7px 12px;border:1px solid var(--verde);color:var(--verde-esc);font-size:14px;font-weight:600}
+
+/* visita */
+.visita .w{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.endr{font:700 clamp(2.4rem,5.4vw,4.4rem)/1 'Libre Caslon Text',Georgia,serif;text-transform:uppercase;color:var(--verde-esc);letter-spacing:-.01em}
+.endr span{display:block;color:var(--vermelho)}
+.visita .sub{font:italic 400 1.05rem 'Libre Caslon Text',Georgia,serif;color:var(--verde);margin:14px 0 26px}
+.horario{border-top:2px solid var(--verde)}
+.horario div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--linha)}
+.horario dt{font-weight:600}
+.horario dd{text-align:right;color:var(--mute)}
+.nota{margin-top:16px;padding:14px 16px;background:#fff;border-left:4px solid var(--vermelho);font-size:14.5px;color:var(--mute)}
+.nota b{color:var(--tinta)}
+.visita ul{list-style:none;margin-top:18px;color:var(--mute);font-size:15px}
+.visita ul li{padding:4px 0}
+.visita .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+
+footer{background:var(--verde-esc);color:#cfdcd4;font-size:13.5px;padding:26px 0 30px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.barra{display:none;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--papel);border-top:3px double var(--verde)}
+.barra .bt{flex:1;padding:0 10px}
+
+@media (max-width:900px){
+  .topo nav,.topo .bt{display:none}
+  .barra{display:flex}
+  footer{padding-bottom:100px}
+  .capa .w,.rodizio .w,.hist .w,.visita .w{grid-template-columns:1fr;gap:36px}
+  .capa .w{min-height:auto;padding:26px 0 50px}
+  .capa .selo{max-width:320px;justify-self:center}
+  .salao{display:none}
+  .duo{grid-template-columns:1fr}
+  .duo article,.duo article+article{padding:28px 0;border-left:0}
+  .duo article+article{border-top:1px solid var(--linha)}
+  .sec,.rodizio,.hist{padding:64px 0}
+}
+@media (max-width:560px){
+  .w{width:calc(100% - 32px)}
+  .capa .acoes .bt{flex:1 1 100%}
+  .padaria{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .horario div{flex-direction:column;gap:2px}
+  .horario dd{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="aviso">Prévia não oficial feita por Pedro. Textos, horários e fotos tirados do site atual da 14 de Julho; conferir antes de usar.</div>
+
+<header class="topo">
+  <div class="w">
+    <a class="marca" href="#topo"><b>14 DE JULHO</b><span>cantina · desde 1897</span></a>
+    <nav aria-label="Seções">
+      <a href="#rodizio">Rodízio</a>
+      <a href="#cardapio">Executivo e à la carte</a>
+      <a href="#historia">1897</a>
+      <a href="#visita">Horários</a>
+    </nav>
+    <a class="bt" href="tel:+551131053215">Ligar pra casa</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="capa" id="topo">
+  <div class="w">
+    <div data-enter>
+      <p class="sub">panetteria, salumeria e varietà</p>
+      <h1>Rodízio de massas no Bixiga, da <em>padaria de 1897</em>.</h1>
+      <p class="lead">A cantina nasceu do sucesso da Padaria 14 de Julho, na mesma calçada. Massa, molho, porpeta, pernil no vinho e mesa de antepastos.</p>
+      <div class="acoes">
+        <a class="bt verm" href="#rodizio">Ver o rodízio</a>
+        <a class="bt fio" href="#visita">Ver horários</a>
+      </div>
+      <div class="fato"><span><b>Rua 14 de Julho</b> · Bixiga</span><span><b>Valet</b> sáb, dom e feriado</span></div>
+    </div>
+    <div class="selo" data-enter="2">
+      <img src="img/selo.jpg" alt="Selo oval da 14 de Julho com o desenho da fachada histórica, desde 1897" width="977" height="640" fetchpriority="high">
+      <div class="salao" role="img" aria-label="Salão da cantina com mesas de toalha verde e vermelha"></div>
+    </div>
+  </div>
+</section>
+<div class="faixa" aria-hidden="true"></div>
+
+<section class="rodizio" id="rodizio" aria-labelledby="rod-t">
+  <div class="w">
+    <div>
+      <h2 id="rod-t">O rodízio</h2>
+      <p class="lead">Durante a semana é o simples. No fim de semana e feriado entra o especial, com mais carne.</p>
+      <div class="dias" role="group" aria-label="Dia do rodízio">
+        <button type="button" data-dia="semana" aria-pressed="true">Terça a sexta<span>rodízio simples</span></button>
+        <button type="button" data-dia="fds" aria-pressed="false">Sáb, dom e feriado<span>rodízio especial</span></button>
+      </div>
+      <ul class="menu" id="menu" aria-live="polite"></ul>
+    </div>
+    <div class="fotos-rod">
+      <div class="a" role="img" aria-label="Capeletti ao sugo com porpeta"></div>
+      <div class="b" role="img" aria-label="Espaguete ao sugo com almôndegas"></div>
+      <div class="d" role="img" aria-label="Talharim verde com ricota e tomate"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="cardapio" aria-labelledby="card-t">
+  <div class="w">
+    <h2 id="card-t">Executivo e à la carte</h2>
+    <div class="duo">
+      <article>
+        <h3>Executivo</h3>
+        <p class="quando">de terça a sexta</p>
+        <p>Prato executivo pra quem precisa almoçar rápido sem abrir mão da comida italiana.</p>
+        <div class="ft p" role="img" aria-label="Porpetone gratinado ao molho"></div>
+      </article>
+      <article>
+        <h3>À la carte</h3>
+        <p class="quando">todos os dias de funcionamento</p>
+        <p>Massas e carnes italianas, além dos lanches italianos que são tradição na padaria.</p>
+        <div class="ft i" role="img" aria-label="Involtini com folha de sálvia"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="hist" id="historia" aria-labelledby="hist-t">
+  <div class="w">
+    <div class="ano" aria-hidden="true">1897<small>14 de julho, mesmo endereço</small></div>
+    <div>
+      <h2 id="hist-t">A família Franciulli</h2>
+      <p><b>Rafaelli Franciulli</b>, mecânico de Santa Maria di Castellabate, veio abrir uma oficina. Os pães fizeram tanto sucesso que a oficina virou padaria, com o fermento vivo italiano que a casa usa até hoje.</p>
+      <p>Hoje quem comanda é o neto, <b>Alexandre Franciulli</b>, com a Flávia e os filhos Lucca e Fernando. Foi ele quem criou a cantina, por causa do lanche de pernil no vinho, que precisava de um lugar pra sentar.</p>
+      <div class="chips"><span>Pão italiano de fermento vivo</span><span>Lasanha de pão italiano</span><span>Frolá de dois metros</span><span>Lanche de pernil no vinho</span></div>
+      <div class="padaria">
+        <div class="p1" role="img" aria-label="Queijos e geleia no balcão da padaria"></div>
+        <div class="p2" role="img" aria-label="Doces amarelos em forminhas de papel rendado"></div>
+        <div class="p3" role="img" aria-label="Cannoli recheados de chocolate num cone de massa"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec visita" id="visita" aria-labelledby="vis-t">
+  <div class="w">
+    <div>
+      <h2 class="endr" id="vis-t">Rua 14 de Julho, 76<span>Bixiga</span></h2>
+      <p class="sub">A padaria fica no 92, na mesma calçada.</p>
+      <ul>
+        <li>Estacionamento próprio</li>
+        <li>Valet aos sábados, domingos e feriados</li>
+        <li>Cartões de crédito e débito</li>
+      </ul>
+      <div class="acoes">
+        <a class="bt" href="tel:+551131053215">Ligar (11) 3105-3215</a>
+        <a class="bt fio" href="https://www.google.com/maps/search/?api=1&query=Cantina+14+de+Julho+Rua+14+de+Julho+Bixiga+S%C3%A3o+Paulo" rel="noopener">Abrir no mapa</a>
+      </div>
+    </div>
+    <div>
+      <dl class="horario">
+        <div><dt>Terça a sexta</dt><dd>11h30 às 16h</dd></div>
+        <div><dt>Sábado</dt><dd>11h30 às 18h</dd></div>
+        <div><dt>Domingo e feriado</dt><dd>11h30 às 17h</dd></div>
+      </dl>
+      <p class="nota"><b>Horário a confirmar com a casa.</b> O site atual traz dois horários diferentes pro sábado, e o Google mostra a cantina aberta até 23h na sexta e no sábado. Num site novo, fica um horário só, o certo.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <span>Prévia não oficial feita por Pedro para a Cantina 14 de Julho. Não é o site da casa.</span>
+    <span>Fotos e selo: site atual da 14 de Julho.</span>
+  </div>
+</footer>
+
+<div class="barra">
+  <a class="bt" href="tel:+551131053215">Ligar</a>
+  <a class="bt fio" href="https://www.google.com/maps/search/?api=1&query=Cantina+14+de+Julho+Rua+14+de+Julho+Bixiga+S%C3%A3o+Paulo" rel="noopener">Como chegar</a>
+</div>
+
+<script>
+const ROD={
+ semana:['Massas','Molhos','Porpeta','Pernil temperado no vinho','Mesa de antepastos'],
+ fds:['Todas as massas da casa','Molhos','Porpeta','Pernil temperado no vinho','Mesa de antepastos','*Cabrito','*Joelho de porco defumado','*Costela suína defumada','*Frango na champagne']
+};
+function dia(d){document.querySelectorAll('[data-dia]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.dia===d));
+ document.getElementById('menu').innerHTML=ROD[d].map(i=>i[0]==='*'?`<li class="novo">${i.slice(1)}</li>`:`<li>${i}</li>`).join('');}
+document.querySelectorAll('[data-dia]').forEach(b=>b.onclick=()=>dia(b.dataset.dia));
+dia('semana');
+</script>
+</body>
+</html>
